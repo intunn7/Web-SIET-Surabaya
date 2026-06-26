@@ -1,0 +1,4465 @@
+kecamatan,tahun,jenis_pekerjaan,jenis_kelamin,jumlah
+Asem Rowo,2023,belum_tidak_bekerja,lk,662
+Asem Rowo,2023,belum_tidak_bekerja,pr,264
+Asem Rowo,2023,mengurus_rt,lk,7
+Asem Rowo,2023,mengurus_rt,pr,1944
+Asem Rowo,2023,pelajar_mahasiswa,lk,647
+Asem Rowo,2023,pelajar_mahasiswa,pr,124
+Asem Rowo,2023,pensiunan,lk,40
+Asem Rowo,2023,pensiunan,pr,11
+Asem Rowo,2023,pns,lk,148
+Asem Rowo,2023,pns,pr,16
+Asem Rowo,2023,tni,lk,48
+Asem Rowo,2023,tni,pr,0
+Asem Rowo,2023,polri,lk,33
+Asem Rowo,2023,polri,pr,0
+Asem Rowo,2023,perdagangan,lk,43
+Asem Rowo,2023,perdagangan,pr,10
+Asem Rowo,2023,industri,lk,25
+Asem Rowo,2023,industri,pr,0
+Asem Rowo,2023,konstruksi,lk,2
+Asem Rowo,2023,konstruksi,pr,0
+Asem Rowo,2023,transportasi,lk,13
+Asem Rowo,2023,transportasi,pr,2
+Asem Rowo,2023,karyawan_swasta,lk,7024
+Asem Rowo,2023,karyawan_swasta,pr,416
+Asem Rowo,2023,karyawan_bumn,lk,25
+Asem Rowo,2023,karyawan_bumn,pr,0
+Asem Rowo,2023,karyawan_bumd,lk,1
+Asem Rowo,2023,karyawan_bumd,pr,0
+Asem Rowo,2023,karyawan_honorer,lk,8
+Asem Rowo,2023,karyawan_honorer,pr,0
+Asem Rowo,2023,buruh_harian,lk,90
+Asem Rowo,2023,buruh_harian,pr,8
+Asem Rowo,2023,dosen,lk,14
+Asem Rowo,2023,dosen,pr,4
+Asem Rowo,2023,guru,lk,75
+Asem Rowo,2023,guru,pr,26
+Asem Rowo,2023,pengacara,lk,3
+Asem Rowo,2023,pengacara,pr,0
+Asem Rowo,2023,dokter,lk,4
+Asem Rowo,2023,dokter,pr,1
+Asem Rowo,2023,perawat,lk,2
+Asem Rowo,2023,perawat,pr,0
+Asem Rowo,2023,sopir,lk,40
+Asem Rowo,2023,sopir,pr,0
+Asem Rowo,2023,pedagang,lk,84
+Asem Rowo,2023,pedagang,pr,24
+Asem Rowo,2023,wiraswasta,lk,2739
+Asem Rowo,2023,wiraswasta,pr,263
+Benowo,2023,belum_tidak_bekerja,lk,270
+Benowo,2023,belum_tidak_bekerja,pr,185
+Benowo,2023,mengurus_rt,lk,4
+Benowo,2023,mengurus_rt,pr,2763
+Benowo,2023,pelajar_mahasiswa,lk,760
+Benowo,2023,pelajar_mahasiswa,pr,154
+Benowo,2023,pensiunan,lk,148
+Benowo,2023,pensiunan,pr,15
+Benowo,2023,pns,lk,440
+Benowo,2023,pns,pr,49
+Benowo,2023,tni,lk,227
+Benowo,2023,tni,pr,1
+Benowo,2023,polri,lk,176
+Benowo,2023,polri,pr,1
+Benowo,2023,perdagangan,lk,47
+Benowo,2023,perdagangan,pr,13
+Benowo,2023,industri,lk,9
+Benowo,2023,industri,pr,0
+Benowo,2023,konstruksi,lk,5
+Benowo,2023,konstruksi,pr,0
+Benowo,2023,transportasi,lk,4
+Benowo,2023,transportasi,pr,0
+Benowo,2023,karyawan_swasta,lk,13645
+Benowo,2023,karyawan_swasta,pr,909
+Benowo,2023,karyawan_bumn,lk,78
+Benowo,2023,karyawan_bumn,pr,2
+Benowo,2023,karyawan_bumd,lk,10
+Benowo,2023,karyawan_bumd,pr,0
+Benowo,2023,karyawan_honorer,lk,39
+Benowo,2023,karyawan_honorer,pr,4
+Benowo,2023,buruh_harian,lk,85
+Benowo,2023,buruh_harian,pr,8
+Benowo,2023,dosen,lk,36
+Benowo,2023,dosen,pr,5
+Benowo,2023,guru,lk,180
+Benowo,2023,guru,pr,87
+Benowo,2023,pengacara,lk,3
+Benowo,2023,pengacara,pr,0
+Benowo,2023,dokter,lk,13
+Benowo,2023,dokter,pr,6
+Benowo,2023,perawat,lk,27
+Benowo,2023,perawat,pr,7
+Benowo,2023,sopir,lk,61
+Benowo,2023,sopir,pr,0
+Benowo,2023,pedagang,lk,54
+Benowo,2023,pedagang,pr,21
+Benowo,2023,wiraswasta,lk,2382
+Benowo,2023,wiraswasta,pr,326
+Bubutan,2023,belum_tidak_bekerja,lk,586
+Bubutan,2023,belum_tidak_bekerja,pr,428
+Bubutan,2023,mengurus_rt,lk,9
+Bubutan,2023,mengurus_rt,pr,5576
+Bubutan,2023,pelajar_mahasiswa,lk,1023
+Bubutan,2023,pelajar_mahasiswa,pr,326
+Bubutan,2023,pensiunan,lk,309
+Bubutan,2023,pensiunan,pr,124
+Bubutan,2023,pns,lk,549
+Bubutan,2023,pns,pr,115
+Bubutan,2023,tni,lk,187
+Bubutan,2023,tni,pr,0
+Bubutan,2023,polri,lk,187
+Bubutan,2023,polri,pr,0
+Bubutan,2023,perdagangan,lk,56
+Bubutan,2023,perdagangan,pr,11
+Bubutan,2023,industri,lk,7
+Bubutan,2023,industri,pr,0
+Bubutan,2023,konstruksi,lk,5
+Bubutan,2023,konstruksi,pr,0
+Bubutan,2023,transportasi,lk,9
+Bubutan,2023,transportasi,pr,0
+Bubutan,2023,karyawan_swasta,lk,17779
+Bubutan,2023,karyawan_swasta,pr,1842
+Bubutan,2023,karyawan_bumn,lk,92
+Bubutan,2023,karyawan_bumn,pr,3
+Bubutan,2023,karyawan_bumd,lk,9
+Bubutan,2023,karyawan_bumd,pr,0
+Bubutan,2023,karyawan_honorer,lk,44
+Bubutan,2023,karyawan_honorer,pr,5
+Bubutan,2023,buruh_harian,lk,98
+Bubutan,2023,buruh_harian,pr,11
+Bubutan,2023,dosen,lk,48
+Bubutan,2023,dosen,pr,16
+Bubutan,2023,guru,lk,148
+Bubutan,2023,guru,pr,115
+Bubutan,2023,pengacara,lk,4
+Bubutan,2023,pengacara,pr,0
+Bubutan,2023,dokter,lk,39
+Bubutan,2023,dokter,pr,19
+Bubutan,2023,perawat,lk,9
+Bubutan,2023,perawat,pr,5
+Bubutan,2023,sopir,lk,96
+Bubutan,2023,sopir,pr,0
+Bubutan,2023,pedagang,lk,288
+Bubutan,2023,pedagang,pr,79
+Bubutan,2023,wiraswasta,lk,3028
+Bubutan,2023,wiraswasta,pr,427
+Bulak,2023,belum_tidak_bekerja,lk,262
+Bulak,2023,belum_tidak_bekerja,pr,182
+Bulak,2023,mengurus_rt,lk,5
+Bulak,2023,mengurus_rt,pr,2049
+Bulak,2023,pelajar_mahasiswa,lk,427
+Bulak,2023,pelajar_mahasiswa,pr,109
+Bulak,2023,pensiunan,lk,219
+Bulak,2023,pensiunan,pr,44
+Bulak,2023,pns,lk,192
+Bulak,2023,pns,pr,37
+Bulak,2023,tni,lk,500
+Bulak,2023,tni,pr,6
+Bulak,2023,polri,lk,43
+Bulak,2023,polri,pr,1
+Bulak,2023,perdagangan,lk,17
+Bulak,2023,perdagangan,pr,5
+Bulak,2023,industri,lk,4
+Bulak,2023,industri,pr,0
+Bulak,2023,konstruksi,lk,3
+Bulak,2023,konstruksi,pr,1
+Bulak,2023,transportasi,lk,5
+Bulak,2023,transportasi,pr,0
+Bulak,2023,karyawan_swasta,lk,7688
+Bulak,2023,karyawan_swasta,pr,603
+Bulak,2023,karyawan_bumn,lk,50
+Bulak,2023,karyawan_bumn,pr,1
+Bulak,2023,karyawan_bumd,lk,4
+Bulak,2023,karyawan_bumd,pr,0
+Bulak,2023,karyawan_honorer,lk,20
+Bulak,2023,karyawan_honorer,pr,0
+Bulak,2023,buruh_harian,lk,30
+Bulak,2023,buruh_harian,pr,6
+Bulak,2023,dosen,lk,35
+Bulak,2023,dosen,pr,7
+Bulak,2023,guru,lk,126
+Bulak,2023,guru,pr,61
+Bulak,2023,pengacara,lk,0
+Bulak,2023,pengacara,pr,0
+Bulak,2023,dokter,lk,21
+Bulak,2023,dokter,pr,5
+Bulak,2023,perawat,lk,9
+Bulak,2023,perawat,pr,5
+Bulak,2023,sopir,lk,24
+Bulak,2023,sopir,pr,0
+Bulak,2023,pedagang,lk,50
+Bulak,2023,pedagang,pr,14
+Bulak,2023,wiraswasta,lk,1502
+Bulak,2023,wiraswasta,pr,188
+Dukuh Pakis,2023,belum_tidak_bekerja,lk,392
+Dukuh Pakis,2023,belum_tidak_bekerja,pr,188
+Dukuh Pakis,2023,mengurus_rt,lk,5
+Dukuh Pakis,2023,mengurus_rt,pr,2882
+Dukuh Pakis,2023,pelajar_mahasiswa,lk,695
+Dukuh Pakis,2023,pelajar_mahasiswa,pr,203
+Dukuh Pakis,2023,pensiunan,lk,248
+Dukuh Pakis,2023,pensiunan,pr,47
+Dukuh Pakis,2023,pns,lk,238
+Dukuh Pakis,2023,pns,pr,51
+Dukuh Pakis,2023,tni,lk,371
+Dukuh Pakis,2023,tni,pr,0
+Dukuh Pakis,2023,polri,lk,50
+Dukuh Pakis,2023,polri,pr,1
+Dukuh Pakis,2023,perdagangan,lk,55
+Dukuh Pakis,2023,perdagangan,pr,10
+Dukuh Pakis,2023,industri,lk,8
+Dukuh Pakis,2023,industri,pr,1
+Dukuh Pakis,2023,konstruksi,lk,13
+Dukuh Pakis,2023,konstruksi,pr,0
+Dukuh Pakis,2023,transportasi,lk,5
+Dukuh Pakis,2023,transportasi,pr,0
+Dukuh Pakis,2023,karyawan_swasta,lk,10032
+Dukuh Pakis,2023,karyawan_swasta,pr,1034
+Dukuh Pakis,2023,karyawan_bumn,lk,78
+Dukuh Pakis,2023,karyawan_bumn,pr,2
+Dukuh Pakis,2023,karyawan_bumd,lk,7
+Dukuh Pakis,2023,karyawan_bumd,pr,1
+Dukuh Pakis,2023,karyawan_honorer,lk,31
+Dukuh Pakis,2023,karyawan_honorer,pr,2
+Dukuh Pakis,2023,buruh_harian,lk,171
+Dukuh Pakis,2023,buruh_harian,pr,9
+Dukuh Pakis,2023,dosen,lk,41
+Dukuh Pakis,2023,dosen,pr,9
+Dukuh Pakis,2023,guru,lk,85
+Dukuh Pakis,2023,guru,pr,63
+Dukuh Pakis,2023,pengacara,lk,14
+Dukuh Pakis,2023,pengacara,pr,0
+Dukuh Pakis,2023,dokter,lk,101
+Dukuh Pakis,2023,dokter,pr,21
+Dukuh Pakis,2023,perawat,lk,5
+Dukuh Pakis,2023,perawat,pr,4
+Dukuh Pakis,2023,sopir,lk,74
+Dukuh Pakis,2023,sopir,pr,1
+Dukuh Pakis,2023,pedagang,lk,137
+Dukuh Pakis,2023,pedagang,pr,23
+Dukuh Pakis,2023,wiraswasta,lk,2330
+Dukuh Pakis,2023,wiraswasta,pr,312
+Gayungan,2023,belum_tidak_bekerja,lk,231
+Gayungan,2023,belum_tidak_bekerja,pr,163
+Gayungan,2023,mengurus_rt,lk,3
+Gayungan,2023,mengurus_rt,pr,1702
+Gayungan,2023,pelajar_mahasiswa,lk,445
+Gayungan,2023,pelajar_mahasiswa,pr,148
+Gayungan,2023,pensiunan,lk,461
+Gayungan,2023,pensiunan,pr,106
+Gayungan,2023,pns,lk,717
+Gayungan,2023,pns,pr,136
+Gayungan,2023,tni,lk,174
+Gayungan,2023,tni,pr,1
+Gayungan,2023,polri,lk,265
+Gayungan,2023,polri,pr,8
+Gayungan,2023,perdagangan,lk,13
+Gayungan,2023,perdagangan,pr,6
+Gayungan,2023,industri,lk,8
+Gayungan,2023,industri,pr,1
+Gayungan,2023,konstruksi,lk,4
+Gayungan,2023,konstruksi,pr,0
+Gayungan,2023,transportasi,lk,3
+Gayungan,2023,transportasi,pr,0
+Gayungan,2023,karyawan_swasta,lk,6845
+Gayungan,2023,karyawan_swasta,pr,812
+Gayungan,2023,karyawan_bumn,lk,177
+Gayungan,2023,karyawan_bumn,pr,14
+Gayungan,2023,karyawan_bumd,lk,15
+Gayungan,2023,karyawan_bumd,pr,3
+Gayungan,2023,karyawan_honorer,lk,36
+Gayungan,2023,karyawan_honorer,pr,7
+Gayungan,2023,buruh_harian,lk,50
+Gayungan,2023,buruh_harian,pr,2
+Gayungan,2023,dosen,lk,101
+Gayungan,2023,dosen,pr,15
+Gayungan,2023,guru,lk,96
+Gayungan,2023,guru,pr,72
+Gayungan,2023,pengacara,lk,9
+Gayungan,2023,pengacara,pr,0
+Gayungan,2023,dokter,lk,106
+Gayungan,2023,dokter,pr,17
+Gayungan,2023,perawat,lk,6
+Gayungan,2023,perawat,pr,4
+Gayungan,2023,sopir,lk,26
+Gayungan,2023,sopir,pr,0
+Gayungan,2023,pedagang,lk,43
+Gayungan,2023,pedagang,pr,12
+Gayungan,2023,wiraswasta,lk,1381
+Gayungan,2023,wiraswasta,pr,243
+Genteng,2023,belum_tidak_bekerja,lk,398
+Genteng,2023,belum_tidak_bekerja,pr,385
+Genteng,2023,mengurus_rt,lk,3
+Genteng,2023,mengurus_rt,pr,3567
+Genteng,2023,pelajar_mahasiswa,lk,694
+Genteng,2023,pelajar_mahasiswa,pr,209
+Genteng,2023,pensiunan,lk,105
+Genteng,2023,pensiunan,pr,47
+Genteng,2023,pns,lk,230
+Genteng,2023,pns,pr,57
+Genteng,2023,tni,lk,60
+Genteng,2023,tni,pr,0
+Genteng,2023,polri,lk,40
+Genteng,2023,polri,pr,2
+Genteng,2023,perdagangan,lk,21
+Genteng,2023,perdagangan,pr,4
+Genteng,2023,industri,lk,3
+Genteng,2023,industri,pr,0
+Genteng,2023,konstruksi,lk,3
+Genteng,2023,konstruksi,pr,0
+Genteng,2023,transportasi,lk,3
+Genteng,2023,transportasi,pr,0
+Genteng,2023,karyawan_swasta,lk,10361
+Genteng,2023,karyawan_swasta,pr,1384
+Genteng,2023,karyawan_bumn,lk,57
+Genteng,2023,karyawan_bumn,pr,4
+Genteng,2023,karyawan_bumd,lk,8
+Genteng,2023,karyawan_bumd,pr,1
+Genteng,2023,karyawan_honorer,lk,32
+Genteng,2023,karyawan_honorer,pr,6
+Genteng,2023,buruh_harian,lk,50
+Genteng,2023,buruh_harian,pr,5
+Genteng,2023,dosen,lk,36
+Genteng,2023,dosen,pr,8
+Genteng,2023,guru,lk,55
+Genteng,2023,guru,pr,96
+Genteng,2023,pengacara,lk,9
+Genteng,2023,pengacara,pr,1
+Genteng,2023,dokter,lk,53
+Genteng,2023,dokter,pr,17
+Genteng,2023,perawat,lk,6
+Genteng,2023,perawat,pr,10
+Genteng,2023,sopir,lk,53
+Genteng,2023,sopir,pr,0
+Genteng,2023,pedagang,lk,118
+Genteng,2023,pedagang,pr,44
+Genteng,2023,wiraswasta,lk,2196
+Genteng,2023,wiraswasta,pr,390
+Gubeng,2023,belum_tidak_bekerja,lk,687
+Gubeng,2023,belum_tidak_bekerja,pr,580
+Gubeng,2023,mengurus_rt,lk,13
+Gubeng,2023,mengurus_rt,pr,6605
+Gubeng,2023,pelajar_mahasiswa,lk,1497
+Gubeng,2023,pelajar_mahasiswa,pr,428
+Gubeng,2023,pensiunan,lk,652
+Gubeng,2023,pensiunan,pr,326
+Gubeng,2023,pns,lk,1593
+Gubeng,2023,pns,pr,408
+Gubeng,2023,tni,lk,211
+Gubeng,2023,tni,pr,1
+Gubeng,2023,polri,lk,102
+Gubeng,2023,polri,pr,4
+Gubeng,2023,perdagangan,lk,45
+Gubeng,2023,perdagangan,pr,15
+Gubeng,2023,industri,lk,7
+Gubeng,2023,industri,pr,5
+Gubeng,2023,konstruksi,lk,4
+Gubeng,2023,konstruksi,pr,0
+Gubeng,2023,transportasi,lk,5
+Gubeng,2023,transportasi,pr,0
+Gubeng,2023,karyawan_swasta,lk,23962
+Gubeng,2023,karyawan_swasta,pr,3234
+Gubeng,2023,karyawan_bumn,lk,161
+Gubeng,2023,karyawan_bumn,pr,14
+Gubeng,2023,karyawan_bumd,lk,25
+Gubeng,2023,karyawan_bumd,pr,1
+Gubeng,2023,karyawan_honorer,lk,42
+Gubeng,2023,karyawan_honorer,pr,14
+Gubeng,2023,buruh_harian,lk,106
+Gubeng,2023,buruh_harian,pr,20
+Gubeng,2023,dosen,lk,195
+Gubeng,2023,dosen,pr,63
+Gubeng,2023,guru,lk,306
+Gubeng,2023,guru,pr,223
+Gubeng,2023,pengacara,lk,8
+Gubeng,2023,pengacara,pr,3
+Gubeng,2023,dokter,lk,283
+Gubeng,2023,dokter,pr,62
+Gubeng,2023,perawat,lk,27
+Gubeng,2023,perawat,pr,27
+Gubeng,2023,sopir,lk,22
+Gubeng,2023,sopir,pr,0
+Gubeng,2023,pedagang,lk,209
+Gubeng,2023,pedagang,pr,67
+Gubeng,2023,wiraswasta,lk,4007
+Gubeng,2023,wiraswasta,pr,753
+Gunung Anyar,2023,belum_tidak_bekerja,lk,361
+Gunung Anyar,2023,belum_tidak_bekerja,pr,222
+Gunung Anyar,2023,mengurus_rt,lk,2
+Gunung Anyar,2023,mengurus_rt,pr,2046
+Gunung Anyar,2023,pelajar_mahasiswa,lk,546
+Gunung Anyar,2023,pelajar_mahasiswa,pr,160
+Gunung Anyar,2023,pensiunan,lk,405
+Gunung Anyar,2023,pensiunan,pr,136
+Gunung Anyar,2023,pns,lk,568
+Gunung Anyar,2023,pns,pr,80
+Gunung Anyar,2023,tni,lk,90
+Gunung Anyar,2023,tni,pr,0
+Gunung Anyar,2023,polri,lk,83
+Gunung Anyar,2023,polri,pr,2
+Gunung Anyar,2023,perdagangan,lk,62
+Gunung Anyar,2023,perdagangan,pr,14
+Gunung Anyar,2023,industri,lk,26
+Gunung Anyar,2023,industri,pr,6
+Gunung Anyar,2023,konstruksi,lk,8
+Gunung Anyar,2023,konstruksi,pr,0
+Gunung Anyar,2023,transportasi,lk,9
+Gunung Anyar,2023,transportasi,pr,0
+Gunung Anyar,2023,karyawan_swasta,lk,10643
+Gunung Anyar,2023,karyawan_swasta,pr,1091
+Gunung Anyar,2023,karyawan_bumn,lk,208
+Gunung Anyar,2023,karyawan_bumn,pr,16
+Gunung Anyar,2023,karyawan_bumd,lk,24
+Gunung Anyar,2023,karyawan_bumd,pr,1
+Gunung Anyar,2023,karyawan_honorer,lk,42
+Gunung Anyar,2023,karyawan_honorer,pr,5
+Gunung Anyar,2023,buruh_harian,lk,71
+Gunung Anyar,2023,buruh_harian,pr,5
+Gunung Anyar,2023,dosen,lk,217
+Gunung Anyar,2023,dosen,pr,28
+Gunung Anyar,2023,guru,lk,166
+Gunung Anyar,2023,guru,pr,95
+Gunung Anyar,2023,pengacara,lk,4
+Gunung Anyar,2023,pengacara,pr,2
+Gunung Anyar,2023,dokter,lk,66
+Gunung Anyar,2023,dokter,pr,19
+Gunung Anyar,2023,perawat,lk,13
+Gunung Anyar,2023,perawat,pr,5
+Gunung Anyar,2023,sopir,lk,37
+Gunung Anyar,2023,sopir,pr,0
+Gunung Anyar,2023,pedagang,lk,79
+Gunung Anyar,2023,pedagang,pr,14
+Gunung Anyar,2023,wiraswasta,lk,2006
+Gunung Anyar,2023,wiraswasta,pr,272
+Jambangan,2023,belum_tidak_bekerja,lk,315
+Jambangan,2023,belum_tidak_bekerja,pr,189
+Jambangan,2023,mengurus_rt,lk,3
+Jambangan,2023,mengurus_rt,pr,1965
+Jambangan,2023,pelajar_mahasiswa,lk,405
+Jambangan,2023,pelajar_mahasiswa,pr,117
+Jambangan,2023,pensiunan,lk,462
+Jambangan,2023,pensiunan,pr,119
+Jambangan,2023,pns,lk,811
+Jambangan,2023,pns,pr,116
+Jambangan,2023,tni,lk,214
+Jambangan,2023,tni,pr,2
+Jambangan,2023,polri,lk,148
+Jambangan,2023,polri,pr,5
+Jambangan,2023,perdagangan,lk,50
+Jambangan,2023,perdagangan,pr,9
+Jambangan,2023,industri,lk,8
+Jambangan,2023,industri,pr,0
+Jambangan,2023,konstruksi,lk,16
+Jambangan,2023,konstruksi,pr,0
+Jambangan,2023,transportasi,lk,13
+Jambangan,2023,transportasi,pr,1
+Jambangan,2023,karyawan_swasta,lk,8804
+Jambangan,2023,karyawan_swasta,pr,834
+Jambangan,2023,karyawan_bumn,lk,281
+Jambangan,2023,karyawan_bumn,pr,15
+Jambangan,2023,karyawan_bumd,lk,21
+Jambangan,2023,karyawan_bumd,pr,1
+Jambangan,2023,karyawan_honorer,lk,59
+Jambangan,2023,karyawan_honorer,pr,6
+Jambangan,2023,buruh_harian,lk,111
+Jambangan,2023,buruh_harian,pr,8
+Jambangan,2023,dosen,lk,90
+Jambangan,2023,dosen,pr,12
+Jambangan,2023,guru,lk,208
+Jambangan,2023,guru,pr,90
+Jambangan,2023,pengacara,lk,18
+Jambangan,2023,pengacara,pr,2
+Jambangan,2023,dokter,lk,45
+Jambangan,2023,dokter,pr,12
+Jambangan,2023,perawat,lk,17
+Jambangan,2023,perawat,pr,7
+Jambangan,2023,sopir,lk,38
+Jambangan,2023,sopir,pr,0
+Jambangan,2023,pedagang,lk,143
+Jambangan,2023,pedagang,pr,34
+Jambangan,2023,wiraswasta,lk,1579
+Jambangan,2023,wiraswasta,pr,220
+Karang Pilang,2023,belum_tidak_bekerja,lk,464
+Karang Pilang,2023,belum_tidak_bekerja,pr,234
+Karang Pilang,2023,mengurus_rt,lk,1
+Karang Pilang,2023,mengurus_rt,pr,3020
+Karang Pilang,2023,pelajar_mahasiswa,lk,809
+Karang Pilang,2023,pelajar_mahasiswa,pr,174
+Karang Pilang,2023,pensiunan,lk,610
+Karang Pilang,2023,pensiunan,pr,116
+Karang Pilang,2023,pns,lk,667
+Karang Pilang,2023,pns,pr,125
+Karang Pilang,2023,tni,lk,776
+Karang Pilang,2023,tni,pr,1
+Karang Pilang,2023,polri,lk,141
+Karang Pilang,2023,polri,pr,3
+Karang Pilang,2023,perdagangan,lk,58
+Karang Pilang,2023,perdagangan,pr,19
+Karang Pilang,2023,industri,lk,23
+Karang Pilang,2023,industri,pr,0
+Karang Pilang,2023,konstruksi,lk,23
+Karang Pilang,2023,konstruksi,pr,1
+Karang Pilang,2023,transportasi,lk,12
+Karang Pilang,2023,transportasi,pr,1
+Karang Pilang,2023,karyawan_swasta,lk,13040
+Karang Pilang,2023,karyawan_swasta,pr,1299
+Karang Pilang,2023,karyawan_bumn,lk,226
+Karang Pilang,2023,karyawan_bumn,pr,15
+Karang Pilang,2023,karyawan_bumd,lk,34
+Karang Pilang,2023,karyawan_bumd,pr,0
+Karang Pilang,2023,karyawan_honorer,lk,54
+Karang Pilang,2023,karyawan_honorer,pr,3
+Karang Pilang,2023,buruh_harian,lk,117
+Karang Pilang,2023,buruh_harian,pr,12
+Karang Pilang,2023,dosen,lk,77
+Karang Pilang,2023,dosen,pr,17
+Karang Pilang,2023,guru,lk,230
+Karang Pilang,2023,guru,pr,140
+Karang Pilang,2023,pengacara,lk,7
+Karang Pilang,2023,pengacara,pr,1
+Karang Pilang,2023,dokter,lk,29
+Karang Pilang,2023,dokter,pr,14
+Karang Pilang,2023,perawat,lk,18
+Karang Pilang,2023,perawat,pr,14
+Karang Pilang,2023,sopir,lk,75
+Karang Pilang,2023,sopir,pr,1
+Karang Pilang,2023,pedagang,lk,90
+Karang Pilang,2023,pedagang,pr,20
+Karang Pilang,2023,wiraswasta,lk,1988
+Karang Pilang,2023,wiraswasta,pr,314
+Kenjeran,2023,belum_tidak_bekerja,lk,1147
+Kenjeran,2023,belum_tidak_bekerja,pr,466
+Kenjeran,2023,mengurus_rt,lk,12
+Kenjeran,2023,mengurus_rt,pr,7550
+Kenjeran,2023,pelajar_mahasiswa,lk,2185
+Kenjeran,2023,pelajar_mahasiswa,pr,369
+Kenjeran,2023,pensiunan,lk,468
+Kenjeran,2023,pensiunan,pr,61
+Kenjeran,2023,pns,lk,740
+Kenjeran,2023,pns,pr,96
+Kenjeran,2023,tni,lk,978
+Kenjeran,2023,tni,pr,4
+Kenjeran,2023,polri,lk,157
+Kenjeran,2023,polri,pr,3
+Kenjeran,2023,perdagangan,lk,49
+Kenjeran,2023,perdagangan,pr,5
+Kenjeran,2023,industri,lk,13
+Kenjeran,2023,industri,pr,0
+Kenjeran,2023,konstruksi,lk,3
+Kenjeran,2023,konstruksi,pr,0
+Kenjeran,2023,transportasi,lk,13
+Kenjeran,2023,transportasi,pr,0
+Kenjeran,2023,karyawan_swasta,lk,31303
+Kenjeran,2023,karyawan_swasta,pr,1757
+Kenjeran,2023,karyawan_bumn,lk,92
+Kenjeran,2023,karyawan_bumn,pr,3
+Kenjeran,2023,karyawan_bumd,lk,8
+Kenjeran,2023,karyawan_bumd,pr,1
+Kenjeran,2023,karyawan_honorer,lk,34
+Kenjeran,2023,karyawan_honorer,pr,1
+Kenjeran,2023,buruh_harian,lk,261
+Kenjeran,2023,buruh_harian,pr,12
+Kenjeran,2023,dosen,lk,62
+Kenjeran,2023,dosen,pr,3
+Kenjeran,2023,guru,lk,327
+Kenjeran,2023,guru,pr,147
+Kenjeran,2023,pengacara,lk,4
+Kenjeran,2023,pengacara,pr,0
+Kenjeran,2023,dokter,lk,16
+Kenjeran,2023,dokter,pr,2
+Kenjeran,2023,perawat,lk,37
+Kenjeran,2023,perawat,pr,20
+Kenjeran,2023,sopir,lk,127
+Kenjeran,2023,sopir,pr,0
+Kenjeran,2023,pedagang,lk,193
+Kenjeran,2023,pedagang,pr,38
+Kenjeran,2023,wiraswasta,lk,6506
+Kenjeran,2023,wiraswasta,pr,679
+Krembangan,2023,belum_tidak_bekerja,lk,1788
+Krembangan,2023,belum_tidak_bekerja,pr,985
+Krembangan,2023,mengurus_rt,lk,10
+Krembangan,2023,mengurus_rt,pr,6213
+Krembangan,2023,pelajar_mahasiswa,lk,1635
+Krembangan,2023,pelajar_mahasiswa,pr,398
+Krembangan,2023,pensiunan,lk,296
+Krembangan,2023,pensiunan,pr,51
+Krembangan,2023,pns,lk,524
+Krembangan,2023,pns,pr,86
+Krembangan,2023,tni,lk,467
+Krembangan,2023,tni,pr,3
+Krembangan,2023,polri,lk,265
+Krembangan,2023,polri,pr,6
+Krembangan,2023,perdagangan,lk,43
+Krembangan,2023,perdagangan,pr,5
+Krembangan,2023,industri,lk,5
+Krembangan,2023,industri,pr,0
+Krembangan,2023,konstruksi,lk,2
+Krembangan,2023,konstruksi,pr,0
+Krembangan,2023,transportasi,lk,7
+Krembangan,2023,transportasi,pr,0
+Krembangan,2023,karyawan_swasta,lk,19167
+Krembangan,2023,karyawan_swasta,pr,1576
+Krembangan,2023,karyawan_bumn,lk,62
+Krembangan,2023,karyawan_bumn,pr,7
+Krembangan,2023,karyawan_bumd,lk,6
+Krembangan,2023,karyawan_bumd,pr,0
+Krembangan,2023,karyawan_honorer,lk,18
+Krembangan,2023,karyawan_honorer,pr,3
+Krembangan,2023,buruh_harian,lk,126
+Krembangan,2023,buruh_harian,pr,10
+Krembangan,2023,dosen,lk,33
+Krembangan,2023,dosen,pr,8
+Krembangan,2023,guru,lk,155
+Krembangan,2023,guru,pr,126
+Krembangan,2023,pengacara,lk,1
+Krembangan,2023,pengacara,pr,0
+Krembangan,2023,dokter,lk,27
+Krembangan,2023,dokter,pr,10
+Krembangan,2023,perawat,lk,8
+Krembangan,2023,perawat,pr,8
+Krembangan,2023,sopir,lk,43
+Krembangan,2023,sopir,pr,0
+Krembangan,2023,pedagang,lk,61
+Krembangan,2023,pedagang,pr,5
+Krembangan,2023,wiraswasta,lk,3758
+Krembangan,2023,wiraswasta,pr,690
+Lakarsantri,2023,belum_tidak_bekerja,lk,563
+Lakarsantri,2023,belum_tidak_bekerja,pr,225
+Lakarsantri,2023,mengurus_rt,lk,1
+Lakarsantri,2023,mengurus_rt,pr,2538
+Lakarsantri,2023,pelajar_mahasiswa,lk,824
+Lakarsantri,2023,pelajar_mahasiswa,pr,157
+Lakarsantri,2023,pensiunan,lk,213
+Lakarsantri,2023,pensiunan,pr,18
+Lakarsantri,2023,pns,lk,289
+Lakarsantri,2023,pns,pr,42
+Lakarsantri,2023,tni,lk,249
+Lakarsantri,2023,tni,pr,1
+Lakarsantri,2023,polri,lk,246
+Lakarsantri,2023,polri,pr,3
+Lakarsantri,2023,perdagangan,lk,40
+Lakarsantri,2023,perdagangan,pr,9
+Lakarsantri,2023,industri,lk,3
+Lakarsantri,2023,industri,pr,0
+Lakarsantri,2023,konstruksi,lk,8
+Lakarsantri,2023,konstruksi,pr,0
+Lakarsantri,2023,transportasi,lk,4
+Lakarsantri,2023,transportasi,pr,0
+Lakarsantri,2023,karyawan_swasta,lk,12108
+Lakarsantri,2023,karyawan_swasta,pr,689
+Lakarsantri,2023,karyawan_bumn,lk,61
+Lakarsantri,2023,karyawan_bumn,pr,4
+Lakarsantri,2023,karyawan_bumd,lk,6
+Lakarsantri,2023,karyawan_bumd,pr,0
+Lakarsantri,2023,karyawan_honorer,lk,20
+Lakarsantri,2023,karyawan_honorer,pr,1
+Lakarsantri,2023,buruh_harian,lk,75
+Lakarsantri,2023,buruh_harian,pr,4
+Lakarsantri,2023,dosen,lk,42
+Lakarsantri,2023,dosen,pr,11
+Lakarsantri,2023,guru,lk,146
+Lakarsantri,2023,guru,pr,47
+Lakarsantri,2023,pengacara,lk,1
+Lakarsantri,2023,pengacara,pr,1
+Lakarsantri,2023,dokter,lk,41
+Lakarsantri,2023,dokter,pr,8
+Lakarsantri,2023,perawat,lk,11
+Lakarsantri,2023,perawat,pr,5
+Lakarsantri,2023,sopir,lk,30
+Lakarsantri,2023,sopir,pr,0
+Lakarsantri,2023,pedagang,lk,39
+Lakarsantri,2023,pedagang,pr,8
+Lakarsantri,2023,wiraswasta,lk,1733
+Lakarsantri,2023,wiraswasta,pr,202
+Mulyorejo,2023,belum_tidak_bekerja,lk,582
+Mulyorejo,2023,belum_tidak_bekerja,pr,320
+Mulyorejo,2023,mengurus_rt,lk,5
+Mulyorejo,2023,mengurus_rt,pr,3823
+Mulyorejo,2023,pelajar_mahasiswa,lk,1204
+Mulyorejo,2023,pelajar_mahasiswa,pr,428
+Mulyorejo,2023,pensiunan,lk,325
+Mulyorejo,2023,pensiunan,pr,99
+Mulyorejo,2023,pns,lk,626
+Mulyorejo,2023,pns,pr,125
+Mulyorejo,2023,tni,lk,93
+Mulyorejo,2023,tni,pr,1
+Mulyorejo,2023,polri,lk,51
+Mulyorejo,2023,polri,pr,1
+Mulyorejo,2023,perdagangan,lk,38
+Mulyorejo,2023,perdagangan,pr,11
+Mulyorejo,2023,industri,lk,8
+Mulyorejo,2023,industri,pr,1
+Mulyorejo,2023,konstruksi,lk,2
+Mulyorejo,2023,konstruksi,pr,0
+Mulyorejo,2023,transportasi,lk,6
+Mulyorejo,2023,transportasi,pr,0
+Mulyorejo,2023,karyawan_swasta,lk,14575
+Mulyorejo,2023,karyawan_swasta,pr,1532
+Mulyorejo,2023,karyawan_bumn,lk,126
+Mulyorejo,2023,karyawan_bumn,pr,5
+Mulyorejo,2023,karyawan_bumd,lk,15
+Mulyorejo,2023,karyawan_bumd,pr,2
+Mulyorejo,2023,karyawan_honorer,lk,36
+Mulyorejo,2023,karyawan_honorer,pr,3
+Mulyorejo,2023,buruh_harian,lk,65
+Mulyorejo,2023,buruh_harian,pr,3
+Mulyorejo,2023,dosen,lk,190
+Mulyorejo,2023,dosen,pr,30
+Mulyorejo,2023,guru,lk,187
+Mulyorejo,2023,guru,pr,106
+Mulyorejo,2023,pengacara,lk,9
+Mulyorejo,2023,pengacara,pr,1
+Mulyorejo,2023,dokter,lk,298
+Mulyorejo,2023,dokter,pr,67
+Mulyorejo,2023,perawat,lk,15
+Mulyorejo,2023,perawat,pr,8
+Mulyorejo,2023,sopir,lk,43
+Mulyorejo,2023,sopir,pr,0
+Mulyorejo,2023,pedagang,lk,110
+Mulyorejo,2023,pedagang,pr,27
+Mulyorejo,2023,wiraswasta,lk,3742
+Mulyorejo,2023,wiraswasta,pr,516
+Pabean Cantian,2023,belum_tidak_bekerja,lk,786
+Pabean Cantian,2023,belum_tidak_bekerja,pr,674
+Pabean Cantian,2023,mengurus_rt,lk,12
+Pabean Cantian,2023,mengurus_rt,pr,4591
+Pabean Cantian,2023,pelajar_mahasiswa,lk,837
+Pabean Cantian,2023,pelajar_mahasiswa,pr,219
+Pabean Cantian,2023,pensiunan,lk,174
+Pabean Cantian,2023,pensiunan,pr,38
+Pabean Cantian,2023,pns,lk,257
+Pabean Cantian,2023,pns,pr,46
+Pabean Cantian,2023,tni,lk,199
+Pabean Cantian,2023,tni,pr,0
+Pabean Cantian,2023,polri,lk,38
+Pabean Cantian,2023,polri,pr,1
+Pabean Cantian,2023,perdagangan,lk,37
+Pabean Cantian,2023,perdagangan,pr,10
+Pabean Cantian,2023,industri,lk,4
+Pabean Cantian,2023,industri,pr,0
+Pabean Cantian,2023,konstruksi,lk,9
+Pabean Cantian,2023,konstruksi,pr,0
+Pabean Cantian,2023,transportasi,lk,6
+Pabean Cantian,2023,transportasi,pr,0
+Pabean Cantian,2023,karyawan_swasta,lk,12412
+Pabean Cantian,2023,karyawan_swasta,pr,1017
+Pabean Cantian,2023,karyawan_bumn,lk,42
+Pabean Cantian,2023,karyawan_bumn,pr,3
+Pabean Cantian,2023,karyawan_bumd,lk,3
+Pabean Cantian,2023,karyawan_bumd,pr,1
+Pabean Cantian,2023,karyawan_honorer,lk,11
+Pabean Cantian,2023,karyawan_honorer,pr,4
+Pabean Cantian,2023,buruh_harian,lk,256
+Pabean Cantian,2023,buruh_harian,pr,19
+Pabean Cantian,2023,dosen,lk,15
+Pabean Cantian,2023,dosen,pr,5
+Pabean Cantian,2023,guru,lk,84
+Pabean Cantian,2023,guru,pr,79
+Pabean Cantian,2023,pengacara,lk,4
+Pabean Cantian,2023,pengacara,pr,0
+Pabean Cantian,2023,dokter,lk,29
+Pabean Cantian,2023,dokter,pr,9
+Pabean Cantian,2023,perawat,lk,5
+Pabean Cantian,2023,perawat,pr,7
+Pabean Cantian,2023,sopir,lk,40
+Pabean Cantian,2023,sopir,pr,0
+Pabean Cantian,2023,pedagang,lk,324
+Pabean Cantian,2023,pedagang,pr,81
+Pabean Cantian,2023,wiraswasta,lk,2660
+Pabean Cantian,2023,wiraswasta,pr,427
+Pakal,2023,belum_tidak_bekerja,lk,278
+Pakal,2023,belum_tidak_bekerja,pr,173
+Pakal,2023,mengurus_rt,lk,4
+Pakal,2023,mengurus_rt,pr,2107
+Pakal,2023,pelajar_mahasiswa,lk,553
+Pakal,2023,pelajar_mahasiswa,pr,118
+Pakal,2023,pensiunan,lk,218
+Pakal,2023,pensiunan,pr,26
+Pakal,2023,pns,lk,470
+Pakal,2023,pns,pr,45
+Pakal,2023,tni,lk,203
+Pakal,2023,tni,pr,0
+Pakal,2023,polri,lk,188
+Pakal,2023,polri,pr,2
+Pakal,2023,perdagangan,lk,49
+Pakal,2023,perdagangan,pr,8
+Pakal,2023,industri,lk,9
+Pakal,2023,industri,pr,1
+Pakal,2023,konstruksi,lk,5
+Pakal,2023,konstruksi,pr,0
+Pakal,2023,transportasi,lk,1
+Pakal,2023,transportasi,pr,1
+Pakal,2023,karyawan_swasta,lk,11597
+Pakal,2023,karyawan_swasta,pr,769
+Pakal,2023,karyawan_bumn,lk,105
+Pakal,2023,karyawan_bumn,pr,4
+Pakal,2023,karyawan_bumd,lk,9
+Pakal,2023,karyawan_bumd,pr,1
+Pakal,2023,karyawan_honorer,lk,23
+Pakal,2023,karyawan_honorer,pr,0
+Pakal,2023,buruh_harian,lk,59
+Pakal,2023,buruh_harian,pr,4
+Pakal,2023,dosen,lk,68
+Pakal,2023,dosen,pr,7
+Pakal,2023,guru,lk,244
+Pakal,2023,guru,pr,87
+Pakal,2023,pengacara,lk,4
+Pakal,2023,pengacara,pr,1
+Pakal,2023,dokter,lk,16
+Pakal,2023,dokter,pr,5
+Pakal,2023,perawat,lk,20
+Pakal,2023,perawat,pr,7
+Pakal,2023,sopir,lk,49
+Pakal,2023,sopir,pr,0
+Pakal,2023,pedagang,lk,66
+Pakal,2023,pedagang,pr,32
+Pakal,2023,wiraswasta,lk,1620
+Pakal,2023,wiraswasta,pr,178
+Rungkut,2023,belum_tidak_bekerja,lk,444
+Rungkut,2023,belum_tidak_bekerja,pr,265
+Rungkut,2023,mengurus_rt,lk,9
+Rungkut,2023,mengurus_rt,pr,4282
+Rungkut,2023,pelajar_mahasiswa,lk,1407
+Rungkut,2023,pelajar_mahasiswa,pr,331
+Rungkut,2023,pensiunan,lk,668
+Rungkut,2023,pensiunan,pr,194
+Rungkut,2023,pns,lk,1230
+Rungkut,2023,pns,pr,233
+Rungkut,2023,tni,lk,165
+Rungkut,2023,tni,pr,3
+Rungkut,2023,polri,lk,112
+Rungkut,2023,polri,pr,5
+Rungkut,2023,perdagangan,lk,62
+Rungkut,2023,perdagangan,pr,26
+Rungkut,2023,industri,lk,13
+Rungkut,2023,industri,pr,5
+Rungkut,2023,konstruksi,lk,13
+Rungkut,2023,konstruksi,pr,0
+Rungkut,2023,transportasi,lk,5
+Rungkut,2023,transportasi,pr,0
+Rungkut,2023,karyawan_swasta,lk,20916
+Rungkut,2023,karyawan_swasta,pr,2125
+Rungkut,2023,karyawan_bumn,lk,340
+Rungkut,2023,karyawan_bumn,pr,22
+Rungkut,2023,karyawan_bumd,lk,38
+Rungkut,2023,karyawan_bumd,pr,3
+Rungkut,2023,karyawan_honorer,lk,73
+Rungkut,2023,karyawan_honorer,pr,15
+Rungkut,2023,buruh_harian,lk,116
+Rungkut,2023,buruh_harian,pr,4
+Rungkut,2023,dosen,lk,430
+Rungkut,2023,dosen,pr,92
+Rungkut,2023,guru,lk,323
+Rungkut,2023,guru,pr,190
+Rungkut,2023,pengacara,lk,12
+Rungkut,2023,pengacara,pr,0
+Rungkut,2023,dokter,lk,146
+Rungkut,2023,dokter,pr,39
+Rungkut,2023,perawat,lk,37
+Rungkut,2023,perawat,pr,14
+Rungkut,2023,sopir,lk,84
+Rungkut,2023,sopir,pr,0
+Rungkut,2023,pedagang,lk,127
+Rungkut,2023,pedagang,pr,30
+Rungkut,2023,wiraswasta,lk,4308
+Rungkut,2023,wiraswasta,pr,616
+Sambikerep,2023,belum_tidak_bekerja,lk,248
+Sambikerep,2023,belum_tidak_bekerja,pr,144
+Sambikerep,2023,mengurus_rt,lk,4
+Sambikerep,2023,mengurus_rt,pr,2743
+Sambikerep,2023,pelajar_mahasiswa,lk,573
+Sambikerep,2023,pelajar_mahasiswa,pr,168
+Sambikerep,2023,pensiunan,lk,317
+Sambikerep,2023,pensiunan,pr,47
+Sambikerep,2023,pns,lk,366
+Sambikerep,2023,pns,pr,56
+Sambikerep,2023,tni,lk,142
+Sambikerep,2023,tni,pr,0
+Sambikerep,2023,polri,lk,81
+Sambikerep,2023,polri,pr,0
+Sambikerep,2023,perdagangan,lk,31
+Sambikerep,2023,perdagangan,pr,4
+Sambikerep,2023,industri,lk,2
+Sambikerep,2023,industri,pr,0
+Sambikerep,2023,konstruksi,lk,1
+Sambikerep,2023,konstruksi,pr,0
+Sambikerep,2023,transportasi,lk,3
+Sambikerep,2023,transportasi,pr,0
+Sambikerep,2023,karyawan_swasta,lk,12929
+Sambikerep,2023,karyawan_swasta,pr,837
+Sambikerep,2023,karyawan_bumn,lk,61
+Sambikerep,2023,karyawan_bumn,pr,4
+Sambikerep,2023,karyawan_bumd,lk,5
+Sambikerep,2023,karyawan_bumd,pr,0
+Sambikerep,2023,karyawan_honorer,lk,17
+Sambikerep,2023,karyawan_honorer,pr,1
+Sambikerep,2023,buruh_harian,lk,40
+Sambikerep,2023,buruh_harian,pr,1
+Sambikerep,2023,dosen,lk,55
+Sambikerep,2023,dosen,pr,8
+Sambikerep,2023,guru,lk,163
+Sambikerep,2023,guru,pr,63
+Sambikerep,2023,pengacara,lk,6
+Sambikerep,2023,pengacara,pr,0
+Sambikerep,2023,dokter,lk,54
+Sambikerep,2023,dokter,pr,9
+Sambikerep,2023,perawat,lk,5
+Sambikerep,2023,perawat,pr,3
+Sambikerep,2023,sopir,lk,22
+Sambikerep,2023,sopir,pr,0
+Sambikerep,2023,pedagang,lk,109
+Sambikerep,2023,pedagang,pr,25
+Sambikerep,2023,wiraswasta,lk,2384
+Sambikerep,2023,wiraswasta,pr,276
+Sawahan,2023,belum_tidak_bekerja,lk,2058
+Sawahan,2023,belum_tidak_bekerja,pr,1246
+Sawahan,2023,mengurus_rt,lk,12
+Sawahan,2023,mengurus_rt,pr,11037
+Sawahan,2023,pelajar_mahasiswa,lk,2010
+Sawahan,2023,pelajar_mahasiswa,pr,564
+Sawahan,2023,pensiunan,lk,576
+Sawahan,2023,pensiunan,pr,161
+Sawahan,2023,pns,lk,1229
+Sawahan,2023,pns,pr,264
+Sawahan,2023,tni,lk,437
+Sawahan,2023,tni,pr,1
+Sawahan,2023,polri,lk,169
+Sawahan,2023,polri,pr,5
+Sawahan,2023,perdagangan,lk,36
+Sawahan,2023,perdagangan,pr,6
+Sawahan,2023,industri,lk,4
+Sawahan,2023,industri,pr,2
+Sawahan,2023,konstruksi,lk,8
+Sawahan,2023,konstruksi,pr,0
+Sawahan,2023,transportasi,lk,9
+Sawahan,2023,transportasi,pr,0
+Sawahan,2023,karyawan_swasta,lk,35447
+Sawahan,2023,karyawan_swasta,pr,3561
+Sawahan,2023,karyawan_bumn,lk,140
+Sawahan,2023,karyawan_bumn,pr,3
+Sawahan,2023,karyawan_bumd,lk,7
+Sawahan,2023,karyawan_bumd,pr,2
+Sawahan,2023,karyawan_honorer,lk,54
+Sawahan,2023,karyawan_honorer,pr,8
+Sawahan,2023,buruh_harian,lk,260
+Sawahan,2023,buruh_harian,pr,56
+Sawahan,2023,dosen,lk,77
+Sawahan,2023,dosen,pr,28
+Sawahan,2023,guru,lk,341
+Sawahan,2023,guru,pr,252
+Sawahan,2023,pengacara,lk,8
+Sawahan,2023,pengacara,pr,1
+Sawahan,2023,dokter,lk,78
+Sawahan,2023,dokter,pr,22
+Sawahan,2023,perawat,lk,18
+Sawahan,2023,perawat,pr,30
+Sawahan,2023,sopir,lk,59
+Sawahan,2023,sopir,pr,0
+Sawahan,2023,pedagang,lk,382
+Sawahan,2023,pedagang,pr,143
+Sawahan,2023,wiraswasta,lk,6070
+Sawahan,2023,wiraswasta,pr,1052
+Semampir,2023,belum_tidak_bekerja,lk,1334
+Semampir,2023,belum_tidak_bekerja,pr,1468
+Semampir,2023,mengurus_rt,lk,34
+Semampir,2023,mengurus_rt,pr,10247
+Semampir,2023,pelajar_mahasiswa,lk,1906
+Semampir,2023,pelajar_mahasiswa,pr,539
+Semampir,2023,pensiunan,lk,533
+Semampir,2023,pensiunan,pr,92
+Semampir,2023,pns,lk,376
+Semampir,2023,pns,pr,78
+Semampir,2023,tni,lk,1042
+Semampir,2023,tni,pr,3
+Semampir,2023,polri,lk,81
+Semampir,2023,polri,pr,0
+Semampir,2023,perdagangan,lk,47
+Semampir,2023,perdagangan,pr,6
+Semampir,2023,industri,lk,2
+Semampir,2023,industri,pr,1
+Semampir,2023,konstruksi,lk,3
+Semampir,2023,konstruksi,pr,0
+Semampir,2023,transportasi,lk,14
+Semampir,2023,transportasi,pr,0
+Semampir,2023,karyawan_swasta,lk,28945
+Semampir,2023,karyawan_swasta,pr,1371
+Semampir,2023,karyawan_bumn,lk,83
+Semampir,2023,karyawan_bumn,pr,4
+Semampir,2023,karyawan_bumd,lk,6
+Semampir,2023,karyawan_bumd,pr,0
+Semampir,2023,karyawan_honorer,lk,33
+Semampir,2023,karyawan_honorer,pr,1
+Semampir,2023,buruh_harian,lk,609
+Semampir,2023,buruh_harian,pr,24
+Semampir,2023,dosen,lk,33
+Semampir,2023,dosen,pr,3
+Semampir,2023,guru,lk,199
+Semampir,2023,guru,pr,156
+Semampir,2023,pengacara,lk,3
+Semampir,2023,pengacara,pr,1
+Semampir,2023,dokter,lk,21
+Semampir,2023,dokter,pr,7
+Semampir,2023,perawat,lk,12
+Semampir,2023,perawat,pr,8
+Semampir,2023,sopir,lk,34
+Semampir,2023,sopir,pr,0
+Semampir,2023,pedagang,lk,178
+Semampir,2023,pedagang,pr,32
+Semampir,2023,wiraswasta,lk,7840
+Semampir,2023,wiraswasta,pr,917
+Simokerto,2023,belum_tidak_bekerja,lk,920
+Simokerto,2023,belum_tidak_bekerja,pr,835
+Simokerto,2023,mengurus_rt,lk,16
+Simokerto,2023,mengurus_rt,pr,5692
+Simokerto,2023,pelajar_mahasiswa,lk,982
+Simokerto,2023,pelajar_mahasiswa,pr,324
+Simokerto,2023,pensiunan,lk,132
+Simokerto,2023,pensiunan,pr,45
+Simokerto,2023,pns,lk,243
+Simokerto,2023,pns,pr,34
+Simokerto,2023,tni,lk,112
+Simokerto,2023,tni,pr,0
+Simokerto,2023,polri,lk,49
+Simokerto,2023,polri,pr,0
+Simokerto,2023,perdagangan,lk,39
+Simokerto,2023,perdagangan,pr,5
+Simokerto,2023,industri,lk,3
+Simokerto,2023,industri,pr,1
+Simokerto,2023,konstruksi,lk,0
+Simokerto,2023,konstruksi,pr,0
+Simokerto,2023,transportasi,lk,9
+Simokerto,2023,transportasi,pr,0
+Simokerto,2023,karyawan_swasta,lk,15580
+Simokerto,2023,karyawan_swasta,pr,1747
+Simokerto,2023,karyawan_bumn,lk,37
+Simokerto,2023,karyawan_bumn,pr,0
+Simokerto,2023,karyawan_bumd,lk,4
+Simokerto,2023,karyawan_bumd,pr,0
+Simokerto,2023,karyawan_honorer,lk,23
+Simokerto,2023,karyawan_honorer,pr,8
+Simokerto,2023,buruh_harian,lk,67
+Simokerto,2023,buruh_harian,pr,9
+Simokerto,2023,dosen,lk,30
+Simokerto,2023,dosen,pr,7
+Simokerto,2023,guru,lk,130
+Simokerto,2023,guru,pr,88
+Simokerto,2023,pengacara,lk,4
+Simokerto,2023,pengacara,pr,0
+Simokerto,2023,dokter,lk,23
+Simokerto,2023,dokter,pr,5
+Simokerto,2023,perawat,lk,8
+Simokerto,2023,perawat,pr,7
+Simokerto,2023,sopir,lk,59
+Simokerto,2023,sopir,pr,0
+Simokerto,2023,pedagang,lk,162
+Simokerto,2023,pedagang,pr,35
+Simokerto,2023,wiraswasta,lk,4344
+Simokerto,2023,wiraswasta,pr,587
+Sukolilo,2023,belum_tidak_bekerja,lk,741
+Sukolilo,2023,belum_tidak_bekerja,pr,395
+Sukolilo,2023,mengurus_rt,lk,9
+Sukolilo,2023,mengurus_rt,pr,4496
+Sukolilo,2023,pelajar_mahasiswa,lk,1861
+Sukolilo,2023,pelajar_mahasiswa,pr,495
+Sukolilo,2023,pensiunan,lk,558
+Sukolilo,2023,pensiunan,pr,133
+Sukolilo,2023,pns,lk,1238
+Sukolilo,2023,pns,pr,203
+Sukolilo,2023,tni,lk,256
+Sukolilo,2023,tni,pr,1
+Sukolilo,2023,polri,lk,162
+Sukolilo,2023,polri,pr,1
+Sukolilo,2023,perdagangan,lk,78
+Sukolilo,2023,perdagangan,pr,25
+Sukolilo,2023,industri,lk,21
+Sukolilo,2023,industri,pr,0
+Sukolilo,2023,konstruksi,lk,17
+Sukolilo,2023,konstruksi,pr,0
+Sukolilo,2023,transportasi,lk,3
+Sukolilo,2023,transportasi,pr,0
+Sukolilo,2023,karyawan_swasta,lk,17577
+Sukolilo,2023,karyawan_swasta,pr,1764
+Sukolilo,2023,karyawan_bumn,lk,257
+Sukolilo,2023,karyawan_bumn,pr,12
+Sukolilo,2023,karyawan_bumd,lk,30
+Sukolilo,2023,karyawan_bumd,pr,4
+Sukolilo,2023,karyawan_honorer,lk,66
+Sukolilo,2023,karyawan_honorer,pr,6
+Sukolilo,2023,buruh_harian,lk,113
+Sukolilo,2023,buruh_harian,pr,7
+Sukolilo,2023,dosen,lk,478
+Sukolilo,2023,dosen,pr,92
+Sukolilo,2023,guru,lk,324
+Sukolilo,2023,guru,pr,164
+Sukolilo,2023,pengacara,lk,10
+Sukolilo,2023,pengacara,pr,0
+Sukolilo,2023,dokter,lk,270
+Sukolilo,2023,dokter,pr,71
+Sukolilo,2023,perawat,lk,24
+Sukolilo,2023,perawat,pr,8
+Sukolilo,2023,sopir,lk,66
+Sukolilo,2023,sopir,pr,0
+Sukolilo,2023,pedagang,lk,99
+Sukolilo,2023,pedagang,pr,19
+Sukolilo,2023,wiraswasta,lk,4817
+Sukolilo,2023,wiraswasta,pr,708
+Sukomanunggal,2023,belum_tidak_bekerja,lk,793
+Sukomanunggal,2023,belum_tidak_bekerja,pr,391
+Sukomanunggal,2023,mengurus_rt,lk,10
+Sukomanunggal,2023,mengurus_rt,pr,4864
+Sukomanunggal,2023,pelajar_mahasiswa,lk,1191
+Sukomanunggal,2023,pelajar_mahasiswa,pr,312
+Sukomanunggal,2023,pensiunan,lk,301
+Sukomanunggal,2023,pensiunan,pr,91
+Sukomanunggal,2023,pns,lk,462
+Sukomanunggal,2023,pns,pr,76
+Sukomanunggal,2023,tni,lk,195
+Sukomanunggal,2023,tni,pr,2
+Sukomanunggal,2023,polri,lk,100
+Sukomanunggal,2023,polri,pr,0
+Sukomanunggal,2023,perdagangan,lk,110
+Sukomanunggal,2023,perdagangan,pr,21
+Sukomanunggal,2023,industri,lk,20
+Sukomanunggal,2023,industri,pr,0
+Sukomanunggal,2023,konstruksi,lk,5
+Sukomanunggal,2023,konstruksi,pr,0
+Sukomanunggal,2023,transportasi,lk,8
+Sukomanunggal,2023,transportasi,pr,0
+Sukomanunggal,2023,karyawan_swasta,lk,18520
+Sukomanunggal,2023,karyawan_swasta,pr,1418
+Sukomanunggal,2023,karyawan_bumn,lk,93
+Sukomanunggal,2023,karyawan_bumn,pr,3
+Sukomanunggal,2023,karyawan_bumd,lk,2
+Sukomanunggal,2023,karyawan_bumd,pr,2
+Sukomanunggal,2023,karyawan_honorer,lk,43
+Sukomanunggal,2023,karyawan_honorer,pr,6
+Sukomanunggal,2023,buruh_harian,lk,149
+Sukomanunggal,2023,buruh_harian,pr,21
+Sukomanunggal,2023,dosen,lk,46
+Sukomanunggal,2023,dosen,pr,11
+Sukomanunggal,2023,guru,lk,150
+Sukomanunggal,2023,guru,pr,114
+Sukomanunggal,2023,pengacara,lk,8
+Sukomanunggal,2023,pengacara,pr,2
+Sukomanunggal,2023,dokter,lk,65
+Sukomanunggal,2023,dokter,pr,19
+Sukomanunggal,2023,perawat,lk,17
+Sukomanunggal,2023,perawat,pr,8
+Sukomanunggal,2023,sopir,lk,113
+Sukomanunggal,2023,sopir,pr,0
+Sukomanunggal,2023,pedagang,lk,248
+Sukomanunggal,2023,pedagang,pr,51
+Sukomanunggal,2023,wiraswasta,lk,4214
+Sukomanunggal,2023,wiraswasta,pr,505
+Tambaksari,2023,belum_tidak_bekerja,lk,2514
+Tambaksari,2023,belum_tidak_bekerja,pr,1785
+Tambaksari,2023,mengurus_rt,lk,24
+Tambaksari,2023,mengurus_rt,pr,11158
+Tambaksari,2023,pelajar_mahasiswa,lk,2400
+Tambaksari,2023,pelajar_mahasiswa,pr,599
+Tambaksari,2023,pensiunan,lk,663
+Tambaksari,2023,pensiunan,pr,260
+Tambaksari,2023,pns,lk,1597
+Tambaksari,2023,pns,pr,309
+Tambaksari,2023,tni,lk,398
+Tambaksari,2023,tni,pr,0
+Tambaksari,2023,polri,lk,166
+Tambaksari,2023,polri,pr,4
+Tambaksari,2023,perdagangan,lk,191
+Tambaksari,2023,perdagangan,pr,37
+Tambaksari,2023,industri,lk,11
+Tambaksari,2023,industri,pr,0
+Tambaksari,2023,konstruksi,lk,15
+Tambaksari,2023,konstruksi,pr,0
+Tambaksari,2023,transportasi,lk,35
+Tambaksari,2023,transportasi,pr,0
+Tambaksari,2023,karyawan_swasta,lk,40546
+Tambaksari,2023,karyawan_swasta,pr,3929
+Tambaksari,2023,karyawan_bumn,lk,243
+Tambaksari,2023,karyawan_bumn,pr,16
+Tambaksari,2023,karyawan_bumd,lk,26
+Tambaksari,2023,karyawan_bumd,pr,3
+Tambaksari,2023,karyawan_honorer,lk,65
+Tambaksari,2023,karyawan_honorer,pr,13
+Tambaksari,2023,buruh_harian,lk,346
+Tambaksari,2023,buruh_harian,pr,38
+Tambaksari,2023,dosen,lk,126
+Tambaksari,2023,dosen,pr,28
+Tambaksari,2023,guru,lk,394
+Tambaksari,2023,guru,pr,286
+Tambaksari,2023,pengacara,lk,3
+Tambaksari,2023,pengacara,pr,2
+Tambaksari,2023,dokter,lk,127
+Tambaksari,2023,dokter,pr,25
+Tambaksari,2023,perawat,lk,29
+Tambaksari,2023,perawat,pr,25
+Tambaksari,2023,sopir,lk,222
+Tambaksari,2023,sopir,pr,0
+Tambaksari,2023,pedagang,lk,330
+Tambaksari,2023,pedagang,pr,82
+Tambaksari,2023,wiraswasta,lk,7109
+Tambaksari,2023,wiraswasta,pr,1138
+Tandes,2023,belum_tidak_bekerja,lk,625
+Tandes,2023,belum_tidak_bekerja,pr,362
+Tandes,2023,mengurus_rt,lk,6
+Tandes,2023,mengurus_rt,pr,4208
+Tandes,2023,pelajar_mahasiswa,lk,1145
+Tandes,2023,pelajar_mahasiswa,pr,248
+Tandes,2023,pensiunan,lk,631
+Tandes,2023,pensiunan,pr,175
+Tandes,2023,pns,lk,834
+Tandes,2023,pns,pr,166
+Tandes,2023,tni,lk,211
+Tandes,2023,tni,pr,0
+Tandes,2023,polri,lk,111
+Tandes,2023,polri,pr,1
+Tandes,2023,perdagangan,lk,18
+Tandes,2023,perdagangan,pr,6
+Tandes,2023,industri,lk,9
+Tandes,2023,industri,pr,1
+Tandes,2023,konstruksi,lk,5
+Tandes,2023,konstruksi,pr,0
+Tandes,2023,transportasi,lk,3
+Tandes,2023,transportasi,pr,0
+Tandes,2023,karyawan_swasta,lk,16294
+Tandes,2023,karyawan_swasta,pr,1569
+Tandes,2023,karyawan_bumn,lk,109
+Tandes,2023,karyawan_bumn,pr,3
+Tandes,2023,karyawan_bumd,lk,5
+Tandes,2023,karyawan_bumd,pr,0
+Tandes,2023,karyawan_honorer,lk,52
+Tandes,2023,karyawan_honorer,pr,4
+Tandes,2023,buruh_harian,lk,71
+Tandes,2023,buruh_harian,pr,10
+Tandes,2023,dosen,lk,41
+Tandes,2023,dosen,pr,6
+Tandes,2023,guru,lk,264
+Tandes,2023,guru,pr,172
+Tandes,2023,pengacara,lk,4
+Tandes,2023,pengacara,pr,0
+Tandes,2023,dokter,lk,27
+Tandes,2023,dokter,pr,9
+Tandes,2023,perawat,lk,16
+Tandes,2023,perawat,pr,14
+Tandes,2023,sopir,lk,17
+Tandes,2023,sopir,pr,0
+Tandes,2023,pedagang,lk,87
+Tandes,2023,pedagang,pr,23
+Tandes,2023,wiraswasta,lk,2601
+Tandes,2023,wiraswasta,pr,399
+Tegalsari,2023,belum_tidak_bekerja,lk,410
+Tegalsari,2023,belum_tidak_bekerja,pr,308
+Tegalsari,2023,mengurus_rt,lk,11
+Tegalsari,2023,mengurus_rt,pr,5818
+Tegalsari,2023,pelajar_mahasiswa,lk,975
+Tegalsari,2023,pelajar_mahasiswa,pr,336
+Tegalsari,2023,pensiunan,lk,286
+Tegalsari,2023,pensiunan,pr,88
+Tegalsari,2023,pns,lk,393
+Tegalsari,2023,pns,pr,96
+Tegalsari,2023,tni,lk,134
+Tegalsari,2023,tni,pr,1
+Tegalsari,2023,polri,lk,67
+Tegalsari,2023,polri,pr,0
+Tegalsari,2023,perdagangan,lk,133
+Tegalsari,2023,perdagangan,pr,26
+Tegalsari,2023,industri,lk,4
+Tegalsari,2023,industri,pr,0
+Tegalsari,2023,konstruksi,lk,7
+Tegalsari,2023,konstruksi,pr,1
+Tegalsari,2023,transportasi,lk,10
+Tegalsari,2023,transportasi,pr,0
+Tegalsari,2023,karyawan_swasta,lk,18640
+Tegalsari,2023,karyawan_swasta,pr,2392
+Tegalsari,2023,karyawan_bumn,lk,93
+Tegalsari,2023,karyawan_bumn,pr,10
+Tegalsari,2023,karyawan_bumd,lk,13
+Tegalsari,2023,karyawan_bumd,pr,1
+Tegalsari,2023,karyawan_honorer,lk,46
+Tegalsari,2023,karyawan_honorer,pr,6
+Tegalsari,2023,buruh_harian,lk,77
+Tegalsari,2023,buruh_harian,pr,17
+Tegalsari,2023,dosen,lk,51
+Tegalsari,2023,dosen,pr,15
+Tegalsari,2023,guru,lk,132
+Tegalsari,2023,guru,pr,95
+Tegalsari,2023,pengacara,lk,8
+Tegalsari,2023,pengacara,pr,1
+Tegalsari,2023,dokter,lk,78
+Tegalsari,2023,dokter,pr,20
+Tegalsari,2023,perawat,lk,3
+Tegalsari,2023,perawat,pr,4
+Tegalsari,2023,sopir,lk,61
+Tegalsari,2023,sopir,pr,1
+Tegalsari,2023,pedagang,lk,188
+Tegalsari,2023,pedagang,pr,43
+Tegalsari,2023,wiraswasta,lk,2748
+Tegalsari,2023,wiraswasta,pr,446
+Tenggilis Mejoyo,2023,belum_tidak_bekerja,lk,296
+Tenggilis Mejoyo,2023,belum_tidak_bekerja,pr,175
+Tenggilis Mejoyo,2023,mengurus_rt,lk,4
+Tenggilis Mejoyo,2023,mengurus_rt,pr,2494
+Tenggilis Mejoyo,2023,pelajar_mahasiswa,lk,380
+Tenggilis Mejoyo,2023,pelajar_mahasiswa,pr,139
+Tenggilis Mejoyo,2023,pensiunan,lk,356
+Tenggilis Mejoyo,2023,pensiunan,pr,120
+Tenggilis Mejoyo,2023,pns,lk,382
+Tenggilis Mejoyo,2023,pns,pr,69
+Tenggilis Mejoyo,2023,tni,lk,90
+Tenggilis Mejoyo,2023,tni,pr,0
+Tenggilis Mejoyo,2023,polri,lk,48
+Tenggilis Mejoyo,2023,polri,pr,2
+Tenggilis Mejoyo,2023,perdagangan,lk,76
+Tenggilis Mejoyo,2023,perdagangan,pr,17
+Tenggilis Mejoyo,2023,industri,lk,10
+Tenggilis Mejoyo,2023,industri,pr,2
+Tenggilis Mejoyo,2023,konstruksi,lk,14
+Tenggilis Mejoyo,2023,konstruksi,pr,0
+Tenggilis Mejoyo,2023,transportasi,lk,3
+Tenggilis Mejoyo,2023,transportasi,pr,0
+Tenggilis Mejoyo,2023,karyawan_swasta,lk,10352
+Tenggilis Mejoyo,2023,karyawan_swasta,pr,1059
+Tenggilis Mejoyo,2023,karyawan_bumn,lk,103
+Tenggilis Mejoyo,2023,karyawan_bumn,pr,9
+Tenggilis Mejoyo,2023,karyawan_bumd,lk,8
+Tenggilis Mejoyo,2023,karyawan_bumd,pr,0
+Tenggilis Mejoyo,2023,karyawan_honorer,lk,57
+Tenggilis Mejoyo,2023,karyawan_honorer,pr,5
+Tenggilis Mejoyo,2023,buruh_harian,lk,96
+Tenggilis Mejoyo,2023,buruh_harian,pr,4
+Tenggilis Mejoyo,2023,dosen,lk,106
+Tenggilis Mejoyo,2023,dosen,pr,28
+Tenggilis Mejoyo,2023,guru,lk,97
+Tenggilis Mejoyo,2023,guru,pr,67
+Tenggilis Mejoyo,2023,pengacara,lk,7
+Tenggilis Mejoyo,2023,pengacara,pr,0
+Tenggilis Mejoyo,2023,dokter,lk,68
+Tenggilis Mejoyo,2023,dokter,pr,19
+Tenggilis Mejoyo,2023,perawat,lk,7
+Tenggilis Mejoyo,2023,perawat,pr,3
+Tenggilis Mejoyo,2023,sopir,lk,70
+Tenggilis Mejoyo,2023,sopir,pr,0
+Tenggilis Mejoyo,2023,pedagang,lk,91
+Tenggilis Mejoyo,2023,pedagang,pr,12
+Tenggilis Mejoyo,2023,wiraswasta,lk,2444
+Tenggilis Mejoyo,2023,wiraswasta,pr,315
+Wiyung,2023,belum_tidak_bekerja,lk,376
+Wiyung,2023,belum_tidak_bekerja,pr,175
+Wiyung,2023,mengurus_rt,lk,6
+Wiyung,2023,mengurus_rt,pr,2820
+Wiyung,2023,pelajar_mahasiswa,lk,806
+Wiyung,2023,pelajar_mahasiswa,pr,167
+Wiyung,2023,pensiunan,lk,278
+Wiyung,2023,pensiunan,pr,52
+Wiyung,2023,pns,lk,651
+Wiyung,2023,pns,pr,93
+Wiyung,2023,tni,lk,440
+Wiyung,2023,tni,pr,3
+Wiyung,2023,polri,lk,106
+Wiyung,2023,polri,pr,1
+Wiyung,2023,perdagangan,lk,19
+Wiyung,2023,perdagangan,pr,2
+Wiyung,2023,industri,lk,10
+Wiyung,2023,industri,pr,1
+Wiyung,2023,konstruksi,lk,14
+Wiyung,2023,konstruksi,pr,0
+Wiyung,2023,transportasi,lk,7
+Wiyung,2023,transportasi,pr,0
+Wiyung,2023,karyawan_swasta,lk,13552
+Wiyung,2023,karyawan_swasta,pr,1190
+Wiyung,2023,karyawan_bumn,lk,184
+Wiyung,2023,karyawan_bumn,pr,14
+Wiyung,2023,karyawan_bumd,lk,21
+Wiyung,2023,karyawan_bumd,pr,3
+Wiyung,2023,karyawan_honorer,lk,23
+Wiyung,2023,karyawan_honorer,pr,2
+Wiyung,2023,buruh_harian,lk,82
+Wiyung,2023,buruh_harian,pr,6
+Wiyung,2023,dosen,lk,89
+Wiyung,2023,dosen,pr,10
+Wiyung,2023,guru,lk,180
+Wiyung,2023,guru,pr,100
+Wiyung,2023,pengacara,lk,14
+Wiyung,2023,pengacara,pr,0
+Wiyung,2023,dokter,lk,90
+Wiyung,2023,dokter,pr,15
+Wiyung,2023,perawat,lk,8
+Wiyung,2023,perawat,pr,13
+Wiyung,2023,sopir,lk,60
+Wiyung,2023,sopir,pr,0
+Wiyung,2023,pedagang,lk,119
+Wiyung,2023,pedagang,pr,29
+Wiyung,2023,wiraswasta,lk,2218
+Wiyung,2023,wiraswasta,pr,291
+Wonocolo,2023,belum_tidak_bekerja,lk,479
+Wonocolo,2023,belum_tidak_bekerja,pr,284
+Wonocolo,2023,mengurus_rt,lk,9
+Wonocolo,2023,mengurus_rt,pr,3562
+Wonocolo,2023,pelajar_mahasiswa,lk,893
+Wonocolo,2023,pelajar_mahasiswa,pr,220
+Wonocolo,2023,pensiunan,lk,547
+Wonocolo,2023,pensiunan,pr,183
+Wonocolo,2023,pns,lk,834
+Wonocolo,2023,pns,pr,159
+Wonocolo,2023,tni,lk,187
+Wonocolo,2023,tni,pr,0
+Wonocolo,2023,polri,lk,128
+Wonocolo,2023,polri,pr,5
+Wonocolo,2023,perdagangan,lk,47
+Wonocolo,2023,perdagangan,pr,13
+Wonocolo,2023,industri,lk,8
+Wonocolo,2023,industri,pr,1
+Wonocolo,2023,konstruksi,lk,10
+Wonocolo,2023,konstruksi,pr,0
+Wonocolo,2023,transportasi,lk,3
+Wonocolo,2023,transportasi,pr,0
+Wonocolo,2023,karyawan_swasta,lk,12880
+Wonocolo,2023,karyawan_swasta,pr,1205
+Wonocolo,2023,karyawan_bumn,lk,201
+Wonocolo,2023,karyawan_bumn,pr,14
+Wonocolo,2023,karyawan_bumd,lk,22
+Wonocolo,2023,karyawan_bumd,pr,0
+Wonocolo,2023,karyawan_honorer,lk,54
+Wonocolo,2023,karyawan_honorer,pr,8
+Wonocolo,2023,buruh_harian,lk,101
+Wonocolo,2023,buruh_harian,pr,10
+Wonocolo,2023,dosen,lk,143
+Wonocolo,2023,dosen,pr,28
+Wonocolo,2023,guru,lk,215
+Wonocolo,2023,guru,pr,121
+Wonocolo,2023,pengacara,lk,7
+Wonocolo,2023,pengacara,pr,0
+Wonocolo,2023,dokter,lk,154
+Wonocolo,2023,dokter,pr,28
+Wonocolo,2023,perawat,lk,10
+Wonocolo,2023,perawat,pr,12
+Wonocolo,2023,sopir,lk,58
+Wonocolo,2023,sopir,pr,0
+Wonocolo,2023,pedagang,lk,134
+Wonocolo,2023,pedagang,pr,35
+Wonocolo,2023,wiraswasta,lk,3016
+Wonocolo,2023,wiraswasta,pr,433
+Wonokromo,2023,belum_tidak_bekerja,lk,1146
+Wonokromo,2023,belum_tidak_bekerja,pr,784
+Wonokromo,2023,mengurus_rt,lk,15
+Wonokromo,2023,mengurus_rt,pr,7906
+Wonokromo,2023,pelajar_mahasiswa,lk,1741
+Wonokromo,2023,pelajar_mahasiswa,pr,483
+Wonokromo,2023,pensiunan,lk,761
+Wonokromo,2023,pensiunan,pr,231
+Wonokromo,2023,pns,lk,1436
+Wonokromo,2023,pns,pr,341
+Wonokromo,2023,tni,lk,1079
+Wonokromo,2023,tni,pr,7
+Wonokromo,2023,polri,lk,175
+Wonokromo,2023,polri,pr,5
+Wonokromo,2023,perdagangan,lk,62
+Wonokromo,2023,perdagangan,pr,25
+Wonokromo,2023,industri,lk,10
+Wonokromo,2023,industri,pr,2
+Wonokromo,2023,konstruksi,lk,4
+Wonokromo,2023,konstruksi,pr,0
+Wonokromo,2023,transportasi,lk,12
+Wonokromo,2023,transportasi,pr,0
+Wonokromo,2023,karyawan_swasta,lk,26252
+Wonokromo,2023,karyawan_swasta,pr,3196
+Wonokromo,2023,karyawan_bumn,lk,154
+Wonokromo,2023,karyawan_bumn,pr,16
+Wonokromo,2023,karyawan_bumd,lk,26
+Wonokromo,2023,karyawan_bumd,pr,1
+Wonokromo,2023,karyawan_honorer,lk,104
+Wonokromo,2023,karyawan_honorer,pr,14
+Wonokromo,2023,buruh_harian,lk,153
+Wonokromo,2023,buruh_harian,pr,27
+Wonokromo,2023,dosen,lk,129
+Wonokromo,2023,dosen,pr,31
+Wonokromo,2023,guru,lk,408
+Wonokromo,2023,guru,pr,271
+Wonokromo,2023,pengacara,lk,7
+Wonokromo,2023,pengacara,pr,1
+Wonokromo,2023,dokter,lk,109
+Wonokromo,2023,dokter,pr,39
+Wonokromo,2023,perawat,lk,22
+Wonokromo,2023,perawat,pr,36
+Wonokromo,2023,sopir,lk,44
+Wonokromo,2023,sopir,pr,0
+Wonokromo,2023,pedagang,lk,324
+Wonokromo,2023,pedagang,pr,109
+Wonokromo,2023,wiraswasta,lk,4939
+Wonokromo,2023,wiraswasta,pr,913
+Asem Rowo,2024,belum_tidak_bekerja,lk,692
+Asem Rowo,2024,belum_tidak_bekerja,pr,276
+Asem Rowo,2024,mengurus_rt,lk,7
+Asem Rowo,2024,mengurus_rt,pr,1951
+Asem Rowo,2024,pelajar_mahasiswa,lk,693
+Asem Rowo,2024,pelajar_mahasiswa,pr,125
+Asem Rowo,2024,pensiunan,lk,40
+Asem Rowo,2024,pensiunan,pr,12
+Asem Rowo,2024,pns,lk,134
+Asem Rowo,2024,pns,pr,15
+Asem Rowo,2024,tni,lk,53
+Asem Rowo,2024,tni,pr,0
+Asem Rowo,2024,polri,lk,28
+Asem Rowo,2024,polri,pr,0
+Asem Rowo,2024,perdagangan,lk,44
+Asem Rowo,2024,perdagangan,pr,10
+Asem Rowo,2024,industri,lk,25
+Asem Rowo,2024,industri,pr,0
+Asem Rowo,2024,konstruksi,lk,2
+Asem Rowo,2024,konstruksi,pr,0
+Asem Rowo,2024,transportasi,lk,13
+Asem Rowo,2024,transportasi,pr,1
+Asem Rowo,2024,karyawan_swasta,lk,6931
+Asem Rowo,2024,karyawan_swasta,pr,411
+Asem Rowo,2024,karyawan_bumn,lk,22
+Asem Rowo,2024,karyawan_bumn,pr,0
+Asem Rowo,2024,karyawan_bumd,lk,0
+Asem Rowo,2024,karyawan_bumd,pr,0
+Asem Rowo,2024,karyawan_honorer,lk,8
+Asem Rowo,2024,karyawan_honorer,pr,0
+Asem Rowo,2024,buruh_harian,lk,91
+Asem Rowo,2024,buruh_harian,pr,8
+Asem Rowo,2024,dosen,lk,14
+Asem Rowo,2024,dosen,pr,3
+Asem Rowo,2024,guru,lk,78
+Asem Rowo,2024,guru,pr,30
+Asem Rowo,2024,pengacara,lk,3
+Asem Rowo,2024,pengacara,pr,0
+Asem Rowo,2024,dokter,lk,5
+Asem Rowo,2024,dokter,pr,2
+Asem Rowo,2024,perawat,lk,2
+Asem Rowo,2024,perawat,pr,0
+Asem Rowo,2024,sopir,lk,39
+Asem Rowo,2024,sopir,pr,0
+Asem Rowo,2024,pedagang,lk,86
+Asem Rowo,2024,pedagang,pr,23
+Asem Rowo,2024,wiraswasta,lk,2735
+Asem Rowo,2024,wiraswasta,pr,280
+Benowo,2024,belum_tidak_bekerja,lk,305
+Benowo,2024,belum_tidak_bekerja,pr,200
+Benowo,2024,mengurus_rt,lk,4
+Benowo,2024,mengurus_rt,pr,2788
+Benowo,2024,pelajar_mahasiswa,lk,888
+Benowo,2024,pelajar_mahasiswa,pr,166
+Benowo,2024,pensiunan,lk,156
+Benowo,2024,pensiunan,pr,19
+Benowo,2024,pns,lk,431
+Benowo,2024,pns,pr,52
+Benowo,2024,tni,lk,228
+Benowo,2024,tni,pr,1
+Benowo,2024,polri,lk,183
+Benowo,2024,polri,pr,1
+Benowo,2024,perdagangan,lk,46
+Benowo,2024,perdagangan,pr,13
+Benowo,2024,industri,lk,9
+Benowo,2024,industri,pr,0
+Benowo,2024,konstruksi,lk,4
+Benowo,2024,konstruksi,pr,0
+Benowo,2024,transportasi,lk,4
+Benowo,2024,transportasi,pr,0
+Benowo,2024,karyawan_swasta,lk,13656
+Benowo,2024,karyawan_swasta,pr,919
+Benowo,2024,karyawan_bumn,lk,80
+Benowo,2024,karyawan_bumn,pr,2
+Benowo,2024,karyawan_bumd,lk,9
+Benowo,2024,karyawan_bumd,pr,0
+Benowo,2024,karyawan_honorer,lk,39
+Benowo,2024,karyawan_honorer,pr,5
+Benowo,2024,buruh_harian,lk,84
+Benowo,2024,buruh_harian,pr,9
+Benowo,2024,dosen,lk,39
+Benowo,2024,dosen,pr,5
+Benowo,2024,guru,lk,185
+Benowo,2024,guru,pr,88
+Benowo,2024,pengacara,lk,4
+Benowo,2024,pengacara,pr,0
+Benowo,2024,dokter,lk,15
+Benowo,2024,dokter,pr,6
+Benowo,2024,perawat,lk,27
+Benowo,2024,perawat,pr,7
+Benowo,2024,sopir,lk,61
+Benowo,2024,sopir,pr,0
+Benowo,2024,pedagang,lk,55
+Benowo,2024,pedagang,pr,23
+Benowo,2024,wiraswasta,lk,2394
+Benowo,2024,wiraswasta,pr,339
+Bubutan,2024,belum_tidak_bekerja,lk,626
+Bubutan,2024,belum_tidak_bekerja,pr,418
+Bubutan,2024,mengurus_rt,lk,9
+Bubutan,2024,mengurus_rt,pr,5547
+Bubutan,2024,pelajar_mahasiswa,lk,1120
+Bubutan,2024,pelajar_mahasiswa,pr,346
+Bubutan,2024,pensiunan,lk,294
+Bubutan,2024,pensiunan,pr,119
+Bubutan,2024,pns,lk,525
+Bubutan,2024,pns,pr,119
+Bubutan,2024,tni,lk,178
+Bubutan,2024,tni,pr,0
+Bubutan,2024,polri,lk,172
+Bubutan,2024,polri,pr,0
+Bubutan,2024,perdagangan,lk,56
+Bubutan,2024,perdagangan,pr,11
+Bubutan,2024,industri,lk,6
+Bubutan,2024,industri,pr,0
+Bubutan,2024,konstruksi,lk,6
+Bubutan,2024,konstruksi,pr,0
+Bubutan,2024,transportasi,lk,9
+Bubutan,2024,transportasi,pr,0
+Bubutan,2024,karyawan_swasta,lk,17203
+Bubutan,2024,karyawan_swasta,pr,1841
+Bubutan,2024,karyawan_bumn,lk,93
+Bubutan,2024,karyawan_bumn,pr,4
+Bubutan,2024,karyawan_bumd,lk,9
+Bubutan,2024,karyawan_bumd,pr,0
+Bubutan,2024,karyawan_honorer,lk,44
+Bubutan,2024,karyawan_honorer,pr,6
+Bubutan,2024,buruh_harian,lk,97
+Bubutan,2024,buruh_harian,pr,12
+Bubutan,2024,dosen,lk,45
+Bubutan,2024,dosen,pr,15
+Bubutan,2024,guru,lk,144
+Bubutan,2024,guru,pr,111
+Bubutan,2024,pengacara,lk,4
+Bubutan,2024,pengacara,pr,0
+Bubutan,2024,dokter,lk,38
+Bubutan,2024,dokter,pr,19
+Bubutan,2024,perawat,lk,9
+Bubutan,2024,perawat,pr,6
+Bubutan,2024,sopir,lk,90
+Bubutan,2024,sopir,pr,0
+Bubutan,2024,pedagang,lk,281
+Bubutan,2024,pedagang,pr,73
+Bubutan,2024,wiraswasta,lk,2984
+Bubutan,2024,wiraswasta,pr,441
+Bulak,2024,belum_tidak_bekerja,lk,298
+Bulak,2024,belum_tidak_bekerja,pr,189
+Bulak,2024,mengurus_rt,lk,5
+Bulak,2024,mengurus_rt,pr,2048
+Bulak,2024,pelajar_mahasiswa,lk,490
+Bulak,2024,pelajar_mahasiswa,pr,112
+Bulak,2024,pensiunan,lk,214
+Bulak,2024,pensiunan,pr,43
+Bulak,2024,pns,lk,180
+Bulak,2024,pns,pr,37
+Bulak,2024,tni,lk,498
+Bulak,2024,tni,pr,5
+Bulak,2024,polri,lk,43
+Bulak,2024,polri,pr,1
+Bulak,2024,perdagangan,lk,16
+Bulak,2024,perdagangan,pr,5
+Bulak,2024,industri,lk,4
+Bulak,2024,industri,pr,0
+Bulak,2024,konstruksi,lk,3
+Bulak,2024,konstruksi,pr,0
+Bulak,2024,transportasi,lk,5
+Bulak,2024,transportasi,pr,0
+Bulak,2024,karyawan_swasta,lk,7615
+Bulak,2024,karyawan_swasta,pr,603
+Bulak,2024,karyawan_bumn,lk,48
+Bulak,2024,karyawan_bumn,pr,2
+Bulak,2024,karyawan_bumd,lk,3
+Bulak,2024,karyawan_bumd,pr,0
+Bulak,2024,karyawan_honorer,lk,20
+Bulak,2024,karyawan_honorer,pr,0
+Bulak,2024,buruh_harian,lk,33
+Bulak,2024,buruh_harian,pr,5
+Bulak,2024,dosen,lk,37
+Bulak,2024,dosen,pr,7
+Bulak,2024,guru,lk,122
+Bulak,2024,guru,pr,68
+Bulak,2024,pengacara,lk,0
+Bulak,2024,pengacara,pr,0
+Bulak,2024,dokter,lk,19
+Bulak,2024,dokter,pr,8
+Bulak,2024,perawat,lk,11
+Bulak,2024,perawat,pr,6
+Bulak,2024,sopir,lk,25
+Bulak,2024,sopir,pr,0
+Bulak,2024,pedagang,lk,53
+Bulak,2024,pedagang,pr,15
+Bulak,2024,wiraswasta,lk,1515
+Bulak,2024,wiraswasta,pr,195
+Dukuh Pakis,2024,belum_tidak_bekerja,lk,411
+Dukuh Pakis,2024,belum_tidak_bekerja,pr,208
+Dukuh Pakis,2024,mengurus_rt,lk,5
+Dukuh Pakis,2024,mengurus_rt,pr,2900
+Dukuh Pakis,2024,pelajar_mahasiswa,lk,774
+Dukuh Pakis,2024,pelajar_mahasiswa,pr,215
+Dukuh Pakis,2024,pensiunan,lk,244
+Dukuh Pakis,2024,pensiunan,pr,50
+Dukuh Pakis,2024,pns,lk,228
+Dukuh Pakis,2024,pns,pr,53
+Dukuh Pakis,2024,tni,lk,363
+Dukuh Pakis,2024,tni,pr,1
+Dukuh Pakis,2024,polri,lk,51
+Dukuh Pakis,2024,polri,pr,1
+Dukuh Pakis,2024,perdagangan,lk,55
+Dukuh Pakis,2024,perdagangan,pr,10
+Dukuh Pakis,2024,industri,lk,8
+Dukuh Pakis,2024,industri,pr,1
+Dukuh Pakis,2024,konstruksi,lk,14
+Dukuh Pakis,2024,konstruksi,pr,0
+Dukuh Pakis,2024,transportasi,lk,5
+Dukuh Pakis,2024,transportasi,pr,0
+Dukuh Pakis,2024,karyawan_swasta,lk,9800
+Dukuh Pakis,2024,karyawan_swasta,pr,1036
+Dukuh Pakis,2024,karyawan_bumn,lk,70
+Dukuh Pakis,2024,karyawan_bumn,pr,3
+Dukuh Pakis,2024,karyawan_bumd,lk,5
+Dukuh Pakis,2024,karyawan_bumd,pr,1
+Dukuh Pakis,2024,karyawan_honorer,lk,30
+Dukuh Pakis,2024,karyawan_honorer,pr,2
+Dukuh Pakis,2024,buruh_harian,lk,168
+Dukuh Pakis,2024,buruh_harian,pr,9
+Dukuh Pakis,2024,dosen,lk,41
+Dukuh Pakis,2024,dosen,pr,8
+Dukuh Pakis,2024,guru,lk,83
+Dukuh Pakis,2024,guru,pr,67
+Dukuh Pakis,2024,pengacara,lk,13
+Dukuh Pakis,2024,pengacara,pr,0
+Dukuh Pakis,2024,dokter,lk,101
+Dukuh Pakis,2024,dokter,pr,19
+Dukuh Pakis,2024,perawat,lk,5
+Dukuh Pakis,2024,perawat,pr,5
+Dukuh Pakis,2024,sopir,lk,71
+Dukuh Pakis,2024,sopir,pr,1
+Dukuh Pakis,2024,pedagang,lk,137
+Dukuh Pakis,2024,pedagang,pr,22
+Dukuh Pakis,2024,wiraswasta,lk,2294
+Dukuh Pakis,2024,wiraswasta,pr,307
+Gayungan,2024,belum_tidak_bekerja,lk,241
+Gayungan,2024,belum_tidak_bekerja,pr,168
+Gayungan,2024,mengurus_rt,lk,3
+Gayungan,2024,mengurus_rt,pr,1694
+Gayungan,2024,pelajar_mahasiswa,lk,491
+Gayungan,2024,pelajar_mahasiswa,pr,155
+Gayungan,2024,pensiunan,lk,453
+Gayungan,2024,pensiunan,pr,106
+Gayungan,2024,pns,lk,682
+Gayungan,2024,pns,pr,135
+Gayungan,2024,tni,lk,169
+Gayungan,2024,tni,pr,1
+Gayungan,2024,polri,lk,268
+Gayungan,2024,polri,pr,7
+Gayungan,2024,perdagangan,lk,13
+Gayungan,2024,perdagangan,pr,6
+Gayungan,2024,industri,lk,7
+Gayungan,2024,industri,pr,1
+Gayungan,2024,konstruksi,lk,3
+Gayungan,2024,konstruksi,pr,0
+Gayungan,2024,transportasi,lk,3
+Gayungan,2024,transportasi,pr,0
+Gayungan,2024,karyawan_swasta,lk,6660
+Gayungan,2024,karyawan_swasta,pr,814
+Gayungan,2024,karyawan_bumn,lk,176
+Gayungan,2024,karyawan_bumn,pr,18
+Gayungan,2024,karyawan_bumd,lk,14
+Gayungan,2024,karyawan_bumd,pr,3
+Gayungan,2024,karyawan_honorer,lk,33
+Gayungan,2024,karyawan_honorer,pr,7
+Gayungan,2024,buruh_harian,lk,51
+Gayungan,2024,buruh_harian,pr,3
+Gayungan,2024,dosen,lk,105
+Gayungan,2024,dosen,pr,19
+Gayungan,2024,guru,lk,89
+Gayungan,2024,guru,pr,78
+Gayungan,2024,pengacara,lk,8
+Gayungan,2024,pengacara,pr,0
+Gayungan,2024,dokter,lk,111
+Gayungan,2024,dokter,pr,17
+Gayungan,2024,perawat,lk,5
+Gayungan,2024,perawat,pr,5
+Gayungan,2024,sopir,lk,24
+Gayungan,2024,sopir,pr,0
+Gayungan,2024,pedagang,lk,42
+Gayungan,2024,pedagang,pr,12
+Gayungan,2024,wiraswasta,lk,1361
+Gayungan,2024,wiraswasta,pr,234
+Genteng,2024,belum_tidak_bekerja,lk,408
+Genteng,2024,belum_tidak_bekerja,pr,384
+Genteng,2024,mengurus_rt,lk,3
+Genteng,2024,mengurus_rt,pr,3487
+Genteng,2024,pelajar_mahasiswa,lk,740
+Genteng,2024,pelajar_mahasiswa,pr,220
+Genteng,2024,pensiunan,lk,99
+Genteng,2024,pensiunan,pr,44
+Genteng,2024,pns,lk,222
+Genteng,2024,pns,pr,61
+Genteng,2024,tni,lk,55
+Genteng,2024,tni,pr,0
+Genteng,2024,polri,lk,38
+Genteng,2024,polri,pr,2
+Genteng,2024,perdagangan,lk,21
+Genteng,2024,perdagangan,pr,4
+Genteng,2024,industri,lk,2
+Genteng,2024,industri,pr,0
+Genteng,2024,konstruksi,lk,3
+Genteng,2024,konstruksi,pr,0
+Genteng,2024,transportasi,lk,4
+Genteng,2024,transportasi,pr,0
+Genteng,2024,karyawan_swasta,lk,10035
+Genteng,2024,karyawan_swasta,pr,1379
+Genteng,2024,karyawan_bumn,lk,56
+Genteng,2024,karyawan_bumn,pr,4
+Genteng,2024,karyawan_bumd,lk,6
+Genteng,2024,karyawan_bumd,pr,1
+Genteng,2024,karyawan_honorer,lk,29
+Genteng,2024,karyawan_honorer,pr,6
+Genteng,2024,buruh_harian,lk,51
+Genteng,2024,buruh_harian,pr,5
+Genteng,2024,dosen,lk,36
+Genteng,2024,dosen,pr,9
+Genteng,2024,guru,lk,53
+Genteng,2024,guru,pr,93
+Genteng,2024,pengacara,lk,9
+Genteng,2024,pengacara,pr,1
+Genteng,2024,dokter,lk,49
+Genteng,2024,dokter,pr,19
+Genteng,2024,perawat,lk,6
+Genteng,2024,perawat,pr,9
+Genteng,2024,sopir,lk,50
+Genteng,2024,sopir,pr,0
+Genteng,2024,pedagang,lk,109
+Genteng,2024,pedagang,pr,41
+Genteng,2024,wiraswasta,lk,2164
+Genteng,2024,wiraswasta,pr,388
+Gubeng,2024,belum_tidak_bekerja,lk,736
+Gubeng,2024,belum_tidak_bekerja,pr,582
+Gubeng,2024,mengurus_rt,lk,14
+Gubeng,2024,mengurus_rt,pr,6576
+Gubeng,2024,pelajar_mahasiswa,lk,1615
+Gubeng,2024,pelajar_mahasiswa,pr,447
+Gubeng,2024,pensiunan,lk,629
+Gubeng,2024,pensiunan,pr,317
+Gubeng,2024,pns,lk,1508
+Gubeng,2024,pns,pr,399
+Gubeng,2024,tni,lk,204
+Gubeng,2024,tni,pr,2
+Gubeng,2024,polri,lk,98
+Gubeng,2024,polri,pr,4
+Gubeng,2024,perdagangan,lk,44
+Gubeng,2024,perdagangan,pr,12
+Gubeng,2024,industri,lk,7
+Gubeng,2024,industri,pr,4
+Gubeng,2024,konstruksi,lk,5
+Gubeng,2024,konstruksi,pr,0
+Gubeng,2024,transportasi,lk,4
+Gubeng,2024,transportasi,pr,0
+Gubeng,2024,karyawan_swasta,lk,23203
+Gubeng,2024,karyawan_swasta,pr,3163
+Gubeng,2024,karyawan_bumn,lk,156
+Gubeng,2024,karyawan_bumn,pr,15
+Gubeng,2024,karyawan_bumd,lk,26
+Gubeng,2024,karyawan_bumd,pr,1
+Gubeng,2024,karyawan_honorer,lk,42
+Gubeng,2024,karyawan_honorer,pr,12
+Gubeng,2024,buruh_harian,lk,116
+Gubeng,2024,buruh_harian,pr,21
+Gubeng,2024,dosen,lk,186
+Gubeng,2024,dosen,pr,67
+Gubeng,2024,guru,lk,291
+Gubeng,2024,guru,pr,229
+Gubeng,2024,pengacara,lk,7
+Gubeng,2024,pengacara,pr,3
+Gubeng,2024,dokter,lk,283
+Gubeng,2024,dokter,pr,63
+Gubeng,2024,perawat,lk,29
+Gubeng,2024,perawat,pr,24
+Gubeng,2024,sopir,lk,21
+Gubeng,2024,sopir,pr,0
+Gubeng,2024,pedagang,lk,203
+Gubeng,2024,pedagang,pr,70
+Gubeng,2024,wiraswasta,lk,3928
+Gubeng,2024,wiraswasta,pr,760
+Gunung Anyar,2024,belum_tidak_bekerja,lk,384
+Gunung Anyar,2024,belum_tidak_bekerja,pr,226
+Gunung Anyar,2024,mengurus_rt,lk,2
+Gunung Anyar,2024,mengurus_rt,pr,2087
+Gunung Anyar,2024,pelajar_mahasiswa,lk,626
+Gunung Anyar,2024,pelajar_mahasiswa,pr,182
+Gunung Anyar,2024,pensiunan,lk,397
+Gunung Anyar,2024,pensiunan,pr,140
+Gunung Anyar,2024,pns,lk,557
+Gunung Anyar,2024,pns,pr,77
+Gunung Anyar,2024,tni,lk,90
+Gunung Anyar,2024,tni,pr,0
+Gunung Anyar,2024,polri,lk,80
+Gunung Anyar,2024,polri,pr,2
+Gunung Anyar,2024,perdagangan,lk,59
+Gunung Anyar,2024,perdagangan,pr,11
+Gunung Anyar,2024,industri,lk,27
+Gunung Anyar,2024,industri,pr,6
+Gunung Anyar,2024,konstruksi,lk,9
+Gunung Anyar,2024,konstruksi,pr,0
+Gunung Anyar,2024,transportasi,lk,9
+Gunung Anyar,2024,transportasi,pr,0
+Gunung Anyar,2024,karyawan_swasta,lk,10574
+Gunung Anyar,2024,karyawan_swasta,pr,1105
+Gunung Anyar,2024,karyawan_bumn,lk,206
+Gunung Anyar,2024,karyawan_bumn,pr,15
+Gunung Anyar,2024,karyawan_bumd,lk,25
+Gunung Anyar,2024,karyawan_bumd,pr,1
+Gunung Anyar,2024,karyawan_honorer,lk,41
+Gunung Anyar,2024,karyawan_honorer,pr,5
+Gunung Anyar,2024,buruh_harian,lk,74
+Gunung Anyar,2024,buruh_harian,pr,5
+Gunung Anyar,2024,dosen,lk,227
+Gunung Anyar,2024,dosen,pr,29
+Gunung Anyar,2024,guru,lk,164
+Gunung Anyar,2024,guru,pr,97
+Gunung Anyar,2024,pengacara,lk,4
+Gunung Anyar,2024,pengacara,pr,1
+Gunung Anyar,2024,dokter,lk,73
+Gunung Anyar,2024,dokter,pr,22
+Gunung Anyar,2024,perawat,lk,14
+Gunung Anyar,2024,perawat,pr,5
+Gunung Anyar,2024,sopir,lk,37
+Gunung Anyar,2024,sopir,pr,0
+Gunung Anyar,2024,pedagang,lk,79
+Gunung Anyar,2024,pedagang,pr,15
+Gunung Anyar,2024,wiraswasta,lk,2018
+Gunung Anyar,2024,wiraswasta,pr,285
+Jambangan,2024,belum_tidak_bekerja,lk,344
+Jambangan,2024,belum_tidak_bekerja,pr,186
+Jambangan,2024,mengurus_rt,lk,3
+Jambangan,2024,mengurus_rt,pr,1987
+Jambangan,2024,pelajar_mahasiswa,lk,459
+Jambangan,2024,pelajar_mahasiswa,pr,130
+Jambangan,2024,pensiunan,lk,465
+Jambangan,2024,pensiunan,pr,126
+Jambangan,2024,pns,lk,772
+Jambangan,2024,pns,pr,112
+Jambangan,2024,tni,lk,207
+Jambangan,2024,tni,pr,1
+Jambangan,2024,polri,lk,151
+Jambangan,2024,polri,pr,3
+Jambangan,2024,perdagangan,lk,49
+Jambangan,2024,perdagangan,pr,9
+Jambangan,2024,industri,lk,7
+Jambangan,2024,industri,pr,0
+Jambangan,2024,konstruksi,lk,14
+Jambangan,2024,konstruksi,pr,0
+Jambangan,2024,transportasi,lk,13
+Jambangan,2024,transportasi,pr,1
+Jambangan,2024,karyawan_swasta,lk,8595
+Jambangan,2024,karyawan_swasta,pr,826
+Jambangan,2024,karyawan_bumn,lk,274
+Jambangan,2024,karyawan_bumn,pr,18
+Jambangan,2024,karyawan_bumd,lk,20
+Jambangan,2024,karyawan_bumd,pr,1
+Jambangan,2024,karyawan_honorer,lk,58
+Jambangan,2024,karyawan_honorer,pr,5
+Jambangan,2024,buruh_harian,lk,117
+Jambangan,2024,buruh_harian,pr,8
+Jambangan,2024,dosen,lk,91
+Jambangan,2024,dosen,pr,14
+Jambangan,2024,guru,lk,200
+Jambangan,2024,guru,pr,86
+Jambangan,2024,pengacara,lk,17
+Jambangan,2024,pengacara,pr,2
+Jambangan,2024,dokter,lk,48
+Jambangan,2024,dokter,pr,12
+Jambangan,2024,perawat,lk,17
+Jambangan,2024,perawat,pr,10
+Jambangan,2024,sopir,lk,36
+Jambangan,2024,sopir,pr,0
+Jambangan,2024,pedagang,lk,139
+Jambangan,2024,pedagang,pr,33
+Jambangan,2024,wiraswasta,lk,1580
+Jambangan,2024,wiraswasta,pr,217
+Karang Pilang,2024,belum_tidak_bekerja,lk,508
+Karang Pilang,2024,belum_tidak_bekerja,pr,246
+Karang Pilang,2024,mengurus_rt,lk,1
+Karang Pilang,2024,mengurus_rt,pr,3066
+Karang Pilang,2024,pelajar_mahasiswa,lk,934
+Karang Pilang,2024,pelajar_mahasiswa,pr,203
+Karang Pilang,2024,pensiunan,lk,616
+Karang Pilang,2024,pensiunan,pr,123
+Karang Pilang,2024,pns,lk,622
+Karang Pilang,2024,pns,pr,114
+Karang Pilang,2024,tni,lk,729
+Karang Pilang,2024,tni,pr,1
+Karang Pilang,2024,polri,lk,137
+Karang Pilang,2024,polri,pr,2
+Karang Pilang,2024,perdagangan,lk,57
+Karang Pilang,2024,perdagangan,pr,17
+Karang Pilang,2024,industri,lk,19
+Karang Pilang,2024,industri,pr,0
+Karang Pilang,2024,konstruksi,lk,22
+Karang Pilang,2024,konstruksi,pr,1
+Karang Pilang,2024,transportasi,lk,11
+Karang Pilang,2024,transportasi,pr,1
+Karang Pilang,2024,karyawan_swasta,lk,12708
+Karang Pilang,2024,karyawan_swasta,pr,1265
+Karang Pilang,2024,karyawan_bumn,lk,223
+Karang Pilang,2024,karyawan_bumn,pr,14
+Karang Pilang,2024,karyawan_bumd,lk,33
+Karang Pilang,2024,karyawan_bumd,pr,0
+Karang Pilang,2024,karyawan_honorer,lk,54
+Karang Pilang,2024,karyawan_honorer,pr,3
+Karang Pilang,2024,buruh_harian,lk,111
+Karang Pilang,2024,buruh_harian,pr,14
+Karang Pilang,2024,dosen,lk,76
+Karang Pilang,2024,dosen,pr,17
+Karang Pilang,2024,guru,lk,226
+Karang Pilang,2024,guru,pr,143
+Karang Pilang,2024,pengacara,lk,8
+Karang Pilang,2024,pengacara,pr,1
+Karang Pilang,2024,dokter,lk,29
+Karang Pilang,2024,dokter,pr,12
+Karang Pilang,2024,perawat,lk,18
+Karang Pilang,2024,perawat,pr,15
+Karang Pilang,2024,sopir,lk,76
+Karang Pilang,2024,sopir,pr,1
+Karang Pilang,2024,pedagang,lk,88
+Karang Pilang,2024,pedagang,pr,22
+Karang Pilang,2024,wiraswasta,lk,2024
+Karang Pilang,2024,wiraswasta,pr,323
+Kenjeran,2024,belum_tidak_bekerja,lk,1268
+Kenjeran,2024,belum_tidak_bekerja,pr,510
+Kenjeran,2024,mengurus_rt,lk,12
+Kenjeran,2024,mengurus_rt,pr,7712
+Kenjeran,2024,pelajar_mahasiswa,lk,2477
+Kenjeran,2024,pelajar_mahasiswa,pr,436
+Kenjeran,2024,pensiunan,lk,474
+Kenjeran,2024,pensiunan,pr,58
+Kenjeran,2024,pns,lk,708
+Kenjeran,2024,pns,pr,97
+Kenjeran,2024,tni,lk,952
+Kenjeran,2024,tni,pr,4
+Kenjeran,2024,polri,lk,146
+Kenjeran,2024,polri,pr,3
+Kenjeran,2024,perdagangan,lk,52
+Kenjeran,2024,perdagangan,pr,6
+Kenjeran,2024,industri,lk,11
+Kenjeran,2024,industri,pr,0
+Kenjeran,2024,konstruksi,lk,3
+Kenjeran,2024,konstruksi,pr,0
+Kenjeran,2024,transportasi,lk,13
+Kenjeran,2024,transportasi,pr,0
+Kenjeran,2024,karyawan_swasta,lk,30862
+Kenjeran,2024,karyawan_swasta,pr,1763
+Kenjeran,2024,karyawan_bumn,lk,86
+Kenjeran,2024,karyawan_bumn,pr,3
+Kenjeran,2024,karyawan_bumd,lk,8
+Kenjeran,2024,karyawan_bumd,pr,1
+Kenjeran,2024,karyawan_honorer,lk,37
+Kenjeran,2024,karyawan_honorer,pr,0
+Kenjeran,2024,buruh_harian,lk,263
+Kenjeran,2024,buruh_harian,pr,14
+Kenjeran,2024,dosen,lk,59
+Kenjeran,2024,dosen,pr,3
+Kenjeran,2024,guru,lk,326
+Kenjeran,2024,guru,pr,154
+Kenjeran,2024,pengacara,lk,5
+Kenjeran,2024,pengacara,pr,0
+Kenjeran,2024,dokter,lk,17
+Kenjeran,2024,dokter,pr,2
+Kenjeran,2024,perawat,lk,37
+Kenjeran,2024,perawat,pr,21
+Kenjeran,2024,sopir,lk,131
+Kenjeran,2024,sopir,pr,0
+Kenjeran,2024,pedagang,lk,195
+Kenjeran,2024,pedagang,pr,32
+Kenjeran,2024,wiraswasta,lk,6623
+Kenjeran,2024,wiraswasta,pr,691
+Krembangan,2024,belum_tidak_bekerja,lk,1828
+Krembangan,2024,belum_tidak_bekerja,pr,1010
+Krembangan,2024,mengurus_rt,lk,10
+Krembangan,2024,mengurus_rt,pr,6136
+Krembangan,2024,pelajar_mahasiswa,lk,1724
+Krembangan,2024,pelajar_mahasiswa,pr,421
+Krembangan,2024,pensiunan,lk,274
+Krembangan,2024,pensiunan,pr,54
+Krembangan,2024,pns,lk,512
+Krembangan,2024,pns,pr,82
+Krembangan,2024,tni,lk,450
+Krembangan,2024,tni,pr,2
+Krembangan,2024,polri,lk,254
+Krembangan,2024,polri,pr,6
+Krembangan,2024,perdagangan,lk,44
+Krembangan,2024,perdagangan,pr,5
+Krembangan,2024,industri,lk,5
+Krembangan,2024,industri,pr,0
+Krembangan,2024,konstruksi,lk,2
+Krembangan,2024,konstruksi,pr,0
+Krembangan,2024,transportasi,lk,7
+Krembangan,2024,transportasi,pr,0
+Krembangan,2024,karyawan_swasta,lk,18574
+Krembangan,2024,karyawan_swasta,pr,1571
+Krembangan,2024,karyawan_bumn,lk,62
+Krembangan,2024,karyawan_bumn,pr,8
+Krembangan,2024,karyawan_bumd,lk,5
+Krembangan,2024,karyawan_bumd,pr,0
+Krembangan,2024,karyawan_honorer,lk,18
+Krembangan,2024,karyawan_honorer,pr,2
+Krembangan,2024,buruh_harian,lk,127
+Krembangan,2024,buruh_harian,pr,12
+Krembangan,2024,dosen,lk,35
+Krembangan,2024,dosen,pr,8
+Krembangan,2024,guru,lk,148
+Krembangan,2024,guru,pr,122
+Krembangan,2024,pengacara,lk,1
+Krembangan,2024,pengacara,pr,0
+Krembangan,2024,dokter,lk,24
+Krembangan,2024,dokter,pr,10
+Krembangan,2024,perawat,lk,11
+Krembangan,2024,perawat,pr,7
+Krembangan,2024,sopir,lk,45
+Krembangan,2024,sopir,pr,0
+Krembangan,2024,pedagang,lk,59
+Krembangan,2024,pedagang,pr,6
+Krembangan,2024,wiraswasta,lk,3695
+Krembangan,2024,wiraswasta,pr,679
+Lakarsantri,2024,belum_tidak_bekerja,lk,619
+Lakarsantri,2024,belum_tidak_bekerja,pr,227
+Lakarsantri,2024,mengurus_rt,lk,1
+Lakarsantri,2024,mengurus_rt,pr,2583
+Lakarsantri,2024,pelajar_mahasiswa,lk,949
+Lakarsantri,2024,pelajar_mahasiswa,pr,188
+Lakarsantri,2024,pensiunan,lk,216
+Lakarsantri,2024,pensiunan,pr,18
+Lakarsantri,2024,pns,lk,267
+Lakarsantri,2024,pns,pr,44
+Lakarsantri,2024,tni,lk,237
+Lakarsantri,2024,tni,pr,1
+Lakarsantri,2024,polri,lk,230
+Lakarsantri,2024,polri,pr,3
+Lakarsantri,2024,perdagangan,lk,43
+Lakarsantri,2024,perdagangan,pr,9
+Lakarsantri,2024,industri,lk,3
+Lakarsantri,2024,industri,pr,0
+Lakarsantri,2024,konstruksi,lk,8
+Lakarsantri,2024,konstruksi,pr,0
+Lakarsantri,2024,transportasi,lk,3
+Lakarsantri,2024,transportasi,pr,0
+Lakarsantri,2024,karyawan_swasta,lk,12046
+Lakarsantri,2024,karyawan_swasta,pr,721
+Lakarsantri,2024,karyawan_bumn,lk,64
+Lakarsantri,2024,karyawan_bumn,pr,5
+Lakarsantri,2024,karyawan_bumd,lk,6
+Lakarsantri,2024,karyawan_bumd,pr,0
+Lakarsantri,2024,karyawan_honorer,lk,19
+Lakarsantri,2024,karyawan_honorer,pr,2
+Lakarsantri,2024,buruh_harian,lk,75
+Lakarsantri,2024,buruh_harian,pr,4
+Lakarsantri,2024,dosen,lk,44
+Lakarsantri,2024,dosen,pr,13
+Lakarsantri,2024,guru,lk,145
+Lakarsantri,2024,guru,pr,52
+Lakarsantri,2024,pengacara,lk,1
+Lakarsantri,2024,pengacara,pr,1
+Lakarsantri,2024,dokter,lk,48
+Lakarsantri,2024,dokter,pr,10
+Lakarsantri,2024,perawat,lk,11
+Lakarsantri,2024,perawat,pr,5
+Lakarsantri,2024,sopir,lk,28
+Lakarsantri,2024,sopir,pr,0
+Lakarsantri,2024,pedagang,lk,41
+Lakarsantri,2024,pedagang,pr,8
+Lakarsantri,2024,wiraswasta,lk,1765
+Lakarsantri,2024,wiraswasta,pr,207
+Mulyorejo,2024,belum_tidak_bekerja,lk,600
+Mulyorejo,2024,belum_tidak_bekerja,pr,333
+Mulyorejo,2024,mengurus_rt,lk,5
+Mulyorejo,2024,mengurus_rt,pr,3905
+Mulyorejo,2024,pelajar_mahasiswa,lk,1296
+Mulyorejo,2024,pelajar_mahasiswa,pr,457
+Mulyorejo,2024,pensiunan,lk,321
+Mulyorejo,2024,pensiunan,pr,101
+Mulyorejo,2024,pns,lk,588
+Mulyorejo,2024,pns,pr,126
+Mulyorejo,2024,tni,lk,97
+Mulyorejo,2024,tni,pr,1
+Mulyorejo,2024,polri,lk,52
+Mulyorejo,2024,polri,pr,2
+Mulyorejo,2024,perdagangan,lk,37
+Mulyorejo,2024,perdagangan,pr,11
+Mulyorejo,2024,industri,lk,7
+Mulyorejo,2024,industri,pr,1
+Mulyorejo,2024,konstruksi,lk,2
+Mulyorejo,2024,konstruksi,pr,0
+Mulyorejo,2024,transportasi,lk,6
+Mulyorejo,2024,transportasi,pr,0
+Mulyorejo,2024,karyawan_swasta,lk,14347
+Mulyorejo,2024,karyawan_swasta,pr,1538
+Mulyorejo,2024,karyawan_bumn,lk,122
+Mulyorejo,2024,karyawan_bumn,pr,7
+Mulyorejo,2024,karyawan_bumd,lk,15
+Mulyorejo,2024,karyawan_bumd,pr,2
+Mulyorejo,2024,karyawan_honorer,lk,37
+Mulyorejo,2024,karyawan_honorer,pr,3
+Mulyorejo,2024,buruh_harian,lk,65
+Mulyorejo,2024,buruh_harian,pr,2
+Mulyorejo,2024,dosen,lk,191
+Mulyorejo,2024,dosen,pr,33
+Mulyorejo,2024,guru,lk,183
+Mulyorejo,2024,guru,pr,104
+Mulyorejo,2024,pengacara,lk,11
+Mulyorejo,2024,pengacara,pr,1
+Mulyorejo,2024,dokter,lk,301
+Mulyorejo,2024,dokter,pr,68
+Mulyorejo,2024,perawat,lk,15
+Mulyorejo,2024,perawat,pr,6
+Mulyorejo,2024,sopir,lk,43
+Mulyorejo,2024,sopir,pr,0
+Mulyorejo,2024,pedagang,lk,107
+Mulyorejo,2024,pedagang,pr,28
+Mulyorejo,2024,wiraswasta,lk,3775
+Mulyorejo,2024,wiraswasta,pr,536
+Pabean Cantian,2024,belum_tidak_bekerja,lk,800
+Pabean Cantian,2024,belum_tidak_bekerja,pr,674
+Pabean Cantian,2024,mengurus_rt,lk,11
+Pabean Cantian,2024,mengurus_rt,pr,4540
+Pabean Cantian,2024,pelajar_mahasiswa,lk,889
+Pabean Cantian,2024,pelajar_mahasiswa,pr,252
+Pabean Cantian,2024,pensiunan,lk,166
+Pabean Cantian,2024,pensiunan,pr,34
+Pabean Cantian,2024,pns,lk,230
+Pabean Cantian,2024,pns,pr,45
+Pabean Cantian,2024,tni,lk,185
+Pabean Cantian,2024,tni,pr,0
+Pabean Cantian,2024,polri,lk,35
+Pabean Cantian,2024,polri,pr,1
+Pabean Cantian,2024,perdagangan,lk,34
+Pabean Cantian,2024,perdagangan,pr,11
+Pabean Cantian,2024,industri,lk,3
+Pabean Cantian,2024,industri,pr,0
+Pabean Cantian,2024,konstruksi,lk,9
+Pabean Cantian,2024,konstruksi,pr,0
+Pabean Cantian,2024,transportasi,lk,6
+Pabean Cantian,2024,transportasi,pr,0
+Pabean Cantian,2024,karyawan_swasta,lk,11975
+Pabean Cantian,2024,karyawan_swasta,pr,1047
+Pabean Cantian,2024,karyawan_bumn,lk,42
+Pabean Cantian,2024,karyawan_bumn,pr,3
+Pabean Cantian,2024,karyawan_bumd,lk,2
+Pabean Cantian,2024,karyawan_bumd,pr,1
+Pabean Cantian,2024,karyawan_honorer,lk,11
+Pabean Cantian,2024,karyawan_honorer,pr,4
+Pabean Cantian,2024,buruh_harian,lk,251
+Pabean Cantian,2024,buruh_harian,pr,19
+Pabean Cantian,2024,dosen,lk,16
+Pabean Cantian,2024,dosen,pr,5
+Pabean Cantian,2024,guru,lk,75
+Pabean Cantian,2024,guru,pr,78
+Pabean Cantian,2024,pengacara,lk,4
+Pabean Cantian,2024,pengacara,pr,0
+Pabean Cantian,2024,dokter,lk,29
+Pabean Cantian,2024,dokter,pr,7
+Pabean Cantian,2024,perawat,lk,5
+Pabean Cantian,2024,perawat,pr,6
+Pabean Cantian,2024,sopir,lk,38
+Pabean Cantian,2024,sopir,pr,0
+Pabean Cantian,2024,pedagang,lk,302
+Pabean Cantian,2024,pedagang,pr,78
+Pabean Cantian,2024,wiraswasta,lk,2626
+Pabean Cantian,2024,wiraswasta,pr,426
+Pakal,2024,belum_tidak_bekerja,lk,307
+Pakal,2024,belum_tidak_bekerja,pr,182
+Pakal,2024,mengurus_rt,lk,4
+Pakal,2024,mengurus_rt,pr,2163
+Pakal,2024,pelajar_mahasiswa,lk,690
+Pakal,2024,pelajar_mahasiswa,pr,166
+Pakal,2024,pensiunan,lk,216
+Pakal,2024,pensiunan,pr,27
+Pakal,2024,pns,lk,453
+Pakal,2024,pns,pr,44
+Pakal,2024,tni,lk,204
+Pakal,2024,tni,pr,0
+Pakal,2024,polri,lk,184
+Pakal,2024,polri,pr,2
+Pakal,2024,perdagangan,lk,48
+Pakal,2024,perdagangan,pr,7
+Pakal,2024,industri,lk,9
+Pakal,2024,industri,pr,1
+Pakal,2024,konstruksi,lk,5
+Pakal,2024,konstruksi,pr,0
+Pakal,2024,transportasi,lk,1
+Pakal,2024,transportasi,pr,1
+Pakal,2024,karyawan_swasta,lk,11676
+Pakal,2024,karyawan_swasta,pr,804
+Pakal,2024,karyawan_bumn,lk,105
+Pakal,2024,karyawan_bumn,pr,7
+Pakal,2024,karyawan_bumd,lk,9
+Pakal,2024,karyawan_bumd,pr,1
+Pakal,2024,karyawan_honorer,lk,23
+Pakal,2024,karyawan_honorer,pr,0
+Pakal,2024,buruh_harian,lk,65
+Pakal,2024,buruh_harian,pr,8
+Pakal,2024,dosen,lk,74
+Pakal,2024,dosen,pr,8
+Pakal,2024,guru,lk,238
+Pakal,2024,guru,pr,91
+Pakal,2024,pengacara,lk,3
+Pakal,2024,pengacara,pr,1
+Pakal,2024,dokter,lk,19
+Pakal,2024,dokter,pr,5
+Pakal,2024,perawat,lk,20
+Pakal,2024,perawat,pr,8
+Pakal,2024,sopir,lk,50
+Pakal,2024,sopir,pr,0
+Pakal,2024,pedagang,lk,68
+Pakal,2024,pedagang,pr,34
+Pakal,2024,wiraswasta,lk,1694
+Pakal,2024,wiraswasta,pr,184
+Rungkut,2024,belum_tidak_bekerja,lk,491
+Rungkut,2024,belum_tidak_bekerja,pr,277
+Rungkut,2024,mengurus_rt,lk,8
+Rungkut,2024,mengurus_rt,pr,4325
+Rungkut,2024,pelajar_mahasiswa,lk,1604
+Rungkut,2024,pelajar_mahasiswa,pr,377
+Rungkut,2024,pensiunan,lk,671
+Rungkut,2024,pensiunan,pr,195
+Rungkut,2024,pns,lk,1213
+Rungkut,2024,pns,pr,239
+Rungkut,2024,tni,lk,165
+Rungkut,2024,tni,pr,3
+Rungkut,2024,polri,lk,115
+Rungkut,2024,polri,pr,5
+Rungkut,2024,perdagangan,lk,62
+Rungkut,2024,perdagangan,pr,25
+Rungkut,2024,industri,lk,14
+Rungkut,2024,industri,pr,3
+Rungkut,2024,konstruksi,lk,13
+Rungkut,2024,konstruksi,pr,0
+Rungkut,2024,transportasi,lk,5
+Rungkut,2024,transportasi,pr,0
+Rungkut,2024,karyawan_swasta,lk,20708
+Rungkut,2024,karyawan_swasta,pr,2187
+Rungkut,2024,karyawan_bumn,lk,352
+Rungkut,2024,karyawan_bumn,pr,26
+Rungkut,2024,karyawan_bumd,lk,43
+Rungkut,2024,karyawan_bumd,pr,4
+Rungkut,2024,karyawan_honorer,lk,73
+Rungkut,2024,karyawan_honorer,pr,14
+Rungkut,2024,buruh_harian,lk,121
+Rungkut,2024,buruh_harian,pr,6
+Rungkut,2024,dosen,lk,428
+Rungkut,2024,dosen,pr,98
+Rungkut,2024,guru,lk,321
+Rungkut,2024,guru,pr,191
+Rungkut,2024,pengacara,lk,10
+Rungkut,2024,pengacara,pr,0
+Rungkut,2024,dokter,lk,149
+Rungkut,2024,dokter,pr,42
+Rungkut,2024,perawat,lk,44
+Rungkut,2024,perawat,pr,13
+Rungkut,2024,sopir,lk,83
+Rungkut,2024,sopir,pr,0
+Rungkut,2024,pedagang,lk,128
+Rungkut,2024,pedagang,pr,30
+Rungkut,2024,wiraswasta,lk,4361
+Rungkut,2024,wiraswasta,pr,634
+Sambikerep,2024,belum_tidak_bekerja,lk,282
+Sambikerep,2024,belum_tidak_bekerja,pr,160
+Sambikerep,2024,mengurus_rt,lk,4
+Sambikerep,2024,mengurus_rt,pr,2789
+Sambikerep,2024,pelajar_mahasiswa,lk,673
+Sambikerep,2024,pelajar_mahasiswa,pr,185
+Sambikerep,2024,pensiunan,lk,313
+Sambikerep,2024,pensiunan,pr,46
+Sambikerep,2024,pns,lk,352
+Sambikerep,2024,pns,pr,56
+Sambikerep,2024,tni,lk,138
+Sambikerep,2024,tni,pr,0
+Sambikerep,2024,polri,lk,81
+Sambikerep,2024,polri,pr,0
+Sambikerep,2024,perdagangan,lk,32
+Sambikerep,2024,perdagangan,pr,3
+Sambikerep,2024,industri,lk,2
+Sambikerep,2024,industri,pr,0
+Sambikerep,2024,konstruksi,lk,3
+Sambikerep,2024,konstruksi,pr,0
+Sambikerep,2024,transportasi,lk,3
+Sambikerep,2024,transportasi,pr,1
+Sambikerep,2024,karyawan_swasta,lk,12881
+Sambikerep,2024,karyawan_swasta,pr,866
+Sambikerep,2024,karyawan_bumn,lk,57
+Sambikerep,2024,karyawan_bumn,pr,4
+Sambikerep,2024,karyawan_bumd,lk,6
+Sambikerep,2024,karyawan_bumd,pr,0
+Sambikerep,2024,karyawan_honorer,lk,15
+Sambikerep,2024,karyawan_honorer,pr,1
+Sambikerep,2024,buruh_harian,lk,43
+Sambikerep,2024,buruh_harian,pr,1
+Sambikerep,2024,dosen,lk,55
+Sambikerep,2024,dosen,pr,8
+Sambikerep,2024,guru,lk,157
+Sambikerep,2024,guru,pr,62
+Sambikerep,2024,pengacara,lk,8
+Sambikerep,2024,pengacara,pr,0
+Sambikerep,2024,dokter,lk,55
+Sambikerep,2024,dokter,pr,9
+Sambikerep,2024,perawat,lk,5
+Sambikerep,2024,perawat,pr,4
+Sambikerep,2024,sopir,lk,23
+Sambikerep,2024,sopir,pr,0
+Sambikerep,2024,pedagang,lk,111
+Sambikerep,2024,pedagang,pr,26
+Sambikerep,2024,wiraswasta,lk,2469
+Sambikerep,2024,wiraswasta,pr,293
+Sawahan,2024,belum_tidak_bekerja,lk,2179
+Sawahan,2024,belum_tidak_bekerja,pr,1277
+Sawahan,2024,mengurus_rt,lk,12
+Sawahan,2024,mengurus_rt,pr,11008
+Sawahan,2024,pelajar_mahasiswa,lk,2158
+Sawahan,2024,pelajar_mahasiswa,pr,592
+Sawahan,2024,pensiunan,lk,537
+Sawahan,2024,pensiunan,pr,153
+Sawahan,2024,pns,lk,1175
+Sawahan,2024,pns,pr,258
+Sawahan,2024,tni,lk,410
+Sawahan,2024,tni,pr,1
+Sawahan,2024,polri,lk,151
+Sawahan,2024,polri,pr,6
+Sawahan,2024,perdagangan,lk,39
+Sawahan,2024,perdagangan,pr,7
+Sawahan,2024,industri,lk,4
+Sawahan,2024,industri,pr,0
+Sawahan,2024,konstruksi,lk,8
+Sawahan,2024,konstruksi,pr,0
+Sawahan,2024,transportasi,lk,10
+Sawahan,2024,transportasi,pr,0
+Sawahan,2024,karyawan_swasta,lk,34389
+Sawahan,2024,karyawan_swasta,pr,3560
+Sawahan,2024,karyawan_bumn,lk,134
+Sawahan,2024,karyawan_bumn,pr,4
+Sawahan,2024,karyawan_bumd,lk,7
+Sawahan,2024,karyawan_bumd,pr,3
+Sawahan,2024,karyawan_honorer,lk,57
+Sawahan,2024,karyawan_honorer,pr,5
+Sawahan,2024,buruh_harian,lk,265
+Sawahan,2024,buruh_harian,pr,53
+Sawahan,2024,dosen,lk,84
+Sawahan,2024,dosen,pr,30
+Sawahan,2024,guru,lk,329
+Sawahan,2024,guru,pr,253
+Sawahan,2024,pengacara,lk,8
+Sawahan,2024,pengacara,pr,1
+Sawahan,2024,dokter,lk,76
+Sawahan,2024,dokter,pr,23
+Sawahan,2024,perawat,lk,18
+Sawahan,2024,perawat,pr,27
+Sawahan,2024,sopir,lk,60
+Sawahan,2024,sopir,pr,1
+Sawahan,2024,pedagang,lk,372
+Sawahan,2024,pedagang,pr,136
+Sawahan,2024,wiraswasta,lk,5996
+Sawahan,2024,wiraswasta,pr,1054
+Semampir,2024,belum_tidak_bekerja,lk,1392
+Semampir,2024,belum_tidak_bekerja,pr,1484
+Semampir,2024,mengurus_rt,lk,33
+Semampir,2024,mengurus_rt,pr,10257
+Semampir,2024,pelajar_mahasiswa,lk,2132
+Semampir,2024,pelajar_mahasiswa,pr,562
+Semampir,2024,pensiunan,lk,494
+Semampir,2024,pensiunan,pr,88
+Semampir,2024,pns,lk,351
+Semampir,2024,pns,pr,81
+Semampir,2024,tni,lk,1022
+Semampir,2024,tni,pr,4
+Semampir,2024,polri,lk,79
+Semampir,2024,polri,pr,0
+Semampir,2024,perdagangan,lk,48
+Semampir,2024,perdagangan,pr,7
+Semampir,2024,industri,lk,2
+Semampir,2024,industri,pr,1
+Semampir,2024,konstruksi,lk,3
+Semampir,2024,konstruksi,pr,0
+Semampir,2024,transportasi,lk,14
+Semampir,2024,transportasi,pr,0
+Semampir,2024,karyawan_swasta,lk,28108
+Semampir,2024,karyawan_swasta,pr,1367
+Semampir,2024,karyawan_bumn,lk,82
+Semampir,2024,karyawan_bumn,pr,2
+Semampir,2024,karyawan_bumd,lk,5
+Semampir,2024,karyawan_bumd,pr,0
+Semampir,2024,karyawan_honorer,lk,31
+Semampir,2024,karyawan_honorer,pr,1
+Semampir,2024,buruh_harian,lk,592
+Semampir,2024,buruh_harian,pr,24
+Semampir,2024,dosen,lk,31
+Semampir,2024,dosen,pr,3
+Semampir,2024,guru,lk,188
+Semampir,2024,guru,pr,153
+Semampir,2024,pengacara,lk,4
+Semampir,2024,pengacara,pr,1
+Semampir,2024,dokter,lk,21
+Semampir,2024,dokter,pr,7
+Semampir,2024,perawat,lk,14
+Semampir,2024,perawat,pr,10
+Semampir,2024,sopir,lk,33
+Semampir,2024,sopir,pr,0
+Semampir,2024,pedagang,lk,174
+Semampir,2024,pedagang,pr,32
+Semampir,2024,wiraswasta,lk,7744
+Semampir,2024,wiraswasta,pr,949
+Simokerto,2024,belum_tidak_bekerja,lk,937
+Simokerto,2024,belum_tidak_bekerja,pr,844
+Simokerto,2024,mengurus_rt,lk,17
+Simokerto,2024,mengurus_rt,pr,5653
+Simokerto,2024,pelajar_mahasiswa,lk,1088
+Simokerto,2024,pelajar_mahasiswa,pr,346
+Simokerto,2024,pensiunan,lk,119
+Simokerto,2024,pensiunan,pr,46
+Simokerto,2024,pns,lk,229
+Simokerto,2024,pns,pr,30
+Simokerto,2024,tni,lk,106
+Simokerto,2024,tni,pr,0
+Simokerto,2024,polri,lk,44
+Simokerto,2024,polri,pr,0
+Simokerto,2024,perdagangan,lk,38
+Simokerto,2024,perdagangan,pr,5
+Simokerto,2024,industri,lk,2
+Simokerto,2024,industri,pr,1
+Simokerto,2024,konstruksi,lk,0
+Simokerto,2024,konstruksi,pr,0
+Simokerto,2024,transportasi,lk,9
+Simokerto,2024,transportasi,pr,0
+Simokerto,2024,karyawan_swasta,lk,15093
+Simokerto,2024,karyawan_swasta,pr,1710
+Simokerto,2024,karyawan_bumn,lk,35
+Simokerto,2024,karyawan_bumn,pr,0
+Simokerto,2024,karyawan_bumd,lk,4
+Simokerto,2024,karyawan_bumd,pr,0
+Simokerto,2024,karyawan_honorer,lk,25
+Simokerto,2024,karyawan_honorer,pr,7
+Simokerto,2024,buruh_harian,lk,69
+Simokerto,2024,buruh_harian,pr,9
+Simokerto,2024,dosen,lk,29
+Simokerto,2024,dosen,pr,6
+Simokerto,2024,guru,lk,126
+Simokerto,2024,guru,pr,89
+Simokerto,2024,pengacara,lk,5
+Simokerto,2024,pengacara,pr,0
+Simokerto,2024,dokter,lk,21
+Simokerto,2024,dokter,pr,3
+Simokerto,2024,perawat,lk,9
+Simokerto,2024,perawat,pr,6
+Simokerto,2024,sopir,lk,54
+Simokerto,2024,sopir,pr,0
+Simokerto,2024,pedagang,lk,151
+Simokerto,2024,pedagang,pr,35
+Simokerto,2024,wiraswasta,lk,4211
+Simokerto,2024,wiraswasta,pr,587
+Sukolilo,2024,belum_tidak_bekerja,lk,785
+Sukolilo,2024,belum_tidak_bekerja,pr,397
+Sukolilo,2024,mengurus_rt,lk,9
+Sukolilo,2024,mengurus_rt,pr,4535
+Sukolilo,2024,pelajar_mahasiswa,lk,2012
+Sukolilo,2024,pelajar_mahasiswa,pr,521
+Sukolilo,2024,pensiunan,lk,548
+Sukolilo,2024,pensiunan,pr,139
+Sukolilo,2024,pns,lk,1196
+Sukolilo,2024,pns,pr,201
+Sukolilo,2024,tni,lk,256
+Sukolilo,2024,tni,pr,1
+Sukolilo,2024,polri,lk,155
+Sukolilo,2024,polri,pr,1
+Sukolilo,2024,perdagangan,lk,80
+Sukolilo,2024,perdagangan,pr,23
+Sukolilo,2024,industri,lk,20
+Sukolilo,2024,industri,pr,0
+Sukolilo,2024,konstruksi,lk,18
+Sukolilo,2024,konstruksi,pr,0
+Sukolilo,2024,transportasi,lk,3
+Sukolilo,2024,transportasi,pr,0
+Sukolilo,2024,karyawan_swasta,lk,17317
+Sukolilo,2024,karyawan_swasta,pr,1790
+Sukolilo,2024,karyawan_bumn,lk,263
+Sukolilo,2024,karyawan_bumn,pr,12
+Sukolilo,2024,karyawan_bumd,lk,29
+Sukolilo,2024,karyawan_bumd,pr,3
+Sukolilo,2024,karyawan_honorer,lk,65
+Sukolilo,2024,karyawan_honorer,pr,6
+Sukolilo,2024,buruh_harian,lk,113
+Sukolilo,2024,buruh_harian,pr,8
+Sukolilo,2024,dosen,lk,477
+Sukolilo,2024,dosen,pr,96
+Sukolilo,2024,guru,lk,318
+Sukolilo,2024,guru,pr,170
+Sukolilo,2024,pengacara,lk,11
+Sukolilo,2024,pengacara,pr,0
+Sukolilo,2024,dokter,lk,275
+Sukolilo,2024,dokter,pr,69
+Sukolilo,2024,perawat,lk,25
+Sukolilo,2024,perawat,pr,8
+Sukolilo,2024,sopir,lk,65
+Sukolilo,2024,sopir,pr,0
+Sukolilo,2024,pedagang,lk,101
+Sukolilo,2024,pedagang,pr,18
+Sukolilo,2024,wiraswasta,lk,4783
+Sukolilo,2024,wiraswasta,pr,719
+Sukomanunggal,2024,belum_tidak_bekerja,lk,807
+Sukomanunggal,2024,belum_tidak_bekerja,pr,397
+Sukomanunggal,2024,mengurus_rt,lk,10
+Sukomanunggal,2024,mengurus_rt,pr,4888
+Sukomanunggal,2024,pelajar_mahasiswa,lk,1292
+Sukomanunggal,2024,pelajar_mahasiswa,pr,333
+Sukomanunggal,2024,pensiunan,lk,285
+Sukomanunggal,2024,pensiunan,pr,84
+Sukomanunggal,2024,pns,lk,443
+Sukomanunggal,2024,pns,pr,81
+Sukomanunggal,2024,tni,lk,191
+Sukomanunggal,2024,tni,pr,2
+Sukomanunggal,2024,polri,lk,97
+Sukomanunggal,2024,polri,pr,0
+Sukomanunggal,2024,perdagangan,lk,106
+Sukomanunggal,2024,perdagangan,pr,24
+Sukomanunggal,2024,industri,lk,21
+Sukomanunggal,2024,industri,pr,0
+Sukomanunggal,2024,konstruksi,lk,5
+Sukomanunggal,2024,konstruksi,pr,0
+Sukomanunggal,2024,transportasi,lk,8
+Sukomanunggal,2024,transportasi,pr,0
+Sukomanunggal,2024,karyawan_swasta,lk,17995
+Sukomanunggal,2024,karyawan_swasta,pr,1445
+Sukomanunggal,2024,karyawan_bumn,lk,91
+Sukomanunggal,2024,karyawan_bumn,pr,4
+Sukomanunggal,2024,karyawan_bumd,lk,3
+Sukomanunggal,2024,karyawan_bumd,pr,2
+Sukomanunggal,2024,karyawan_honorer,lk,40
+Sukomanunggal,2024,karyawan_honorer,pr,7
+Sukomanunggal,2024,buruh_harian,lk,149
+Sukomanunggal,2024,buruh_harian,pr,19
+Sukomanunggal,2024,dosen,lk,43
+Sukomanunggal,2024,dosen,pr,13
+Sukomanunggal,2024,guru,lk,145
+Sukomanunggal,2024,guru,pr,118
+Sukomanunggal,2024,pengacara,lk,10
+Sukomanunggal,2024,pengacara,pr,2
+Sukomanunggal,2024,dokter,lk,65
+Sukomanunggal,2024,dokter,pr,19
+Sukomanunggal,2024,perawat,lk,15
+Sukomanunggal,2024,perawat,pr,8
+Sukomanunggal,2024,sopir,lk,106
+Sukomanunggal,2024,sopir,pr,0
+Sukomanunggal,2024,pedagang,lk,238
+Sukomanunggal,2024,pedagang,pr,52
+Sukomanunggal,2024,wiraswasta,lk,4140
+Sukomanunggal,2024,wiraswasta,pr,510
+Tambaksari,2024,belum_tidak_bekerja,lk,2627
+Tambaksari,2024,belum_tidak_bekerja,pr,1789
+Tambaksari,2024,mengurus_rt,lk,23
+Tambaksari,2024,mengurus_rt,pr,11202
+Tambaksari,2024,pelajar_mahasiswa,lk,2613
+Tambaksari,2024,pelajar_mahasiswa,pr,639
+Tambaksari,2024,pensiunan,lk,654
+Tambaksari,2024,pensiunan,pr,253
+Tambaksari,2024,pns,lk,1534
+Tambaksari,2024,pns,pr,316
+Tambaksari,2024,tni,lk,384
+Tambaksari,2024,tni,pr,0
+Tambaksari,2024,polri,lk,165
+Tambaksari,2024,polri,pr,3
+Tambaksari,2024,perdagangan,lk,192
+Tambaksari,2024,perdagangan,pr,36
+Tambaksari,2024,industri,lk,12
+Tambaksari,2024,industri,pr,0
+Tambaksari,2024,konstruksi,lk,15
+Tambaksari,2024,konstruksi,pr,0
+Tambaksari,2024,transportasi,lk,35
+Tambaksari,2024,transportasi,pr,0
+Tambaksari,2024,karyawan_swasta,lk,39532
+Tambaksari,2024,karyawan_swasta,pr,3917
+Tambaksari,2024,karyawan_bumn,lk,249
+Tambaksari,2024,karyawan_bumn,pr,16
+Tambaksari,2024,karyawan_bumd,lk,24
+Tambaksari,2024,karyawan_bumd,pr,3
+Tambaksari,2024,karyawan_honorer,lk,68
+Tambaksari,2024,karyawan_honorer,pr,13
+Tambaksari,2024,buruh_harian,lk,361
+Tambaksari,2024,buruh_harian,pr,42
+Tambaksari,2024,dosen,lk,127
+Tambaksari,2024,dosen,pr,28
+Tambaksari,2024,guru,lk,382
+Tambaksari,2024,guru,pr,298
+Tambaksari,2024,pengacara,lk,4
+Tambaksari,2024,pengacara,pr,3
+Tambaksari,2024,dokter,lk,127
+Tambaksari,2024,dokter,pr,22
+Tambaksari,2024,perawat,lk,30
+Tambaksari,2024,perawat,pr,25
+Tambaksari,2024,sopir,lk,215
+Tambaksari,2024,sopir,pr,0
+Tambaksari,2024,pedagang,lk,326
+Tambaksari,2024,pedagang,pr,81
+Tambaksari,2024,wiraswasta,lk,7008
+Tambaksari,2024,wiraswasta,pr,1156
+Tandes,2024,belum_tidak_bekerja,lk,661
+Tandes,2024,belum_tidak_bekerja,pr,381
+Tandes,2024,mengurus_rt,lk,6
+Tandes,2024,mengurus_rt,pr,4272
+Tandes,2024,pelajar_mahasiswa,lk,1262
+Tandes,2024,pelajar_mahasiswa,pr,265
+Tandes,2024,pensiunan,lk,595
+Tandes,2024,pensiunan,pr,173
+Tandes,2024,pns,lk,799
+Tandes,2024,pns,pr,166
+Tandes,2024,tni,lk,206
+Tandes,2024,tni,pr,0
+Tandes,2024,polri,lk,110
+Tandes,2024,polri,pr,1
+Tandes,2024,perdagangan,lk,19
+Tandes,2024,perdagangan,pr,6
+Tandes,2024,industri,lk,8
+Tandes,2024,industri,pr,1
+Tandes,2024,konstruksi,lk,5
+Tandes,2024,konstruksi,pr,0
+Tandes,2024,transportasi,lk,3
+Tandes,2024,transportasi,pr,0
+Tandes,2024,karyawan_swasta,lk,15907
+Tandes,2024,karyawan_swasta,pr,1549
+Tandes,2024,karyawan_bumn,lk,112
+Tandes,2024,karyawan_bumn,pr,3
+Tandes,2024,karyawan_bumd,lk,5
+Tandes,2024,karyawan_bumd,pr,0
+Tandes,2024,karyawan_honorer,lk,52
+Tandes,2024,karyawan_honorer,pr,4
+Tandes,2024,buruh_harian,lk,71
+Tandes,2024,buruh_harian,pr,10
+Tandes,2024,dosen,lk,39
+Tandes,2024,dosen,pr,9
+Tandes,2024,guru,lk,256
+Tandes,2024,guru,pr,179
+Tandes,2024,pengacara,lk,4
+Tandes,2024,pengacara,pr,0
+Tandes,2024,dokter,lk,25
+Tandes,2024,dokter,pr,12
+Tandes,2024,perawat,lk,15
+Tandes,2024,perawat,pr,15
+Tandes,2024,sopir,lk,18
+Tandes,2024,sopir,pr,0
+Tandes,2024,pedagang,lk,86
+Tandes,2024,pedagang,pr,24
+Tandes,2024,wiraswasta,lk,2577
+Tandes,2024,wiraswasta,pr,397
+Tegalsari,2024,belum_tidak_bekerja,lk,434
+Tegalsari,2024,belum_tidak_bekerja,pr,332
+Tegalsari,2024,mengurus_rt,lk,10
+Tegalsari,2024,mengurus_rt,pr,5768
+Tegalsari,2024,pelajar_mahasiswa,lk,1061
+Tegalsari,2024,pelajar_mahasiswa,pr,373
+Tegalsari,2024,pensiunan,lk,267
+Tegalsari,2024,pensiunan,pr,87
+Tegalsari,2024,pns,lk,369
+Tegalsari,2024,pns,pr,98
+Tegalsari,2024,tni,lk,130
+Tegalsari,2024,tni,pr,1
+Tegalsari,2024,polri,lk,62
+Tegalsari,2024,polri,pr,0
+Tegalsari,2024,perdagangan,lk,130
+Tegalsari,2024,perdagangan,pr,24
+Tegalsari,2024,industri,lk,3
+Tegalsari,2024,industri,pr,0
+Tegalsari,2024,konstruksi,lk,8
+Tegalsari,2024,konstruksi,pr,1
+Tegalsari,2024,transportasi,lk,10
+Tegalsari,2024,transportasi,pr,0
+Tegalsari,2024,karyawan_swasta,lk,18038
+Tegalsari,2024,karyawan_swasta,pr,2381
+Tegalsari,2024,karyawan_bumn,lk,92
+Tegalsari,2024,karyawan_bumn,pr,9
+Tegalsari,2024,karyawan_bumd,lk,12
+Tegalsari,2024,karyawan_bumd,pr,1
+Tegalsari,2024,karyawan_honorer,lk,46
+Tegalsari,2024,karyawan_honorer,pr,6
+Tegalsari,2024,buruh_harian,lk,77
+Tegalsari,2024,buruh_harian,pr,18
+Tegalsari,2024,dosen,lk,50
+Tegalsari,2024,dosen,pr,14
+Tegalsari,2024,guru,lk,129
+Tegalsari,2024,guru,pr,97
+Tegalsari,2024,pengacara,lk,9
+Tegalsari,2024,pengacara,pr,1
+Tegalsari,2024,dokter,lk,74
+Tegalsari,2024,dokter,pr,20
+Tegalsari,2024,perawat,lk,3
+Tegalsari,2024,perawat,pr,4
+Tegalsari,2024,sopir,lk,60
+Tegalsari,2024,sopir,pr,0
+Tegalsari,2024,pedagang,lk,178
+Tegalsari,2024,pedagang,pr,44
+Tegalsari,2024,wiraswasta,lk,2706
+Tegalsari,2024,wiraswasta,pr,460
+Tenggilis Mejoyo,2024,belum_tidak_bekerja,lk,299
+Tenggilis Mejoyo,2024,belum_tidak_bekerja,pr,182
+Tenggilis Mejoyo,2024,mengurus_rt,lk,3
+Tenggilis Mejoyo,2024,mengurus_rt,pr,2519
+Tenggilis Mejoyo,2024,pelajar_mahasiswa,lk,449
+Tenggilis Mejoyo,2024,pelajar_mahasiswa,pr,146
+Tenggilis Mejoyo,2024,pensiunan,lk,346
+Tenggilis Mejoyo,2024,pensiunan,pr,118
+Tenggilis Mejoyo,2024,pns,lk,362
+Tenggilis Mejoyo,2024,pns,pr,69
+Tenggilis Mejoyo,2024,tni,lk,84
+Tenggilis Mejoyo,2024,tni,pr,0
+Tenggilis Mejoyo,2024,polri,lk,51
+Tenggilis Mejoyo,2024,polri,pr,1
+Tenggilis Mejoyo,2024,perdagangan,lk,75
+Tenggilis Mejoyo,2024,perdagangan,pr,18
+Tenggilis Mejoyo,2024,industri,lk,10
+Tenggilis Mejoyo,2024,industri,pr,2
+Tenggilis Mejoyo,2024,konstruksi,lk,13
+Tenggilis Mejoyo,2024,konstruksi,pr,0
+Tenggilis Mejoyo,2024,transportasi,lk,2
+Tenggilis Mejoyo,2024,transportasi,pr,0
+Tenggilis Mejoyo,2024,karyawan_swasta,lk,10175
+Tenggilis Mejoyo,2024,karyawan_swasta,pr,1048
+Tenggilis Mejoyo,2024,karyawan_bumn,lk,94
+Tenggilis Mejoyo,2024,karyawan_bumn,pr,8
+Tenggilis Mejoyo,2024,karyawan_bumd,lk,8
+Tenggilis Mejoyo,2024,karyawan_bumd,pr,0
+Tenggilis Mejoyo,2024,karyawan_honorer,lk,57
+Tenggilis Mejoyo,2024,karyawan_honorer,pr,4
+Tenggilis Mejoyo,2024,buruh_harian,lk,98
+Tenggilis Mejoyo,2024,buruh_harian,pr,5
+Tenggilis Mejoyo,2024,dosen,lk,102
+Tenggilis Mejoyo,2024,dosen,pr,30
+Tenggilis Mejoyo,2024,guru,lk,95
+Tenggilis Mejoyo,2024,guru,pr,66
+Tenggilis Mejoyo,2024,pengacara,lk,7
+Tenggilis Mejoyo,2024,pengacara,pr,0
+Tenggilis Mejoyo,2024,dokter,lk,68
+Tenggilis Mejoyo,2024,dokter,pr,18
+Tenggilis Mejoyo,2024,perawat,lk,6
+Tenggilis Mejoyo,2024,perawat,pr,4
+Tenggilis Mejoyo,2024,sopir,lk,68
+Tenggilis Mejoyo,2024,sopir,pr,0
+Tenggilis Mejoyo,2024,pedagang,lk,88
+Tenggilis Mejoyo,2024,pedagang,pr,13
+Tenggilis Mejoyo,2024,wiraswasta,lk,2433
+Tenggilis Mejoyo,2024,wiraswasta,pr,325
+Wiyung,2024,belum_tidak_bekerja,lk,419
+Wiyung,2024,belum_tidak_bekerja,pr,190
+Wiyung,2024,mengurus_rt,lk,6
+Wiyung,2024,mengurus_rt,pr,2876
+Wiyung,2024,pelajar_mahasiswa,lk,954
+Wiyung,2024,pelajar_mahasiswa,pr,202
+Wiyung,2024,pensiunan,lk,292
+Wiyung,2024,pensiunan,pr,49
+Wiyung,2024,pns,lk,630
+Wiyung,2024,pns,pr,94
+Wiyung,2024,tni,lk,419
+Wiyung,2024,tni,pr,2
+Wiyung,2024,polri,lk,106
+Wiyung,2024,polri,pr,1
+Wiyung,2024,perdagangan,lk,18
+Wiyung,2024,perdagangan,pr,2
+Wiyung,2024,industri,lk,11
+Wiyung,2024,industri,pr,1
+Wiyung,2024,konstruksi,lk,14
+Wiyung,2024,konstruksi,pr,0
+Wiyung,2024,transportasi,lk,7
+Wiyung,2024,transportasi,pr,0
+Wiyung,2024,karyawan_swasta,lk,13475
+Wiyung,2024,karyawan_swasta,pr,1211
+Wiyung,2024,karyawan_bumn,lk,189
+Wiyung,2024,karyawan_bumn,pr,16
+Wiyung,2024,karyawan_bumd,lk,22
+Wiyung,2024,karyawan_bumd,pr,3
+Wiyung,2024,karyawan_honorer,lk,23
+Wiyung,2024,karyawan_honorer,pr,2
+Wiyung,2024,buruh_harian,lk,86
+Wiyung,2024,buruh_harian,pr,7
+Wiyung,2024,dosen,lk,92
+Wiyung,2024,dosen,pr,10
+Wiyung,2024,guru,lk,181
+Wiyung,2024,guru,pr,105
+Wiyung,2024,pengacara,lk,17
+Wiyung,2024,pengacara,pr,0
+Wiyung,2024,dokter,lk,99
+Wiyung,2024,dokter,pr,15
+Wiyung,2024,perawat,lk,8
+Wiyung,2024,perawat,pr,11
+Wiyung,2024,sopir,lk,59
+Wiyung,2024,sopir,pr,0
+Wiyung,2024,pedagang,lk,117
+Wiyung,2024,pedagang,pr,31
+Wiyung,2024,wiraswasta,lk,2225
+Wiyung,2024,wiraswasta,pr,298
+Wonocolo,2024,belum_tidak_bekerja,lk,522
+Wonocolo,2024,belum_tidak_bekerja,pr,288
+Wonocolo,2024,mengurus_rt,lk,10
+Wonocolo,2024,mengurus_rt,pr,3547
+Wonocolo,2024,pelajar_mahasiswa,lk,1010
+Wonocolo,2024,pelajar_mahasiswa,pr,254
+Wonocolo,2024,pensiunan,lk,525
+Wonocolo,2024,pensiunan,pr,176
+Wonocolo,2024,pns,lk,790
+Wonocolo,2024,pns,pr,165
+Wonocolo,2024,tni,lk,189
+Wonocolo,2024,tni,pr,0
+Wonocolo,2024,polri,lk,126
+Wonocolo,2024,polri,pr,5
+Wonocolo,2024,perdagangan,lk,44
+Wonocolo,2024,perdagangan,pr,14
+Wonocolo,2024,industri,lk,8
+Wonocolo,2024,industri,pr,1
+Wonocolo,2024,konstruksi,lk,10
+Wonocolo,2024,konstruksi,pr,0
+Wonocolo,2024,transportasi,lk,4
+Wonocolo,2024,transportasi,pr,0
+Wonocolo,2024,karyawan_swasta,lk,12611
+Wonocolo,2024,karyawan_swasta,pr,1203
+Wonocolo,2024,karyawan_bumn,lk,201
+Wonocolo,2024,karyawan_bumn,pr,13
+Wonocolo,2024,karyawan_bumd,lk,24
+Wonocolo,2024,karyawan_bumd,pr,0
+Wonocolo,2024,karyawan_honorer,lk,55
+Wonocolo,2024,karyawan_honorer,pr,9
+Wonocolo,2024,buruh_harian,lk,102
+Wonocolo,2024,buruh_harian,pr,10
+Wonocolo,2024,dosen,lk,136
+Wonocolo,2024,dosen,pr,29
+Wonocolo,2024,guru,lk,215
+Wonocolo,2024,guru,pr,114
+Wonocolo,2024,pengacara,lk,7
+Wonocolo,2024,pengacara,pr,0
+Wonocolo,2024,dokter,lk,153
+Wonocolo,2024,dokter,pr,25
+Wonocolo,2024,perawat,lk,9
+Wonocolo,2024,perawat,pr,14
+Wonocolo,2024,sopir,lk,56
+Wonocolo,2024,sopir,pr,0
+Wonocolo,2024,pedagang,lk,136
+Wonocolo,2024,pedagang,pr,33
+Wonocolo,2024,wiraswasta,lk,2956
+Wonocolo,2024,wiraswasta,pr,452
+Wonokromo,2024,belum_tidak_bekerja,lk,1225
+Wonokromo,2024,belum_tidak_bekerja,pr,818
+Wonokromo,2024,mengurus_rt,lk,15
+Wonokromo,2024,mengurus_rt,pr,7898
+Wonokromo,2024,pelajar_mahasiswa,lk,1855
+Wonokromo,2024,pelajar_mahasiswa,pr,516
+Wonokromo,2024,pensiunan,lk,714
+Wonokromo,2024,pensiunan,pr,224
+Wonokromo,2024,pns,lk,1351
+Wonokromo,2024,pns,pr,336
+Wonokromo,2024,tni,lk,1062
+Wonokromo,2024,tni,pr,7
+Wonokromo,2024,polri,lk,169
+Wonokromo,2024,polri,pr,5
+Wonokromo,2024,perdagangan,lk,59
+Wonokromo,2024,perdagangan,pr,26
+Wonokromo,2024,industri,lk,8
+Wonokromo,2024,industri,pr,2
+Wonokromo,2024,konstruksi,lk,4
+Wonokromo,2024,konstruksi,pr,0
+Wonokromo,2024,transportasi,lk,12
+Wonokromo,2024,transportasi,pr,0
+Wonokromo,2024,karyawan_swasta,lk,25337
+Wonokromo,2024,karyawan_swasta,pr,3146
+Wonokromo,2024,karyawan_bumn,lk,150
+Wonokromo,2024,karyawan_bumn,pr,16
+Wonokromo,2024,karyawan_bumd,lk,28
+Wonokromo,2024,karyawan_bumd,pr,2
+Wonokromo,2024,karyawan_honorer,lk,99
+Wonokromo,2024,karyawan_honorer,pr,13
+Wonokromo,2024,buruh_harian,lk,163
+Wonokromo,2024,buruh_harian,pr,27
+Wonokromo,2024,dosen,lk,124
+Wonokromo,2024,dosen,pr,36
+Wonokromo,2024,guru,lk,398
+Wonokromo,2024,guru,pr,261
+Wonokromo,2024,pengacara,lk,6
+Wonokromo,2024,pengacara,pr,2
+Wonokromo,2024,dokter,lk,113
+Wonokromo,2024,dokter,pr,38
+Wonokromo,2024,perawat,lk,23
+Wonokromo,2024,perawat,pr,33
+Wonokromo,2024,sopir,lk,46
+Wonokromo,2024,sopir,pr,0
+Wonokromo,2024,pedagang,lk,318
+Wonokromo,2024,pedagang,pr,109
+Wonokromo,2024,wiraswasta,lk,4846
+Wonokromo,2024,wiraswasta,pr,934
+Asem Rowo,2025,belum_tidak_bekerja,lk,729
+Asem Rowo,2025,belum_tidak_bekerja,pr,272
+Asem Rowo,2025,mengurus_rt,lk,7
+Asem Rowo,2025,mengurus_rt,pr,1973
+Asem Rowo,2025,pelajar_mahasiswa,lk,736
+Asem Rowo,2025,pelajar_mahasiswa,pr,113
+Asem Rowo,2025,pensiunan,lk,41
+Asem Rowo,2025,pensiunan,pr,11
+Asem Rowo,2025,pns,lk,126
+Asem Rowo,2025,pns,pr,16
+Asem Rowo,2025,tni,lk,50
+Asem Rowo,2025,tni,pr,0
+Asem Rowo,2025,polri,lk,26
+Asem Rowo,2025,polri,pr,0
+Asem Rowo,2025,perdagangan,lk,43
+Asem Rowo,2025,perdagangan,pr,10
+Asem Rowo,2025,industri,lk,25
+Asem Rowo,2025,industri,pr,0
+Asem Rowo,2025,konstruksi,lk,2
+Asem Rowo,2025,konstruksi,pr,0
+Asem Rowo,2025,transportasi,lk,13
+Asem Rowo,2025,transportasi,pr,1
+Asem Rowo,2025,karyawan_swasta,lk,6820
+Asem Rowo,2025,karyawan_swasta,pr,407
+Asem Rowo,2025,karyawan_bumn,lk,22
+Asem Rowo,2025,karyawan_bumn,pr,0
+Asem Rowo,2025,karyawan_bumd,lk,0
+Asem Rowo,2025,karyawan_bumd,pr,0
+Asem Rowo,2025,karyawan_honorer,lk,9
+Asem Rowo,2025,karyawan_honorer,pr,0
+Asem Rowo,2025,buruh_harian,lk,92
+Asem Rowo,2025,buruh_harian,pr,7
+Asem Rowo,2025,dosen,lk,15
+Asem Rowo,2025,dosen,pr,2
+Asem Rowo,2025,guru,lk,78
+Asem Rowo,2025,guru,pr,30
+Asem Rowo,2025,pengacara,lk,3
+Asem Rowo,2025,pengacara,pr,1
+Asem Rowo,2025,dokter,lk,5
+Asem Rowo,2025,dokter,pr,2
+Asem Rowo,2025,perawat,lk,2
+Asem Rowo,2025,perawat,pr,0
+Asem Rowo,2025,sopir,lk,40
+Asem Rowo,2025,sopir,pr,0
+Asem Rowo,2025,pedagang,lk,83
+Asem Rowo,2025,pedagang,pr,24
+Asem Rowo,2025,wiraswasta,lk,2668
+Asem Rowo,2025,wiraswasta,pr,271
+Benowo,2025,belum_tidak_bekerja,lk,345
+Benowo,2025,belum_tidak_bekerja,pr,202
+Benowo,2025,mengurus_rt,lk,4
+Benowo,2025,mengurus_rt,pr,2836
+Benowo,2025,pelajar_mahasiswa,lk,1054
+Benowo,2025,pelajar_mahasiswa,pr,158
+Benowo,2025,pensiunan,lk,155
+Benowo,2025,pensiunan,pr,23
+Benowo,2025,pns,lk,440
+Benowo,2025,pns,pr,52
+Benowo,2025,tni,lk,229
+Benowo,2025,tni,pr,1
+Benowo,2025,polri,lk,185
+Benowo,2025,polri,pr,2
+Benowo,2025,perdagangan,lk,46
+Benowo,2025,perdagangan,pr,13
+Benowo,2025,industri,lk,9
+Benowo,2025,industri,pr,0
+Benowo,2025,konstruksi,lk,4
+Benowo,2025,konstruksi,pr,0
+Benowo,2025,transportasi,lk,4
+Benowo,2025,transportasi,pr,0
+Benowo,2025,karyawan_swasta,lk,13558
+Benowo,2025,karyawan_swasta,pr,909
+Benowo,2025,karyawan_bumn,lk,79
+Benowo,2025,karyawan_bumn,pr,1
+Benowo,2025,karyawan_bumd,lk,9
+Benowo,2025,karyawan_bumd,pr,0
+Benowo,2025,karyawan_honorer,lk,38
+Benowo,2025,karyawan_honorer,pr,3
+Benowo,2025,buruh_harian,lk,82
+Benowo,2025,buruh_harian,pr,9
+Benowo,2025,dosen,lk,42
+Benowo,2025,dosen,pr,5
+Benowo,2025,guru,lk,180
+Benowo,2025,guru,pr,91
+Benowo,2025,pengacara,lk,4
+Benowo,2025,pengacara,pr,0
+Benowo,2025,dokter,lk,17
+Benowo,2025,dokter,pr,6
+Benowo,2025,perawat,lk,28
+Benowo,2025,perawat,pr,5
+Benowo,2025,sopir,lk,59
+Benowo,2025,sopir,pr,0
+Benowo,2025,pedagang,lk,57
+Benowo,2025,pedagang,pr,22
+Benowo,2025,wiraswasta,lk,2403
+Benowo,2025,wiraswasta,pr,339
+Bubutan,2025,belum_tidak_bekerja,lk,637
+Bubutan,2025,belum_tidak_bekerja,pr,409
+Bubutan,2025,mengurus_rt,lk,9
+Bubutan,2025,mengurus_rt,pr,5469
+Bubutan,2025,pelajar_mahasiswa,lk,1159
+Bubutan,2025,pelajar_mahasiswa,pr,319
+Bubutan,2025,pensiunan,lk,270
+Bubutan,2025,pensiunan,pr,111
+Bubutan,2025,pns,lk,500
+Bubutan,2025,pns,pr,116
+Bubutan,2025,tni,lk,174
+Bubutan,2025,tni,pr,0
+Bubutan,2025,polri,lk,162
+Bubutan,2025,polri,pr,0
+Bubutan,2025,perdagangan,lk,55
+Bubutan,2025,perdagangan,pr,12
+Bubutan,2025,industri,lk,5
+Bubutan,2025,industri,pr,0
+Bubutan,2025,konstruksi,lk,5
+Bubutan,2025,konstruksi,pr,0
+Bubutan,2025,transportasi,lk,10
+Bubutan,2025,transportasi,pr,0
+Bubutan,2025,karyawan_swasta,lk,16723
+Bubutan,2025,karyawan_swasta,pr,1824
+Bubutan,2025,karyawan_bumn,lk,92
+Bubutan,2025,karyawan_bumn,pr,6
+Bubutan,2025,karyawan_bumd,lk,9
+Bubutan,2025,karyawan_bumd,pr,0
+Bubutan,2025,karyawan_honorer,lk,46
+Bubutan,2025,karyawan_honorer,pr,6
+Bubutan,2025,buruh_harian,lk,97
+Bubutan,2025,buruh_harian,pr,12
+Bubutan,2025,dosen,lk,42
+Bubutan,2025,dosen,pr,15
+Bubutan,2025,guru,lk,138
+Bubutan,2025,guru,pr,111
+Bubutan,2025,pengacara,lk,4
+Bubutan,2025,pengacara,pr,0
+Bubutan,2025,dokter,lk,38
+Bubutan,2025,dokter,pr,18
+Bubutan,2025,perawat,lk,9
+Bubutan,2025,perawat,pr,6
+Bubutan,2025,sopir,lk,88
+Bubutan,2025,sopir,pr,0
+Bubutan,2025,pedagang,lk,276
+Bubutan,2025,pedagang,pr,67
+Bubutan,2025,wiraswasta,lk,2926
+Bubutan,2025,wiraswasta,pr,429
+Bulak,2025,belum_tidak_bekerja,lk,316
+Bulak,2025,belum_tidak_bekerja,pr,176
+Bulak,2025,mengurus_rt,lk,6
+Bulak,2025,mengurus_rt,pr,2092
+Bulak,2025,pelajar_mahasiswa,lk,533
+Bulak,2025,pelajar_mahasiswa,pr,111
+Bulak,2025,pensiunan,lk,203
+Bulak,2025,pensiunan,pr,43
+Bulak,2025,pns,lk,175
+Bulak,2025,pns,pr,41
+Bulak,2025,tni,lk,496
+Bulak,2025,tni,pr,5
+Bulak,2025,polri,lk,43
+Bulak,2025,polri,pr,1
+Bulak,2025,perdagangan,lk,17
+Bulak,2025,perdagangan,pr,6
+Bulak,2025,industri,lk,4
+Bulak,2025,industri,pr,0
+Bulak,2025,konstruksi,lk,4
+Bulak,2025,konstruksi,pr,0
+Bulak,2025,transportasi,lk,5
+Bulak,2025,transportasi,pr,0
+Bulak,2025,karyawan_swasta,lk,7527
+Bulak,2025,karyawan_swasta,pr,602
+Bulak,2025,karyawan_bumn,lk,46
+Bulak,2025,karyawan_bumn,pr,2
+Bulak,2025,karyawan_bumd,lk,2
+Bulak,2025,karyawan_bumd,pr,0
+Bulak,2025,karyawan_honorer,lk,19
+Bulak,2025,karyawan_honorer,pr,0
+Bulak,2025,buruh_harian,lk,32
+Bulak,2025,buruh_harian,pr,5
+Bulak,2025,dosen,lk,38
+Bulak,2025,dosen,pr,7
+Bulak,2025,guru,lk,123
+Bulak,2025,guru,pr,68
+Bulak,2025,pengacara,lk,0
+Bulak,2025,pengacara,pr,0
+Bulak,2025,dokter,lk,21
+Bulak,2025,dokter,pr,8
+Bulak,2025,perawat,lk,10
+Bulak,2025,perawat,pr,7
+Bulak,2025,sopir,lk,24
+Bulak,2025,sopir,pr,0
+Bulak,2025,pedagang,lk,50
+Bulak,2025,pedagang,pr,15
+Bulak,2025,wiraswasta,lk,1507
+Bulak,2025,wiraswasta,pr,196
+Dukuh Pakis,2025,belum_tidak_bekerja,lk,415
+Dukuh Pakis,2025,belum_tidak_bekerja,pr,196
+Dukuh Pakis,2025,mengurus_rt,lk,5
+Dukuh Pakis,2025,mengurus_rt,pr,2907
+Dukuh Pakis,2025,pelajar_mahasiswa,lk,845
+Dukuh Pakis,2025,pelajar_mahasiswa,pr,196
+Dukuh Pakis,2025,pensiunan,lk,233
+Dukuh Pakis,2025,pensiunan,pr,53
+Dukuh Pakis,2025,pns,lk,218
+Dukuh Pakis,2025,pns,pr,48
+Dukuh Pakis,2025,tni,lk,353
+Dukuh Pakis,2025,tni,pr,0
+Dukuh Pakis,2025,polri,lk,50
+Dukuh Pakis,2025,polri,pr,1
+Dukuh Pakis,2025,perdagangan,lk,52
+Dukuh Pakis,2025,perdagangan,pr,10
+Dukuh Pakis,2025,industri,lk,8
+Dukuh Pakis,2025,industri,pr,1
+Dukuh Pakis,2025,konstruksi,lk,14
+Dukuh Pakis,2025,konstruksi,pr,0
+Dukuh Pakis,2025,transportasi,lk,5
+Dukuh Pakis,2025,transportasi,pr,0
+Dukuh Pakis,2025,karyawan_swasta,lk,9650
+Dukuh Pakis,2025,karyawan_swasta,pr,1026
+Dukuh Pakis,2025,karyawan_bumn,lk,72
+Dukuh Pakis,2025,karyawan_bumn,pr,2
+Dukuh Pakis,2025,karyawan_bumd,lk,5
+Dukuh Pakis,2025,karyawan_bumd,pr,1
+Dukuh Pakis,2025,karyawan_honorer,lk,29
+Dukuh Pakis,2025,karyawan_honorer,pr,2
+Dukuh Pakis,2025,buruh_harian,lk,167
+Dukuh Pakis,2025,buruh_harian,pr,8
+Dukuh Pakis,2025,dosen,lk,39
+Dukuh Pakis,2025,dosen,pr,10
+Dukuh Pakis,2025,guru,lk,85
+Dukuh Pakis,2025,guru,pr,66
+Dukuh Pakis,2025,pengacara,lk,12
+Dukuh Pakis,2025,pengacara,pr,0
+Dukuh Pakis,2025,dokter,lk,102
+Dukuh Pakis,2025,dokter,pr,19
+Dukuh Pakis,2025,perawat,lk,4
+Dukuh Pakis,2025,perawat,pr,4
+Dukuh Pakis,2025,sopir,lk,67
+Dukuh Pakis,2025,sopir,pr,1
+Dukuh Pakis,2025,pedagang,lk,137
+Dukuh Pakis,2025,pedagang,pr,19
+Dukuh Pakis,2025,wiraswasta,lk,2290
+Dukuh Pakis,2025,wiraswasta,pr,302
+Gayungan,2025,belum_tidak_bekerja,lk,245
+Gayungan,2025,belum_tidak_bekerja,pr,156
+Gayungan,2025,mengurus_rt,lk,3
+Gayungan,2025,mengurus_rt,pr,1709
+Gayungan,2025,pelajar_mahasiswa,lk,506
+Gayungan,2025,pelajar_mahasiswa,pr,142
+Gayungan,2025,pensiunan,lk,440
+Gayungan,2025,pensiunan,pr,108
+Gayungan,2025,pns,lk,655
+Gayungan,2025,pns,pr,132
+Gayungan,2025,tni,lk,173
+Gayungan,2025,tni,pr,1
+Gayungan,2025,polri,lk,263
+Gayungan,2025,polri,pr,7
+Gayungan,2025,perdagangan,lk,13
+Gayungan,2025,perdagangan,pr,6
+Gayungan,2025,industri,lk,7
+Gayungan,2025,industri,pr,1
+Gayungan,2025,konstruksi,lk,3
+Gayungan,2025,konstruksi,pr,0
+Gayungan,2025,transportasi,lk,3
+Gayungan,2025,transportasi,pr,0
+Gayungan,2025,karyawan_swasta,lk,6505
+Gayungan,2025,karyawan_swasta,pr,809
+Gayungan,2025,karyawan_bumn,lk,178
+Gayungan,2025,karyawan_bumn,pr,15
+Gayungan,2025,karyawan_bumd,lk,13
+Gayungan,2025,karyawan_bumd,pr,4
+Gayungan,2025,karyawan_honorer,lk,35
+Gayungan,2025,karyawan_honorer,pr,5
+Gayungan,2025,buruh_harian,lk,49
+Gayungan,2025,buruh_harian,pr,3
+Gayungan,2025,dosen,lk,109
+Gayungan,2025,dosen,pr,18
+Gayungan,2025,guru,lk,85
+Gayungan,2025,guru,pr,80
+Gayungan,2025,pengacara,lk,9
+Gayungan,2025,pengacara,pr,0
+Gayungan,2025,dokter,lk,115
+Gayungan,2025,dokter,pr,18
+Gayungan,2025,perawat,lk,4
+Gayungan,2025,perawat,pr,5
+Gayungan,2025,sopir,lk,22
+Gayungan,2025,sopir,pr,0
+Gayungan,2025,pedagang,lk,41
+Gayungan,2025,pedagang,pr,12
+Gayungan,2025,wiraswasta,lk,1353
+Gayungan,2025,wiraswasta,pr,232
+Genteng,2025,belum_tidak_bekerja,lk,416
+Genteng,2025,belum_tidak_bekerja,pr,381
+Genteng,2025,mengurus_rt,lk,3
+Genteng,2025,mengurus_rt,pr,3454
+Genteng,2025,pelajar_mahasiswa,lk,771
+Genteng,2025,pelajar_mahasiswa,pr,215
+Genteng,2025,pensiunan,lk,90
+Genteng,2025,pensiunan,pr,43
+Genteng,2025,pns,lk,206
+Genteng,2025,pns,pr,57
+Genteng,2025,tni,lk,54
+Genteng,2025,tni,pr,0
+Genteng,2025,polri,lk,31
+Genteng,2025,polri,pr,1
+Genteng,2025,perdagangan,lk,22
+Genteng,2025,perdagangan,pr,4
+Genteng,2025,industri,lk,2
+Genteng,2025,industri,pr,0
+Genteng,2025,konstruksi,lk,4
+Genteng,2025,konstruksi,pr,0
+Genteng,2025,transportasi,lk,4
+Genteng,2025,transportasi,pr,0
+Genteng,2025,karyawan_swasta,lk,9785
+Genteng,2025,karyawan_swasta,pr,1380
+Genteng,2025,karyawan_bumn,lk,56
+Genteng,2025,karyawan_bumn,pr,4
+Genteng,2025,karyawan_bumd,lk,6
+Genteng,2025,karyawan_bumd,pr,1
+Genteng,2025,karyawan_honorer,lk,26
+Genteng,2025,karyawan_honorer,pr,6
+Genteng,2025,buruh_harian,lk,49
+Genteng,2025,buruh_harian,pr,5
+Genteng,2025,dosen,lk,34
+Genteng,2025,dosen,pr,9
+Genteng,2025,guru,lk,49
+Genteng,2025,guru,pr,91
+Genteng,2025,pengacara,lk,10
+Genteng,2025,pengacara,pr,1
+Genteng,2025,dokter,lk,51
+Genteng,2025,dokter,pr,18
+Genteng,2025,perawat,lk,6
+Genteng,2025,perawat,pr,9
+Genteng,2025,sopir,lk,49
+Genteng,2025,sopir,pr,0
+Genteng,2025,pedagang,lk,104
+Genteng,2025,pedagang,pr,39
+Genteng,2025,wiraswasta,lk,2118
+Genteng,2025,wiraswasta,pr,390
+Gubeng,2025,belum_tidak_bekerja,lk,765
+Gubeng,2025,belum_tidak_bekerja,pr,562
+Gubeng,2025,mengurus_rt,lk,13
+Gubeng,2025,mengurus_rt,pr,6528
+Gubeng,2025,pelajar_mahasiswa,lk,1722
+Gubeng,2025,pelajar_mahasiswa,pr,421
+Gubeng,2025,pensiunan,lk,611
+Gubeng,2025,pensiunan,pr,309
+Gubeng,2025,pns,lk,1452
+Gubeng,2025,pns,pr,386
+Gubeng,2025,tni,lk,201
+Gubeng,2025,tni,pr,2
+Gubeng,2025,polri,lk,97
+Gubeng,2025,polri,pr,2
+Gubeng,2025,perdagangan,lk,45
+Gubeng,2025,perdagangan,pr,12
+Gubeng,2025,industri,lk,7
+Gubeng,2025,industri,pr,4
+Gubeng,2025,konstruksi,lk,5
+Gubeng,2025,konstruksi,pr,0
+Gubeng,2025,transportasi,lk,4
+Gubeng,2025,transportasi,pr,0
+Gubeng,2025,karyawan_swasta,lk,22669
+Gubeng,2025,karyawan_swasta,pr,3142
+Gubeng,2025,karyawan_bumn,lk,157
+Gubeng,2025,karyawan_bumn,pr,16
+Gubeng,2025,karyawan_bumd,lk,27
+Gubeng,2025,karyawan_bumd,pr,2
+Gubeng,2025,karyawan_honorer,lk,43
+Gubeng,2025,karyawan_honorer,pr,12
+Gubeng,2025,buruh_harian,lk,133
+Gubeng,2025,buruh_harian,pr,22
+Gubeng,2025,dosen,lk,189
+Gubeng,2025,dosen,pr,65
+Gubeng,2025,guru,lk,280
+Gubeng,2025,guru,pr,228
+Gubeng,2025,pengacara,lk,6
+Gubeng,2025,pengacara,pr,3
+Gubeng,2025,dokter,lk,276
+Gubeng,2025,dokter,pr,63
+Gubeng,2025,perawat,lk,29
+Gubeng,2025,perawat,pr,23
+Gubeng,2025,sopir,lk,21
+Gubeng,2025,sopir,pr,0
+Gubeng,2025,pedagang,lk,196
+Gubeng,2025,pedagang,pr,65
+Gubeng,2025,wiraswasta,lk,3865
+Gubeng,2025,wiraswasta,pr,739
+Gunung Anyar,2025,belum_tidak_bekerja,lk,389
+Gunung Anyar,2025,belum_tidak_bekerja,pr,215
+Gunung Anyar,2025,mengurus_rt,lk,2
+Gunung Anyar,2025,mengurus_rt,pr,2110
+Gunung Anyar,2025,pelajar_mahasiswa,lk,693
+Gunung Anyar,2025,pelajar_mahasiswa,pr,164
+Gunung Anyar,2025,pensiunan,lk,391
+Gunung Anyar,2025,pensiunan,pr,138
+Gunung Anyar,2025,pns,lk,539
+Gunung Anyar,2025,pns,pr,83
+Gunung Anyar,2025,tni,lk,91
+Gunung Anyar,2025,tni,pr,0
+Gunung Anyar,2025,polri,lk,81
+Gunung Anyar,2025,polri,pr,2
+Gunung Anyar,2025,perdagangan,lk,55
+Gunung Anyar,2025,perdagangan,pr,10
+Gunung Anyar,2025,industri,lk,26
+Gunung Anyar,2025,industri,pr,7
+Gunung Anyar,2025,konstruksi,lk,8
+Gunung Anyar,2025,konstruksi,pr,0
+Gunung Anyar,2025,transportasi,lk,7
+Gunung Anyar,2025,transportasi,pr,0
+Gunung Anyar,2025,karyawan_swasta,lk,10537
+Gunung Anyar,2025,karyawan_swasta,pr,1117
+Gunung Anyar,2025,karyawan_bumn,lk,203
+Gunung Anyar,2025,karyawan_bumn,pr,14
+Gunung Anyar,2025,karyawan_bumd,lk,26
+Gunung Anyar,2025,karyawan_bumd,pr,1
+Gunung Anyar,2025,karyawan_honorer,lk,39
+Gunung Anyar,2025,karyawan_honorer,pr,6
+Gunung Anyar,2025,buruh_harian,lk,77
+Gunung Anyar,2025,buruh_harian,pr,5
+Gunung Anyar,2025,dosen,lk,223
+Gunung Anyar,2025,dosen,pr,31
+Gunung Anyar,2025,guru,lk,164
+Gunung Anyar,2025,guru,pr,96
+Gunung Anyar,2025,pengacara,lk,4
+Gunung Anyar,2025,pengacara,pr,2
+Gunung Anyar,2025,dokter,lk,75
+Gunung Anyar,2025,dokter,pr,20
+Gunung Anyar,2025,perawat,lk,13
+Gunung Anyar,2025,perawat,pr,5
+Gunung Anyar,2025,sopir,lk,34
+Gunung Anyar,2025,sopir,pr,0
+Gunung Anyar,2025,pedagang,lk,84
+Gunung Anyar,2025,pedagang,pr,13
+Gunung Anyar,2025,wiraswasta,lk,2056
+Gunung Anyar,2025,wiraswasta,pr,281
+Jambangan,2025,belum_tidak_bekerja,lk,352
+Jambangan,2025,belum_tidak_bekerja,pr,177
+Jambangan,2025,mengurus_rt,lk,3
+Jambangan,2025,mengurus_rt,pr,1996
+Jambangan,2025,pelajar_mahasiswa,lk,507
+Jambangan,2025,pelajar_mahasiswa,pr,128
+Jambangan,2025,pensiunan,lk,460
+Jambangan,2025,pensiunan,pr,132
+Jambangan,2025,pns,lk,748
+Jambangan,2025,pns,pr,108
+Jambangan,2025,tni,lk,210
+Jambangan,2025,tni,pr,1
+Jambangan,2025,polri,lk,151
+Jambangan,2025,polri,pr,3
+Jambangan,2025,perdagangan,lk,48
+Jambangan,2025,perdagangan,pr,10
+Jambangan,2025,industri,lk,7
+Jambangan,2025,industri,pr,0
+Jambangan,2025,konstruksi,lk,13
+Jambangan,2025,konstruksi,pr,0
+Jambangan,2025,transportasi,lk,13
+Jambangan,2025,transportasi,pr,0
+Jambangan,2025,karyawan_swasta,lk,8499
+Jambangan,2025,karyawan_swasta,pr,825
+Jambangan,2025,karyawan_bumn,lk,270
+Jambangan,2025,karyawan_bumn,pr,19
+Jambangan,2025,karyawan_bumd,lk,19
+Jambangan,2025,karyawan_bumd,pr,2
+Jambangan,2025,karyawan_honorer,lk,57
+Jambangan,2025,karyawan_honorer,pr,6
+Jambangan,2025,buruh_harian,lk,123
+Jambangan,2025,buruh_harian,pr,7
+Jambangan,2025,dosen,lk,87
+Jambangan,2025,dosen,pr,15
+Jambangan,2025,guru,lk,194
+Jambangan,2025,guru,pr,86
+Jambangan,2025,pengacara,lk,15
+Jambangan,2025,pengacara,pr,2
+Jambangan,2025,dokter,lk,48
+Jambangan,2025,dokter,pr,13
+Jambangan,2025,perawat,lk,16
+Jambangan,2025,perawat,pr,8
+Jambangan,2025,sopir,lk,37
+Jambangan,2025,sopir,pr,0
+Jambangan,2025,pedagang,lk,133
+Jambangan,2025,pedagang,pr,33
+Jambangan,2025,wiraswasta,lk,1574
+Jambangan,2025,wiraswasta,pr,218
+Karang Pilang,2025,belum_tidak_bekerja,lk,550
+Karang Pilang,2025,belum_tidak_bekerja,pr,246
+Karang Pilang,2025,mengurus_rt,lk,1
+Karang Pilang,2025,mengurus_rt,pr,3103
+Karang Pilang,2025,pelajar_mahasiswa,lk,1031
+Karang Pilang,2025,pelajar_mahasiswa,pr,191
+Karang Pilang,2025,pensiunan,lk,593
+Karang Pilang,2025,pensiunan,pr,130
+Karang Pilang,2025,pns,lk,585
+Karang Pilang,2025,pns,pr,116
+Karang Pilang,2025,tni,lk,722
+Karang Pilang,2025,tni,pr,1
+Karang Pilang,2025,polri,lk,140
+Karang Pilang,2025,polri,pr,2
+Karang Pilang,2025,perdagangan,lk,57
+Karang Pilang,2025,perdagangan,pr,16
+Karang Pilang,2025,industri,lk,19
+Karang Pilang,2025,industri,pr,0
+Karang Pilang,2025,konstruksi,lk,21
+Karang Pilang,2025,konstruksi,pr,1
+Karang Pilang,2025,transportasi,lk,11
+Karang Pilang,2025,transportasi,pr,1
+Karang Pilang,2025,karyawan_swasta,lk,12412
+Karang Pilang,2025,karyawan_swasta,pr,1229
+Karang Pilang,2025,karyawan_bumn,lk,221
+Karang Pilang,2025,karyawan_bumn,pr,11
+Karang Pilang,2025,karyawan_bumd,lk,34
+Karang Pilang,2025,karyawan_bumd,pr,0
+Karang Pilang,2025,karyawan_honorer,lk,51
+Karang Pilang,2025,karyawan_honorer,pr,6
+Karang Pilang,2025,buruh_harian,lk,128
+Karang Pilang,2025,buruh_harian,pr,15
+Karang Pilang,2025,dosen,lk,75
+Karang Pilang,2025,dosen,pr,19
+Karang Pilang,2025,guru,lk,218
+Karang Pilang,2025,guru,pr,144
+Karang Pilang,2025,pengacara,lk,8
+Karang Pilang,2025,pengacara,pr,1
+Karang Pilang,2025,dokter,lk,32
+Karang Pilang,2025,dokter,pr,12
+Karang Pilang,2025,perawat,lk,21
+Karang Pilang,2025,perawat,pr,18
+Karang Pilang,2025,sopir,lk,72
+Karang Pilang,2025,sopir,pr,1
+Karang Pilang,2025,pedagang,lk,87
+Karang Pilang,2025,pedagang,pr,25
+Karang Pilang,2025,wiraswasta,lk,2052
+Karang Pilang,2025,wiraswasta,pr,324
+Kenjeran,2025,belum_tidak_bekerja,lk,1361
+Kenjeran,2025,belum_tidak_bekerja,pr,498
+Kenjeran,2025,mengurus_rt,lk,13
+Kenjeran,2025,mengurus_rt,pr,7806
+Kenjeran,2025,pelajar_mahasiswa,lk,2760
+Kenjeran,2025,pelajar_mahasiswa,pr,414
+Kenjeran,2025,pensiunan,lk,465
+Kenjeran,2025,pensiunan,pr,57
+Kenjeran,2025,pns,lk,691
+Kenjeran,2025,pns,pr,99
+Kenjeran,2025,tni,lk,917
+Kenjeran,2025,tni,pr,4
+Kenjeran,2025,polri,lk,151
+Kenjeran,2025,polri,pr,3
+Kenjeran,2025,perdagangan,lk,53
+Kenjeran,2025,perdagangan,pr,6
+Kenjeran,2025,industri,lk,12
+Kenjeran,2025,industri,pr,0
+Kenjeran,2025,konstruksi,lk,3
+Kenjeran,2025,konstruksi,pr,0
+Kenjeran,2025,transportasi,lk,13
+Kenjeran,2025,transportasi,pr,0
+Kenjeran,2025,karyawan_swasta,lk,30476
+Kenjeran,2025,karyawan_swasta,pr,1781
+Kenjeran,2025,karyawan_bumn,lk,88
+Kenjeran,2025,karyawan_bumn,pr,5
+Kenjeran,2025,karyawan_bumd,lk,8
+Kenjeran,2025,karyawan_bumd,pr,1
+Kenjeran,2025,karyawan_honorer,lk,38
+Kenjeran,2025,karyawan_honorer,pr,0
+Kenjeran,2025,buruh_harian,lk,266
+Kenjeran,2025,buruh_harian,pr,16
+Kenjeran,2025,dosen,lk,62
+Kenjeran,2025,dosen,pr,4
+Kenjeran,2025,guru,lk,325
+Kenjeran,2025,guru,pr,168
+Kenjeran,2025,pengacara,lk,5
+Kenjeran,2025,pengacara,pr,0
+Kenjeran,2025,dokter,lk,17
+Kenjeran,2025,dokter,pr,2
+Kenjeran,2025,perawat,lk,36
+Kenjeran,2025,perawat,pr,19
+Kenjeran,2025,sopir,lk,129
+Kenjeran,2025,sopir,pr,0
+Kenjeran,2025,pedagang,lk,194
+Kenjeran,2025,pedagang,pr,32
+Kenjeran,2025,wiraswasta,lk,6607
+Kenjeran,2025,wiraswasta,pr,690
+Krembangan,2025,belum_tidak_bekerja,lk,1854
+Krembangan,2025,belum_tidak_bekerja,pr,986
+Krembangan,2025,mengurus_rt,lk,9
+Krembangan,2025,mengurus_rt,pr,6138
+Krembangan,2025,pelajar_mahasiswa,lk,1780
+Krembangan,2025,pelajar_mahasiswa,pr,400
+Krembangan,2025,pensiunan,lk,261
+Krembangan,2025,pensiunan,pr,56
+Krembangan,2025,pns,lk,482
+Krembangan,2025,pns,pr,79
+Krembangan,2025,tni,lk,446
+Krembangan,2025,tni,pr,2
+Krembangan,2025,polri,lk,241
+Krembangan,2025,polri,pr,5
+Krembangan,2025,perdagangan,lk,42
+Krembangan,2025,perdagangan,pr,6
+Krembangan,2025,industri,lk,6
+Krembangan,2025,industri,pr,0
+Krembangan,2025,konstruksi,lk,1
+Krembangan,2025,konstruksi,pr,0
+Krembangan,2025,transportasi,lk,7
+Krembangan,2025,transportasi,pr,1
+Krembangan,2025,karyawan_swasta,lk,18107
+Krembangan,2025,karyawan_swasta,pr,1540
+Krembangan,2025,karyawan_bumn,lk,61
+Krembangan,2025,karyawan_bumn,pr,6
+Krembangan,2025,karyawan_bumd,lk,4
+Krembangan,2025,karyawan_bumd,pr,0
+Krembangan,2025,karyawan_honorer,lk,17
+Krembangan,2025,karyawan_honorer,pr,2
+Krembangan,2025,buruh_harian,lk,124
+Krembangan,2025,buruh_harian,pr,10
+Krembangan,2025,dosen,lk,37
+Krembangan,2025,dosen,pr,9
+Krembangan,2025,guru,lk,147
+Krembangan,2025,guru,pr,112
+Krembangan,2025,pengacara,lk,0
+Krembangan,2025,pengacara,pr,0
+Krembangan,2025,dokter,lk,26
+Krembangan,2025,dokter,pr,8
+Krembangan,2025,perawat,lk,12
+Krembangan,2025,perawat,pr,7
+Krembangan,2025,sopir,lk,44
+Krembangan,2025,sopir,pr,0
+Krembangan,2025,pedagang,lk,58
+Krembangan,2025,pedagang,pr,7
+Krembangan,2025,wiraswasta,lk,3603
+Krembangan,2025,wiraswasta,pr,659
+Lakarsantri,2025,belum_tidak_bekerja,lk,670
+Lakarsantri,2025,belum_tidak_bekerja,pr,245
+Lakarsantri,2025,mengurus_rt,lk,1
+Lakarsantri,2025,mengurus_rt,pr,2612
+Lakarsantri,2025,pelajar_mahasiswa,lk,1057
+Lakarsantri,2025,pelajar_mahasiswa,pr,173
+Lakarsantri,2025,pensiunan,lk,209
+Lakarsantri,2025,pensiunan,pr,19
+Lakarsantri,2025,pns,lk,258
+Lakarsantri,2025,pns,pr,49
+Lakarsantri,2025,tni,lk,230
+Lakarsantri,2025,tni,pr,1
+Lakarsantri,2025,polri,lk,229
+Lakarsantri,2025,polri,pr,3
+Lakarsantri,2025,perdagangan,lk,43
+Lakarsantri,2025,perdagangan,pr,7
+Lakarsantri,2025,industri,lk,3
+Lakarsantri,2025,industri,pr,0
+Lakarsantri,2025,konstruksi,lk,6
+Lakarsantri,2025,konstruksi,pr,0
+Lakarsantri,2025,transportasi,lk,4
+Lakarsantri,2025,transportasi,pr,0
+Lakarsantri,2025,karyawan_swasta,lk,11953
+Lakarsantri,2025,karyawan_swasta,pr,724
+Lakarsantri,2025,karyawan_bumn,lk,64
+Lakarsantri,2025,karyawan_bumn,pr,4
+Lakarsantri,2025,karyawan_bumd,lk,8
+Lakarsantri,2025,karyawan_bumd,pr,0
+Lakarsantri,2025,karyawan_honorer,lk,17
+Lakarsantri,2025,karyawan_honorer,pr,2
+Lakarsantri,2025,buruh_harian,lk,73
+Lakarsantri,2025,buruh_harian,pr,4
+Lakarsantri,2025,dosen,lk,50
+Lakarsantri,2025,dosen,pr,12
+Lakarsantri,2025,guru,lk,147
+Lakarsantri,2025,guru,pr,51
+Lakarsantri,2025,pengacara,lk,1
+Lakarsantri,2025,pengacara,pr,1
+Lakarsantri,2025,dokter,lk,49
+Lakarsantri,2025,dokter,pr,10
+Lakarsantri,2025,perawat,lk,13
+Lakarsantri,2025,perawat,pr,5
+Lakarsantri,2025,sopir,lk,29
+Lakarsantri,2025,sopir,pr,0
+Lakarsantri,2025,pedagang,lk,41
+Lakarsantri,2025,pedagang,pr,9
+Lakarsantri,2025,wiraswasta,lk,1772
+Lakarsantri,2025,wiraswasta,pr,207
+Mulyorejo,2025,belum_tidak_bekerja,lk,607
+Mulyorejo,2025,belum_tidak_bekerja,pr,323
+Mulyorejo,2025,mengurus_rt,lk,5
+Mulyorejo,2025,mengurus_rt,pr,3927
+Mulyorejo,2025,pelajar_mahasiswa,lk,1396
+Mulyorejo,2025,pelajar_mahasiswa,pr,446
+Mulyorejo,2025,pensiunan,lk,305
+Mulyorejo,2025,pensiunan,pr,99
+Mulyorejo,2025,pns,lk,565
+Mulyorejo,2025,pns,pr,126
+Mulyorejo,2025,tni,lk,97
+Mulyorejo,2025,tni,pr,1
+Mulyorejo,2025,polri,lk,52
+Mulyorejo,2025,polri,pr,1
+Mulyorejo,2025,perdagangan,lk,38
+Mulyorejo,2025,perdagangan,pr,9
+Mulyorejo,2025,industri,lk,7
+Mulyorejo,2025,industri,pr,1
+Mulyorejo,2025,konstruksi,lk,2
+Mulyorejo,2025,konstruksi,pr,0
+Mulyorejo,2025,transportasi,lk,5
+Mulyorejo,2025,transportasi,pr,0
+Mulyorejo,2025,karyawan_swasta,lk,14170
+Mulyorejo,2025,karyawan_swasta,pr,1535
+Mulyorejo,2025,karyawan_bumn,lk,121
+Mulyorejo,2025,karyawan_bumn,pr,9
+Mulyorejo,2025,karyawan_bumd,lk,14
+Mulyorejo,2025,karyawan_bumd,pr,2
+Mulyorejo,2025,karyawan_honorer,lk,37
+Mulyorejo,2025,karyawan_honorer,pr,3
+Mulyorejo,2025,buruh_harian,lk,64
+Mulyorejo,2025,buruh_harian,pr,3
+Mulyorejo,2025,dosen,lk,194
+Mulyorejo,2025,dosen,pr,35
+Mulyorejo,2025,guru,lk,182
+Mulyorejo,2025,guru,pr,104
+Mulyorejo,2025,pengacara,lk,11
+Mulyorejo,2025,pengacara,pr,1
+Mulyorejo,2025,dokter,lk,311
+Mulyorejo,2025,dokter,pr,66
+Mulyorejo,2025,perawat,lk,15
+Mulyorejo,2025,perawat,pr,7
+Mulyorejo,2025,sopir,lk,44
+Mulyorejo,2025,sopir,pr,0
+Mulyorejo,2025,pedagang,lk,101
+Mulyorejo,2025,pedagang,pr,28
+Mulyorejo,2025,wiraswasta,lk,3768
+Mulyorejo,2025,wiraswasta,pr,540
+Pabean Cantian,2025,belum_tidak_bekerja,lk,785
+Pabean Cantian,2025,belum_tidak_bekerja,pr,650
+Pabean Cantian,2025,mengurus_rt,lk,11
+Pabean Cantian,2025,mengurus_rt,pr,4510
+Pabean Cantian,2025,pelajar_mahasiswa,lk,901
+Pabean Cantian,2025,pelajar_mahasiswa,pr,245
+Pabean Cantian,2025,pensiunan,lk,149
+Pabean Cantian,2025,pensiunan,pr,35
+Pabean Cantian,2025,pns,lk,221
+Pabean Cantian,2025,pns,pr,45
+Pabean Cantian,2025,tni,lk,183
+Pabean Cantian,2025,tni,pr,0
+Pabean Cantian,2025,polri,lk,33
+Pabean Cantian,2025,polri,pr,1
+Pabean Cantian,2025,perdagangan,lk,32
+Pabean Cantian,2025,perdagangan,pr,10
+Pabean Cantian,2025,industri,lk,3
+Pabean Cantian,2025,industri,pr,0
+Pabean Cantian,2025,konstruksi,lk,9
+Pabean Cantian,2025,konstruksi,pr,0
+Pabean Cantian,2025,transportasi,lk,6
+Pabean Cantian,2025,transportasi,pr,0
+Pabean Cantian,2025,karyawan_swasta,lk,11648
+Pabean Cantian,2025,karyawan_swasta,pr,1018
+Pabean Cantian,2025,karyawan_bumn,lk,42
+Pabean Cantian,2025,karyawan_bumn,pr,3
+Pabean Cantian,2025,karyawan_bumd,lk,2
+Pabean Cantian,2025,karyawan_bumd,pr,1
+Pabean Cantian,2025,karyawan_honorer,lk,11
+Pabean Cantian,2025,karyawan_honorer,pr,4
+Pabean Cantian,2025,buruh_harian,lk,238
+Pabean Cantian,2025,buruh_harian,pr,21
+Pabean Cantian,2025,dosen,lk,14
+Pabean Cantian,2025,dosen,pr,4
+Pabean Cantian,2025,guru,lk,71
+Pabean Cantian,2025,guru,pr,73
+Pabean Cantian,2025,pengacara,lk,4
+Pabean Cantian,2025,pengacara,pr,0
+Pabean Cantian,2025,dokter,lk,27
+Pabean Cantian,2025,dokter,pr,7
+Pabean Cantian,2025,perawat,lk,5
+Pabean Cantian,2025,perawat,pr,7
+Pabean Cantian,2025,sopir,lk,36
+Pabean Cantian,2025,sopir,pr,0
+Pabean Cantian,2025,pedagang,lk,286
+Pabean Cantian,2025,pedagang,pr,74
+Pabean Cantian,2025,wiraswasta,lk,2522
+Pabean Cantian,2025,wiraswasta,pr,413
+Pakal,2025,belum_tidak_bekerja,lk,337
+Pakal,2025,belum_tidak_bekerja,pr,176
+Pakal,2025,mengurus_rt,lk,4
+Pakal,2025,mengurus_rt,pr,2187
+Pakal,2025,pelajar_mahasiswa,lk,823
+Pakal,2025,pelajar_mahasiswa,pr,146
+Pakal,2025,pensiunan,lk,220
+Pakal,2025,pensiunan,pr,26
+Pakal,2025,pns,lk,447
+Pakal,2025,pns,pr,49
+Pakal,2025,tni,lk,199
+Pakal,2025,tni,pr,0
+Pakal,2025,polri,lk,186
+Pakal,2025,polri,pr,3
+Pakal,2025,perdagangan,lk,49
+Pakal,2025,perdagangan,pr,7
+Pakal,2025,industri,lk,9
+Pakal,2025,industri,pr,1
+Pakal,2025,konstruksi,lk,6
+Pakal,2025,konstruksi,pr,0
+Pakal,2025,transportasi,lk,1
+Pakal,2025,transportasi,pr,1
+Pakal,2025,karyawan_swasta,lk,11661
+Pakal,2025,karyawan_swasta,pr,792
+Pakal,2025,karyawan_bumn,lk,115
+Pakal,2025,karyawan_bumn,pr,5
+Pakal,2025,karyawan_bumd,lk,10
+Pakal,2025,karyawan_bumd,pr,1
+Pakal,2025,karyawan_honorer,lk,25
+Pakal,2025,karyawan_honorer,pr,0
+Pakal,2025,buruh_harian,lk,65
+Pakal,2025,buruh_harian,pr,8
+Pakal,2025,dosen,lk,73
+Pakal,2025,dosen,pr,7
+Pakal,2025,guru,lk,243
+Pakal,2025,guru,pr,93
+Pakal,2025,pengacara,lk,3
+Pakal,2025,pengacara,pr,1
+Pakal,2025,dokter,lk,21
+Pakal,2025,dokter,pr,5
+Pakal,2025,perawat,lk,20
+Pakal,2025,perawat,pr,8
+Pakal,2025,sopir,lk,49
+Pakal,2025,sopir,pr,0
+Pakal,2025,pedagang,lk,69
+Pakal,2025,pedagang,pr,33
+Pakal,2025,wiraswasta,lk,1708
+Pakal,2025,wiraswasta,pr,193
+Rungkut,2025,belum_tidak_bekerja,lk,497
+Rungkut,2025,belum_tidak_bekerja,pr,266
+Rungkut,2025,mengurus_rt,lk,8
+Rungkut,2025,mengurus_rt,pr,4355
+Rungkut,2025,pelajar_mahasiswa,lk,1778
+Rungkut,2025,pelajar_mahasiswa,pr,337
+Rungkut,2025,pensiunan,lk,642
+Rungkut,2025,pensiunan,pr,201
+Rungkut,2025,pns,lk,1194
+Rungkut,2025,pns,pr,235
+Rungkut,2025,tni,lk,171
+Rungkut,2025,tni,pr,2
+Rungkut,2025,polri,lk,113
+Rungkut,2025,polri,pr,5
+Rungkut,2025,perdagangan,lk,61
+Rungkut,2025,perdagangan,pr,26
+Rungkut,2025,industri,lk,14
+Rungkut,2025,industri,pr,3
+Rungkut,2025,konstruksi,lk,12
+Rungkut,2025,konstruksi,pr,0
+Rungkut,2025,transportasi,lk,5
+Rungkut,2025,transportasi,pr,0
+Rungkut,2025,karyawan_swasta,lk,20524
+Rungkut,2025,karyawan_swasta,pr,2203
+Rungkut,2025,karyawan_bumn,lk,363
+Rungkut,2025,karyawan_bumn,pr,26
+Rungkut,2025,karyawan_bumd,lk,44
+Rungkut,2025,karyawan_bumd,pr,3
+Rungkut,2025,karyawan_honorer,lk,73
+Rungkut,2025,karyawan_honorer,pr,11
+Rungkut,2025,buruh_harian,lk,122
+Rungkut,2025,buruh_harian,pr,6
+Rungkut,2025,dosen,lk,422
+Rungkut,2025,dosen,pr,97
+Rungkut,2025,guru,lk,309
+Rungkut,2025,guru,pr,192
+Rungkut,2025,pengacara,lk,11
+Rungkut,2025,pengacara,pr,1
+Rungkut,2025,dokter,lk,150
+Rungkut,2025,dokter,pr,42
+Rungkut,2025,perawat,lk,46
+Rungkut,2025,perawat,pr,14
+Rungkut,2025,sopir,lk,80
+Rungkut,2025,sopir,pr,0
+Rungkut,2025,pedagang,lk,129
+Rungkut,2025,pedagang,pr,31
+Rungkut,2025,wiraswasta,lk,4341
+Rungkut,2025,wiraswasta,pr,610
+Sambikerep,2025,belum_tidak_bekerja,lk,298
+Sambikerep,2025,belum_tidak_bekerja,pr,157
+Sambikerep,2025,mengurus_rt,lk,4
+Sambikerep,2025,mengurus_rt,pr,2854
+Sambikerep,2025,pelajar_mahasiswa,lk,775
+Sambikerep,2025,pelajar_mahasiswa,pr,189
+Sambikerep,2025,pensiunan,lk,311
+Sambikerep,2025,pensiunan,pr,51
+Sambikerep,2025,pns,lk,341
+Sambikerep,2025,pns,pr,57
+Sambikerep,2025,tni,lk,138
+Sambikerep,2025,tni,pr,0
+Sambikerep,2025,polri,lk,89
+Sambikerep,2025,polri,pr,0
+Sambikerep,2025,perdagangan,lk,32
+Sambikerep,2025,perdagangan,pr,3
+Sambikerep,2025,industri,lk,2
+Sambikerep,2025,industri,pr,0
+Sambikerep,2025,konstruksi,lk,3
+Sambikerep,2025,konstruksi,pr,0
+Sambikerep,2025,transportasi,lk,3
+Sambikerep,2025,transportasi,pr,0
+Sambikerep,2025,karyawan_swasta,lk,12754
+Sambikerep,2025,karyawan_swasta,pr,889
+Sambikerep,2025,karyawan_bumn,lk,55
+Sambikerep,2025,karyawan_bumn,pr,4
+Sambikerep,2025,karyawan_bumd,lk,6
+Sambikerep,2025,karyawan_bumd,pr,0
+Sambikerep,2025,karyawan_honorer,lk,15
+Sambikerep,2025,karyawan_honorer,pr,1
+Sambikerep,2025,buruh_harian,lk,53
+Sambikerep,2025,buruh_harian,pr,1
+Sambikerep,2025,dosen,lk,54
+Sambikerep,2025,dosen,pr,8
+Sambikerep,2025,guru,lk,154
+Sambikerep,2025,guru,pr,61
+Sambikerep,2025,pengacara,lk,8
+Sambikerep,2025,pengacara,pr,0
+Sambikerep,2025,dokter,lk,60
+Sambikerep,2025,dokter,pr,9
+Sambikerep,2025,perawat,lk,6
+Sambikerep,2025,perawat,pr,3
+Sambikerep,2025,sopir,lk,22
+Sambikerep,2025,sopir,pr,0
+Sambikerep,2025,pedagang,lk,110
+Sambikerep,2025,pedagang,pr,28
+Sambikerep,2025,wiraswasta,lk,2515
+Sambikerep,2025,wiraswasta,pr,286
+Sawahan,2025,belum_tidak_bekerja,lk,2250
+Sawahan,2025,belum_tidak_bekerja,pr,1270
+Sawahan,2025,mengurus_rt,lk,11
+Sawahan,2025,mengurus_rt,pr,10906
+Sawahan,2025,pelajar_mahasiswa,lk,2297
+Sawahan,2025,pelajar_mahasiswa,pr,553
+Sawahan,2025,pensiunan,lk,513
+Sawahan,2025,pensiunan,pr,143
+Sawahan,2025,pns,lk,1119
+Sawahan,2025,pns,pr,265
+Sawahan,2025,tni,lk,390
+Sawahan,2025,tni,pr,1
+Sawahan,2025,polri,lk,147
+Sawahan,2025,polri,pr,6
+Sawahan,2025,perdagangan,lk,37
+Sawahan,2025,perdagangan,pr,7
+Sawahan,2025,industri,lk,4
+Sawahan,2025,industri,pr,0
+Sawahan,2025,konstruksi,lk,8
+Sawahan,2025,konstruksi,pr,0
+Sawahan,2025,transportasi,lk,9
+Sawahan,2025,transportasi,pr,0
+Sawahan,2025,karyawan_swasta,lk,33623
+Sawahan,2025,karyawan_swasta,pr,3528
+Sawahan,2025,karyawan_bumn,lk,136
+Sawahan,2025,karyawan_bumn,pr,4
+Sawahan,2025,karyawan_bumd,lk,7
+Sawahan,2025,karyawan_bumd,pr,2
+Sawahan,2025,karyawan_honorer,lk,52
+Sawahan,2025,karyawan_honorer,pr,5
+Sawahan,2025,buruh_harian,lk,271
+Sawahan,2025,buruh_harian,pr,54
+Sawahan,2025,dosen,lk,80
+Sawahan,2025,dosen,pr,29
+Sawahan,2025,guru,lk,320
+Sawahan,2025,guru,pr,260
+Sawahan,2025,pengacara,lk,8
+Sawahan,2025,pengacara,pr,1
+Sawahan,2025,dokter,lk,76
+Sawahan,2025,dokter,pr,22
+Sawahan,2025,perawat,lk,19
+Sawahan,2025,perawat,pr,29
+Sawahan,2025,sopir,lk,57
+Sawahan,2025,sopir,pr,1
+Sawahan,2025,pedagang,lk,358
+Sawahan,2025,pedagang,pr,130
+Sawahan,2025,wiraswasta,lk,5882
+Sawahan,2025,wiraswasta,pr,1036
+Semampir,2025,belum_tidak_bekerja,lk,1409
+Semampir,2025,belum_tidak_bekerja,pr,1453
+Semampir,2025,mengurus_rt,lk,31
+Semampir,2025,mengurus_rt,pr,10239
+Semampir,2025,pelajar_mahasiswa,lk,2258
+Semampir,2025,pelajar_mahasiswa,pr,514
+Semampir,2025,pensiunan,lk,465
+Semampir,2025,pensiunan,pr,84
+Semampir,2025,pns,lk,341
+Semampir,2025,pns,pr,80
+Semampir,2025,tni,lk,999
+Semampir,2025,tni,pr,3
+Semampir,2025,polri,lk,78
+Semampir,2025,polri,pr,0
+Semampir,2025,perdagangan,lk,47
+Semampir,2025,perdagangan,pr,6
+Semampir,2025,industri,lk,2
+Semampir,2025,industri,pr,1
+Semampir,2025,konstruksi,lk,3
+Semampir,2025,konstruksi,pr,0
+Semampir,2025,transportasi,lk,13
+Semampir,2025,transportasi,pr,0
+Semampir,2025,karyawan_swasta,lk,27485
+Semampir,2025,karyawan_swasta,pr,1350
+Semampir,2025,karyawan_bumn,lk,77
+Semampir,2025,karyawan_bumn,pr,2
+Semampir,2025,karyawan_bumd,lk,5
+Semampir,2025,karyawan_bumd,pr,0
+Semampir,2025,karyawan_honorer,lk,29
+Semampir,2025,karyawan_honorer,pr,1
+Semampir,2025,buruh_harian,lk,574
+Semampir,2025,buruh_harian,pr,24
+Semampir,2025,dosen,lk,32
+Semampir,2025,dosen,pr,2
+Semampir,2025,guru,lk,181
+Semampir,2025,guru,pr,149
+Semampir,2025,pengacara,lk,4
+Semampir,2025,pengacara,pr,1
+Semampir,2025,dokter,lk,22
+Semampir,2025,dokter,pr,7
+Semampir,2025,perawat,lk,13
+Semampir,2025,perawat,pr,13
+Semampir,2025,sopir,lk,35
+Semampir,2025,sopir,pr,0
+Semampir,2025,pedagang,lk,167
+Semampir,2025,pedagang,pr,33
+Semampir,2025,wiraswasta,lk,7551
+Semampir,2025,wiraswasta,pr,921
+Simokerto,2025,belum_tidak_bekerja,lk,943
+Simokerto,2025,belum_tidak_bekerja,pr,834
+Simokerto,2025,mengurus_rt,lk,17
+Simokerto,2025,mengurus_rt,pr,5623
+Simokerto,2025,pelajar_mahasiswa,lk,1148
+Simokerto,2025,pelajar_mahasiswa,pr,312
+Simokerto,2025,pensiunan,lk,117
+Simokerto,2025,pensiunan,pr,44
+Simokerto,2025,pns,lk,216
+Simokerto,2025,pns,pr,30
+Simokerto,2025,tni,lk,106
+Simokerto,2025,tni,pr,0
+Simokerto,2025,polri,lk,44
+Simokerto,2025,polri,pr,0
+Simokerto,2025,perdagangan,lk,35
+Simokerto,2025,perdagangan,pr,4
+Simokerto,2025,industri,lk,2
+Simokerto,2025,industri,pr,1
+Simokerto,2025,konstruksi,lk,0
+Simokerto,2025,konstruksi,pr,0
+Simokerto,2025,transportasi,lk,9
+Simokerto,2025,transportasi,pr,0
+Simokerto,2025,karyawan_swasta,lk,14750
+Simokerto,2025,karyawan_swasta,pr,1662
+Simokerto,2025,karyawan_bumn,lk,32
+Simokerto,2025,karyawan_bumn,pr,0
+Simokerto,2025,karyawan_bumd,lk,4
+Simokerto,2025,karyawan_bumd,pr,0
+Simokerto,2025,karyawan_honorer,lk,25
+Simokerto,2025,karyawan_honorer,pr,6
+Simokerto,2025,buruh_harian,lk,69
+Simokerto,2025,buruh_harian,pr,9
+Simokerto,2025,dosen,lk,27
+Simokerto,2025,dosen,pr,6
+Simokerto,2025,guru,lk,124
+Simokerto,2025,guru,pr,87
+Simokerto,2025,pengacara,lk,6
+Simokerto,2025,pengacara,pr,0
+Simokerto,2025,dokter,lk,20
+Simokerto,2025,dokter,pr,3
+Simokerto,2025,perawat,lk,9
+Simokerto,2025,perawat,pr,6
+Simokerto,2025,sopir,lk,52
+Simokerto,2025,sopir,pr,0
+Simokerto,2025,pedagang,lk,141
+Simokerto,2025,pedagang,pr,33
+Simokerto,2025,wiraswasta,lk,4065
+Simokerto,2025,wiraswasta,pr,562
+Sukolilo,2025,belum_tidak_bekerja,lk,807
+Sukolilo,2025,belum_tidak_bekerja,pr,391
+Sukolilo,2025,mengurus_rt,lk,8
+Sukolilo,2025,mengurus_rt,pr,4576
+Sukolilo,2025,pelajar_mahasiswa,lk,2119
+Sukolilo,2025,pelajar_mahasiswa,pr,512
+Sukolilo,2025,pensiunan,lk,528
+Sukolilo,2025,pensiunan,pr,147
+Sukolilo,2025,pns,lk,1169
+Sukolilo,2025,pns,pr,199
+Sukolilo,2025,tni,lk,249
+Sukolilo,2025,tni,pr,1
+Sukolilo,2025,polri,lk,158
+Sukolilo,2025,polri,pr,2
+Sukolilo,2025,perdagangan,lk,79
+Sukolilo,2025,perdagangan,pr,24
+Sukolilo,2025,industri,lk,20
+Sukolilo,2025,industri,pr,0
+Sukolilo,2025,konstruksi,lk,17
+Sukolilo,2025,konstruksi,pr,0
+Sukolilo,2025,transportasi,lk,3
+Sukolilo,2025,transportasi,pr,0
+Sukolilo,2025,karyawan_swasta,lk,17054
+Sukolilo,2025,karyawan_swasta,pr,1768
+Sukolilo,2025,karyawan_bumn,lk,267
+Sukolilo,2025,karyawan_bumn,pr,13
+Sukolilo,2025,karyawan_bumd,lk,30
+Sukolilo,2025,karyawan_bumd,pr,3
+Sukolilo,2025,karyawan_honorer,lk,68
+Sukolilo,2025,karyawan_honorer,pr,6
+Sukolilo,2025,buruh_harian,lk,118
+Sukolilo,2025,buruh_harian,pr,8
+Sukolilo,2025,dosen,lk,479
+Sukolilo,2025,dosen,pr,95
+Sukolilo,2025,guru,lk,312
+Sukolilo,2025,guru,pr,175
+Sukolilo,2025,pengacara,lk,10
+Sukolilo,2025,pengacara,pr,0
+Sukolilo,2025,dokter,lk,279
+Sukolilo,2025,dokter,pr,73
+Sukolilo,2025,perawat,lk,24
+Sukolilo,2025,perawat,pr,7
+Sukolilo,2025,sopir,lk,64
+Sukolilo,2025,sopir,pr,0
+Sukolilo,2025,pedagang,lk,96
+Sukolilo,2025,pedagang,pr,19
+Sukolilo,2025,wiraswasta,lk,4777
+Sukolilo,2025,wiraswasta,pr,708
+Sukomanunggal,2025,belum_tidak_bekerja,lk,841
+Sukomanunggal,2025,belum_tidak_bekerja,pr,386
+Sukomanunggal,2025,mengurus_rt,lk,10
+Sukomanunggal,2025,mengurus_rt,pr,4913
+Sukomanunggal,2025,pelajar_mahasiswa,lk,1353
+Sukomanunggal,2025,pelajar_mahasiswa,pr,308
+Sukomanunggal,2025,pensiunan,lk,273
+Sukomanunggal,2025,pensiunan,pr,78
+Sukomanunggal,2025,pns,lk,424
+Sukomanunggal,2025,pns,pr,83
+Sukomanunggal,2025,tni,lk,181
+Sukomanunggal,2025,tni,pr,2
+Sukomanunggal,2025,polri,lk,95
+Sukomanunggal,2025,polri,pr,0
+Sukomanunggal,2025,perdagangan,lk,104
+Sukomanunggal,2025,perdagangan,pr,22
+Sukomanunggal,2025,industri,lk,19
+Sukomanunggal,2025,industri,pr,0
+Sukomanunggal,2025,konstruksi,lk,5
+Sukomanunggal,2025,konstruksi,pr,0
+Sukomanunggal,2025,transportasi,lk,9
+Sukomanunggal,2025,transportasi,pr,0
+Sukomanunggal,2025,karyawan_swasta,lk,17580
+Sukomanunggal,2025,karyawan_swasta,pr,1415
+Sukomanunggal,2025,karyawan_bumn,lk,89
+Sukomanunggal,2025,karyawan_bumn,pr,4
+Sukomanunggal,2025,karyawan_bumd,lk,3
+Sukomanunggal,2025,karyawan_bumd,pr,0
+Sukomanunggal,2025,karyawan_honorer,lk,37
+Sukomanunggal,2025,karyawan_honorer,pr,5
+Sukomanunggal,2025,buruh_harian,lk,139
+Sukomanunggal,2025,buruh_harian,pr,20
+Sukomanunggal,2025,dosen,lk,45
+Sukomanunggal,2025,dosen,pr,14
+Sukomanunggal,2025,guru,lk,140
+Sukomanunggal,2025,guru,pr,122
+Sukomanunggal,2025,pengacara,lk,11
+Sukomanunggal,2025,pengacara,pr,2
+Sukomanunggal,2025,dokter,lk,63
+Sukomanunggal,2025,dokter,pr,20
+Sukomanunggal,2025,perawat,lk,14
+Sukomanunggal,2025,perawat,pr,9
+Sukomanunggal,2025,sopir,lk,104
+Sukomanunggal,2025,sopir,pr,0
+Sukomanunggal,2025,pedagang,lk,237
+Sukomanunggal,2025,pedagang,pr,49
+Sukomanunggal,2025,wiraswasta,lk,4074
+Sukomanunggal,2025,wiraswasta,pr,497
+Tambaksari,2025,belum_tidak_bekerja,lk,2733
+Tambaksari,2025,belum_tidak_bekerja,pr,1753
+Tambaksari,2025,mengurus_rt,lk,21
+Tambaksari,2025,mengurus_rt,pr,11226
+Tambaksari,2025,pelajar_mahasiswa,lk,2787
+Tambaksari,2025,pelajar_mahasiswa,pr,607
+Tambaksari,2025,pensiunan,lk,638
+Tambaksari,2025,pensiunan,pr,234
+Tambaksari,2025,pns,lk,1473
+Tambaksari,2025,pns,pr,326
+Tambaksari,2025,tni,lk,377
+Tambaksari,2025,tni,pr,0
+Tambaksari,2025,polri,lk,153
+Tambaksari,2025,polri,pr,1
+Tambaksari,2025,perdagangan,lk,182
+Tambaksari,2025,perdagangan,pr,40
+Tambaksari,2025,industri,lk,14
+Tambaksari,2025,industri,pr,1
+Tambaksari,2025,konstruksi,lk,14
+Tambaksari,2025,konstruksi,pr,0
+Tambaksari,2025,transportasi,lk,33
+Tambaksari,2025,transportasi,pr,0
+Tambaksari,2025,karyawan_swasta,lk,38730
+Tambaksari,2025,karyawan_swasta,pr,3876
+Tambaksari,2025,karyawan_bumn,lk,252
+Tambaksari,2025,karyawan_bumn,pr,17
+Tambaksari,2025,karyawan_bumd,lk,24
+Tambaksari,2025,karyawan_bumd,pr,3
+Tambaksari,2025,karyawan_honorer,lk,68
+Tambaksari,2025,karyawan_honorer,pr,12
+Tambaksari,2025,buruh_harian,lk,393
+Tambaksari,2025,buruh_harian,pr,45
+Tambaksari,2025,dosen,lk,123
+Tambaksari,2025,dosen,pr,27
+Tambaksari,2025,guru,lk,373
+Tambaksari,2025,guru,pr,297
+Tambaksari,2025,pengacara,lk,5
+Tambaksari,2025,pengacara,pr,2
+Tambaksari,2025,dokter,lk,127
+Tambaksari,2025,dokter,pr,21
+Tambaksari,2025,perawat,lk,30
+Tambaksari,2025,perawat,pr,23
+Tambaksari,2025,sopir,lk,209
+Tambaksari,2025,sopir,pr,0
+Tambaksari,2025,pedagang,lk,318
+Tambaksari,2025,pedagang,pr,77
+Tambaksari,2025,wiraswasta,lk,6871
+Tambaksari,2025,wiraswasta,pr,1166
+Tandes,2025,belum_tidak_bekerja,lk,704
+Tandes,2025,belum_tidak_bekerja,pr,358
+Tandes,2025,mengurus_rt,lk,6
+Tandes,2025,mengurus_rt,pr,4282
+Tandes,2025,pelajar_mahasiswa,lk,1400
+Tandes,2025,pelajar_mahasiswa,pr,251
+Tandes,2025,pensiunan,lk,560
+Tandes,2025,pensiunan,pr,177
+Tandes,2025,pns,lk,761
+Tandes,2025,pns,pr,168
+Tandes,2025,tni,lk,200
+Tandes,2025,tni,pr,0
+Tandes,2025,polri,lk,106
+Tandes,2025,polri,pr,1
+Tandes,2025,perdagangan,lk,19
+Tandes,2025,perdagangan,pr,7
+Tandes,2025,industri,lk,7
+Tandes,2025,industri,pr,1
+Tandes,2025,konstruksi,lk,5
+Tandes,2025,konstruksi,pr,0
+Tandes,2025,transportasi,lk,3
+Tandes,2025,transportasi,pr,0
+Tandes,2025,karyawan_swasta,lk,15577
+Tandes,2025,karyawan_swasta,pr,1511
+Tandes,2025,karyawan_bumn,lk,115
+Tandes,2025,karyawan_bumn,pr,2
+Tandes,2025,karyawan_bumd,lk,5
+Tandes,2025,karyawan_bumd,pr,0
+Tandes,2025,karyawan_honorer,lk,51
+Tandes,2025,karyawan_honorer,pr,3
+Tandes,2025,buruh_harian,lk,71
+Tandes,2025,buruh_harian,pr,9
+Tandes,2025,dosen,lk,38
+Tandes,2025,dosen,pr,9
+Tandes,2025,guru,lk,261
+Tandes,2025,guru,pr,180
+Tandes,2025,pengacara,lk,5
+Tandes,2025,pengacara,pr,0
+Tandes,2025,dokter,lk,25
+Tandes,2025,dokter,pr,11
+Tandes,2025,perawat,lk,16
+Tandes,2025,perawat,pr,14
+Tandes,2025,sopir,lk,19
+Tandes,2025,sopir,pr,0
+Tandes,2025,pedagang,lk,82
+Tandes,2025,pedagang,pr,24
+Tandes,2025,wiraswasta,lk,2535
+Tandes,2025,wiraswasta,pr,400
+Tegalsari,2025,belum_tidak_bekerja,lk,438
+Tegalsari,2025,belum_tidak_bekerja,pr,329
+Tegalsari,2025,mengurus_rt,lk,8
+Tegalsari,2025,mengurus_rt,pr,5767
+Tegalsari,2025,pelajar_mahasiswa,lk,1108
+Tegalsari,2025,pelajar_mahasiswa,pr,347
+Tegalsari,2025,pensiunan,lk,253
+Tegalsari,2025,pensiunan,pr,90
+Tegalsari,2025,pns,lk,352
+Tegalsari,2025,pns,pr,94
+Tegalsari,2025,tni,lk,122
+Tegalsari,2025,tni,pr,1
+Tegalsari,2025,polri,lk,57
+Tegalsari,2025,polri,pr,0
+Tegalsari,2025,perdagangan,lk,119
+Tegalsari,2025,perdagangan,pr,22
+Tegalsari,2025,industri,lk,3
+Tegalsari,2025,industri,pr,0
+Tegalsari,2025,konstruksi,lk,7
+Tegalsari,2025,konstruksi,pr,1
+Tegalsari,2025,transportasi,lk,10
+Tegalsari,2025,transportasi,pr,0
+Tegalsari,2025,karyawan_swasta,lk,17627
+Tegalsari,2025,karyawan_swasta,pr,2338
+Tegalsari,2025,karyawan_bumn,lk,89
+Tegalsari,2025,karyawan_bumn,pr,9
+Tegalsari,2025,karyawan_bumd,lk,12
+Tegalsari,2025,karyawan_bumd,pr,1
+Tegalsari,2025,karyawan_honorer,lk,48
+Tegalsari,2025,karyawan_honorer,pr,8
+Tegalsari,2025,buruh_harian,lk,76
+Tegalsari,2025,buruh_harian,pr,18
+Tegalsari,2025,dosen,lk,51
+Tegalsari,2025,dosen,pr,13
+Tegalsari,2025,guru,lk,126
+Tegalsari,2025,guru,pr,96
+Tegalsari,2025,pengacara,lk,8
+Tegalsari,2025,pengacara,pr,1
+Tegalsari,2025,dokter,lk,71
+Tegalsari,2025,dokter,pr,20
+Tegalsari,2025,perawat,lk,3
+Tegalsari,2025,perawat,pr,5
+Tegalsari,2025,sopir,lk,57
+Tegalsari,2025,sopir,pr,0
+Tegalsari,2025,pedagang,lk,164
+Tegalsari,2025,pedagang,pr,46
+Tegalsari,2025,wiraswasta,lk,2617
+Tegalsari,2025,wiraswasta,pr,438
+Tenggilis Mejoyo,2025,belum_tidak_bekerja,lk,304
+Tenggilis Mejoyo,2025,belum_tidak_bekerja,pr,169
+Tenggilis Mejoyo,2025,mengurus_rt,lk,3
+Tenggilis Mejoyo,2025,mengurus_rt,pr,2523
+Tenggilis Mejoyo,2025,pelajar_mahasiswa,lk,513
+Tenggilis Mejoyo,2025,pelajar_mahasiswa,pr,138
+Tenggilis Mejoyo,2025,pensiunan,lk,329
+Tenggilis Mejoyo,2025,pensiunan,pr,121
+Tenggilis Mejoyo,2025,pns,lk,356
+Tenggilis Mejoyo,2025,pns,pr,66
+Tenggilis Mejoyo,2025,tni,lk,86
+Tenggilis Mejoyo,2025,tni,pr,0
+Tenggilis Mejoyo,2025,polri,lk,50
+Tenggilis Mejoyo,2025,polri,pr,1
+Tenggilis Mejoyo,2025,perdagangan,lk,75
+Tenggilis Mejoyo,2025,perdagangan,pr,18
+Tenggilis Mejoyo,2025,industri,lk,10
+Tenggilis Mejoyo,2025,industri,pr,2
+Tenggilis Mejoyo,2025,konstruksi,lk,13
+Tenggilis Mejoyo,2025,konstruksi,pr,0
+Tenggilis Mejoyo,2025,transportasi,lk,2
+Tenggilis Mejoyo,2025,transportasi,pr,0
+Tenggilis Mejoyo,2025,karyawan_swasta,lk,10000
+Tenggilis Mejoyo,2025,karyawan_swasta,pr,1046
+Tenggilis Mejoyo,2025,karyawan_bumn,lk,94
+Tenggilis Mejoyo,2025,karyawan_bumn,pr,9
+Tenggilis Mejoyo,2025,karyawan_bumd,lk,7
+Tenggilis Mejoyo,2025,karyawan_bumd,pr,0
+Tenggilis Mejoyo,2025,karyawan_honorer,lk,55
+Tenggilis Mejoyo,2025,karyawan_honorer,pr,4
+Tenggilis Mejoyo,2025,buruh_harian,lk,100
+Tenggilis Mejoyo,2025,buruh_harian,pr,4
+Tenggilis Mejoyo,2025,dosen,lk,95
+Tenggilis Mejoyo,2025,dosen,pr,30
+Tenggilis Mejoyo,2025,guru,lk,95
+Tenggilis Mejoyo,2025,guru,pr,69
+Tenggilis Mejoyo,2025,pengacara,lk,7
+Tenggilis Mejoyo,2025,pengacara,pr,0
+Tenggilis Mejoyo,2025,dokter,lk,68
+Tenggilis Mejoyo,2025,dokter,pr,19
+Tenggilis Mejoyo,2025,perawat,lk,6
+Tenggilis Mejoyo,2025,perawat,pr,3
+Tenggilis Mejoyo,2025,sopir,lk,61
+Tenggilis Mejoyo,2025,sopir,pr,0
+Tenggilis Mejoyo,2025,pedagang,lk,89
+Tenggilis Mejoyo,2025,pedagang,pr,12
+Tenggilis Mejoyo,2025,wiraswasta,lk,2397
+Tenggilis Mejoyo,2025,wiraswasta,pr,320
+Wiyung,2025,belum_tidak_bekerja,lk,459
+Wiyung,2025,belum_tidak_bekerja,pr,183
+Wiyung,2025,mengurus_rt,lk,6
+Wiyung,2025,mengurus_rt,pr,2930
+Wiyung,2025,pelajar_mahasiswa,lk,1094
+Wiyung,2025,pelajar_mahasiswa,pr,169
+Wiyung,2025,pensiunan,lk,290
+Wiyung,2025,pensiunan,pr,51
+Wiyung,2025,pns,lk,623
+Wiyung,2025,pns,pr,96
+Wiyung,2025,tni,lk,422
+Wiyung,2025,tni,pr,2
+Wiyung,2025,polri,lk,104
+Wiyung,2025,polri,pr,1
+Wiyung,2025,perdagangan,lk,19
+Wiyung,2025,perdagangan,pr,2
+Wiyung,2025,industri,lk,11
+Wiyung,2025,industri,pr,1
+Wiyung,2025,konstruksi,lk,12
+Wiyung,2025,konstruksi,pr,0
+Wiyung,2025,transportasi,lk,7
+Wiyung,2025,transportasi,pr,0
+Wiyung,2025,karyawan_swasta,lk,13374
+Wiyung,2025,karyawan_swasta,pr,1197
+Wiyung,2025,karyawan_bumn,lk,190
+Wiyung,2025,karyawan_bumn,pr,10
+Wiyung,2025,karyawan_bumd,lk,23
+Wiyung,2025,karyawan_bumd,pr,3
+Wiyung,2025,karyawan_honorer,lk,24
+Wiyung,2025,karyawan_honorer,pr,2
+Wiyung,2025,buruh_harian,lk,84
+Wiyung,2025,buruh_harian,pr,6
+Wiyung,2025,dosen,lk,94
+Wiyung,2025,dosen,pr,10
+Wiyung,2025,guru,lk,181
+Wiyung,2025,guru,pr,113
+Wiyung,2025,pengacara,lk,16
+Wiyung,2025,pengacara,pr,0
+Wiyung,2025,dokter,lk,96
+Wiyung,2025,dokter,pr,15
+Wiyung,2025,perawat,lk,9
+Wiyung,2025,perawat,pr,14
+Wiyung,2025,sopir,lk,58
+Wiyung,2025,sopir,pr,0
+Wiyung,2025,pedagang,lk,112
+Wiyung,2025,pedagang,pr,30
+Wiyung,2025,wiraswasta,lk,2233
+Wiyung,2025,wiraswasta,pr,299
+Wonocolo,2025,belum_tidak_bekerja,lk,533
+Wonocolo,2025,belum_tidak_bekerja,pr,286
+Wonocolo,2025,mengurus_rt,lk,10
+Wonocolo,2025,mengurus_rt,pr,3583
+Wonocolo,2025,pelajar_mahasiswa,lk,1074
+Wonocolo,2025,pelajar_mahasiswa,pr,218
+Wonocolo,2025,pensiunan,lk,502
+Wonocolo,2025,pensiunan,pr,178
+Wonocolo,2025,pns,lk,771
+Wonocolo,2025,pns,pr,163
+Wonocolo,2025,tni,lk,185
+Wonocolo,2025,tni,pr,0
+Wonocolo,2025,polri,lk,123
+Wonocolo,2025,polri,pr,5
+Wonocolo,2025,perdagangan,lk,43
+Wonocolo,2025,perdagangan,pr,13
+Wonocolo,2025,industri,lk,7
+Wonocolo,2025,industri,pr,1
+Wonocolo,2025,konstruksi,lk,10
+Wonocolo,2025,konstruksi,pr,0
+Wonocolo,2025,transportasi,lk,3
+Wonocolo,2025,transportasi,pr,0
+Wonocolo,2025,karyawan_swasta,lk,12392
+Wonocolo,2025,karyawan_swasta,pr,1174
+Wonocolo,2025,karyawan_bumn,lk,205
+Wonocolo,2025,karyawan_bumn,pr,12
+Wonocolo,2025,karyawan_bumd,lk,25
+Wonocolo,2025,karyawan_bumd,pr,1
+Wonocolo,2025,karyawan_honorer,lk,56
+Wonocolo,2025,karyawan_honorer,pr,7
+Wonocolo,2025,buruh_harian,lk,101
+Wonocolo,2025,buruh_harian,pr,9
+Wonocolo,2025,dosen,lk,135
+Wonocolo,2025,dosen,pr,31
+Wonocolo,2025,guru,lk,216
+Wonocolo,2025,guru,pr,111
+Wonocolo,2025,pengacara,lk,9
+Wonocolo,2025,pengacara,pr,0
+Wonocolo,2025,dokter,lk,150
+Wonocolo,2025,dokter,pr,25
+Wonocolo,2025,perawat,lk,9
+Wonocolo,2025,perawat,pr,13
+Wonocolo,2025,sopir,lk,58
+Wonocolo,2025,sopir,pr,0
+Wonocolo,2025,pedagang,lk,132
+Wonocolo,2025,pedagang,pr,32
+Wonocolo,2025,wiraswasta,lk,2885
+Wonocolo,2025,wiraswasta,pr,443
+Wonokromo,2025,belum_tidak_bekerja,lk,1270
+Wonokromo,2025,belum_tidak_bekerja,pr,803
+Wonokromo,2025,mengurus_rt,lk,15
+Wonokromo,2025,mengurus_rt,pr,7799
+Wonokromo,2025,pelajar_mahasiswa,lk,1985
+Wonokromo,2025,pelajar_mahasiswa,pr,473
+Wonokromo,2025,pensiunan,lk,687
+Wonokromo,2025,pensiunan,pr,217
+Wonokromo,2025,pns,lk,1279
+Wonokromo,2025,pns,pr,336
+Wonokromo,2025,tni,lk,1044
+Wonokromo,2025,tni,pr,8
+Wonokromo,2025,polri,lk,165
+Wonokromo,2025,polri,pr,5
+Wonokromo,2025,perdagangan,lk,60
+Wonokromo,2025,perdagangan,pr,25
+Wonokromo,2025,industri,lk,8
+Wonokromo,2025,industri,pr,2
+Wonokromo,2025,konstruksi,lk,4
+Wonokromo,2025,konstruksi,pr,0
+Wonokromo,2025,transportasi,lk,12
+Wonokromo,2025,transportasi,pr,0
+Wonokromo,2025,karyawan_swasta,lk,24714
+Wonokromo,2025,karyawan_swasta,pr,3091
+Wonokromo,2025,karyawan_bumn,lk,153
+Wonokromo,2025,karyawan_bumn,pr,16
+Wonokromo,2025,karyawan_bumd,lk,29
+Wonokromo,2025,karyawan_bumd,pr,2
+Wonokromo,2025,karyawan_honorer,lk,96
+Wonokromo,2025,karyawan_honorer,pr,14
+Wonokromo,2025,buruh_harian,lk,178
+Wonokromo,2025,buruh_harian,pr,28
+Wonokromo,2025,dosen,lk,123
+Wonokromo,2025,dosen,pr,36
+Wonokromo,2025,guru,lk,391
+Wonokromo,2025,guru,pr,260
+Wonokromo,2025,pengacara,lk,7
+Wonokromo,2025,pengacara,pr,2
+Wonokromo,2025,dokter,lk,109
+Wonokromo,2025,dokter,pr,41
+Wonokromo,2025,perawat,lk,22
+Wonokromo,2025,perawat,pr,33
+Wonokromo,2025,sopir,lk,47
+Wonokromo,2025,sopir,pr,0
+Wonokromo,2025,pedagang,lk,316
+Wonokromo,2025,pedagang,pr,108
+Wonokromo,2025,wiraswasta,lk,4718
+Wonokromo,2025,wiraswasta,pr,900
